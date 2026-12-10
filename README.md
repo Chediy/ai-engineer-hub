@@ -17,6 +17,25 @@ The site is a **gateway**: it explains ideas in plain words and points to the ri
 - **Progress tracking**: done/saved items and quiz history in `localStorage` (never leaves the browser); export as JSON
 - Dark/light theme, responsive, keyboard-friendly, `prefers-reduced-motion` support
 
+## For AI agents
+The page is rendered with JavaScript, so the same content is also published as static files that agents can read directly:
+
+| File | What |
+|---|---|
+| `llms.txt` | Short Markdown guide to the site ([llmstxt.org](https://llmstxt.org) format): sections, deep-link syntax, data files |
+| `llms-full.txt` | Everything in Markdown: roadmap, FDE path, concepts, local-AI ideas and the full catalog |
+| `api/courses.json` | Every resource with metadata and EN/FR/DE descriptions |
+| `api/paths.json` | Roadmap stages and the FDE learning path, with linked resources |
+| `sitemap.xml`, `robots.txt` | Crawling: all agents welcome |
+
+The page also has JSON-LD (`schema.org` Course list), a static catalog visible without JavaScript, and deep links: `?topic=fde&level=beginner#courses`, `?course=<id>#courses`, `?concept=rag#concepts`, `?lang=fr`. Filters update the URL as you click. Course cards are `<article id="course-<id>" data-level data-topics data-provider>`.
+
+**These files are generated, so after any content change, run:**
+```bash
+node tools/build-agent-files.js           # regenerate
+node tools/build-agent-files.js --check   # CI: fails if out of date
+```
+
 ## Run locally
 Open `index.html` directly, or serve the folder:
 ```bash
@@ -35,7 +54,7 @@ It's plain static files, so any static host works:
 | Quiz questions (`a` = index of correct option; options are shuffled at runtime) | `assets/js/quiz-data.js` |
 | Concept explainers, harness content | `assets/js/content.js` |
 
-Add a course with one line in `data.js`:
+Add a course with one line in `data.js` (then run `node tools/build-agent-files.js` and `node tools/check-i18n.js`):
 ```js
 c("my-id", "Title", "providerKey", "beginner|intermediate|professional", ["rag", "agents"], "course", "free", "2h", "https://…", "Short description"),
 ```

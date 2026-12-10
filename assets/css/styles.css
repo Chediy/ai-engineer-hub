@@ -376,6 +376,14 @@ select option { background: var(--bg-2); color: var(--text); }
 .cta-btns .btn { justify-content: space-between; width: 100%; }
 @media (max-width: 760px) { .cta { grid-template-columns: 1fr; padding: 18px; } }
 
+/* Static catalog for agents / no-JS visitors; hidden once the app runs */
+html.js .prerender { display: none; }
+.course.flash { outline: 3px solid var(--accent-2); outline-offset: 3px; }
+.hd-pill:focus-visible rect { stroke: var(--accent-2); stroke-width: 2.5; }
+.prerender { margin-top: 20px; }
+.prerender li { margin-bottom: 6px; color: var(--muted); }
+.agent-links { display: block; }
+
 /* ============ Responsive hardening (all devices) ============ */
 /* Grid/flex children default to min-width:auto, so wide content (code, long
    words) can stretch a column past the screen. Let them shrink instead. */

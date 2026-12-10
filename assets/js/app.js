@@ -130,6 +130,7 @@
   let conceptId = "llm";
   function renderConcepts() {
     $("#conceptTabs").innerHTML = C.concepts.map((c) => `<button class="concept-tab ${c.id === conceptId ? "on" : ""}" role="tab" aria-selected="${c.id === conceptId}" data-id="${c.id}">${c.icon} ${esc(c.title)}</button>`).join("");
+    syncUrl();
     const c = C.concepts.find((x) => x.id === conceptId);
     $("#conceptBody").innerHTML = `
       <div class="card"><h3>${c.icon} ${esc(c.title)}</h3><div class="tag">${esc(c.tagline)}</div>
@@ -183,7 +184,7 @@
   function courseCard(c) {
     const tp = D.topics[c.topics[0]], f = D.formats[c.format];
     const t2 = D.topics[c.topics[1]] || tp;
-    return `<article class="course ${done.has(c.id) ? "is-done" : ""}" data-id="${c.id}">
+    return `<article class="course ${done.has(c.id) ? "is-done" : ""}" id="course-${c.id}" data-id="${c.id}" data-level="${c.level}" data-topics="${c.topics.join(" ")}" data-provider="${c.provider}">
       <div class="thumb" style="background:linear-gradient(135deg, ${tp.color}, ${t2.color === tp.color ? D.providers[c.provider].color : t2.color})">
         <span class="t-icon" aria-hidden="true">${tp.icon}</span>
         <span class="t-meta"><span class="fmt">${f.icon} ${esc(f.label)}</span><br>⏱ ${esc(c.duration)}</span>
@@ -200,7 +201,38 @@
         <button class="tgl done ${done.has(c.id) ? "on" : ""}" data-act="done" aria-pressed="${done.has(c.id)}" title="${esc(t("card.doneTitle"))}">${esc(t("card.done"))}</button>
       </div></article>`;
   }
+  /* Deep links: the course filters and the open concept live in the URL, so people and AI agents can link to any view */
+  const URL_KEYS = ["q", "level", "topic", "provider", "format", "cost"];
+  let urlReady = false; // do not rewrite the URL before it has been read
+  function syncUrl() {
+    if (!urlReady) return;
+    try {
+      const u = new URL(location.href);
+      URL_KEYS.forEach((k) => (F[k] ? u.searchParams.set(k, F[k]) : u.searchParams.delete(k)));
+      conceptId !== "llm" ? u.searchParams.set("concept", conceptId) : u.searchParams.delete("concept");
+      if (u.href !== location.href) history.replaceState(null, "", u);
+    } catch (e) {}
+  }
+  function readUrl() {
+    let p; try { p = new URLSearchParams(location.search); } catch (e) { return; }
+    const ok = { level: (v) => LEVELS.includes(v), topic: (v) => v in D.topics, provider: (v) => v in D.providers, format: (v) => v in D.formats, cost: (v) => ["free", "freemium", "paid"].includes(v), q: (v) => v.length < 100 };
+    URL_KEYS.forEach((k) => { const v = (p.get(k) || "").trim(); if (v && ok[k](k === "q" ? v : v.toLowerCase())) F[k] = k === "q" ? v.toLowerCase() : v.toLowerCase(); });
+    $("#search").value = F.q; $("#costSel").value = F.cost;
+    if (F.provider || F.format || F.cost) $("#moreFilters").open = true;
+    const cid = p.get("concept"); if (C.concepts.some((c) => c.id === cid)) conceptId = cid;
+    urlReady = true;
+    return p.get("course");
+  }
+  function focusCourse(id) { // ?course=<id>: make sure the card is listed, then scroll to it and highlight it
+    if (!courseById[id]) return;
+    if (!D.courses.filter(matches).some((c) => c.id === id)) { resetFilters(); renderFilters(); renderCourses(); }
+    const el = $("#course-" + CSS.escape(id)); if (!el) return;
+    el.scrollIntoView({ block: "center", behavior: "instant" }); el.classList.add("flash"); el.setAttribute("tabindex", "-1"); el.focus({ preventScroll: true });
+    setTimeout(() => el.classList.remove("flash"), 2500);
+  }
+
   function renderCourses() {
+    syncUrl();
     const lvOrder = { beginner: 0, intermediate: 1, professional: 2 };
     const list = D.courses.filter(matches).sort((a, b) => lvOrder[a.level] - lvOrder[b.level] || (inLang(b) - inLang(a)));
     $("#resultCount").textContent = t("f.count", { n: list.length, total: D.courses.length });
@@ -308,7 +340,7 @@
       ${pills.map(([i, key, x, y]) => {
         const label = t(key), side = x < 100 || x > 300;
         const w = Math.min(side ? 104 : 160, Math.max(92, [...label].length * 6 + 22));
-        return `<g class="hd-pill" data-part="${i}" style="cursor:pointer"><rect x="${x - w / 2}" y="${y - 14}" width="${w}" height="26" rx="13" style="fill:var(--surface);stroke:var(--border-strong)"/>${tx(x, y + 4, label, side && [...label].length > 15 ? 9 : 10, 600)}</g>`;
+        return `<g class="hd-pill" data-part="${i}" role="button" tabindex="0" aria-label="${esc(label)}" style="cursor:pointer"><rect x="${x - w / 2}" y="${y - 14}" width="${w}" height="26" rx="13" style="fill:var(--surface);stroke:var(--border-strong)"/>${tx(x, y + 4, label, side && [...label].length > 15 ? 9 : 10, 600)}</g>`;
       }).join("")}
       ${tx(200, 302, t("hd.foot"), 9.5, 600, "var(--muted)")}
     </svg>`;
@@ -320,6 +352,7 @@
       g.addEventListener("mouseenter", () => hl(g.dataset.part, true));
       g.addEventListener("mouseleave", () => hl(g.dataset.part, false));
       g.addEventListener("click", () => { const el = $(`.hpart[data-part="${g.dataset.part}"]`); el.scrollIntoView({ block: "nearest", behavior: "smooth" }); hl(g.dataset.part, true); setTimeout(() => hl(g.dataset.part, false), 1400); });
+      g.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); g.dispatchEvent(new Event("click")); } });
     });
   }
 
@@ -495,6 +528,7 @@
     const links = $$("#navLinks a");
     const io = new IntersectionObserver((ents) => ents.forEach((en) => { if (en.isIntersecting) links.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === "#" + en.target.id)); }), { rootMargin: "-45% 0px -50% 0px" });
     $$("main section[id]").forEach((s) => io.observe(s));
+    if (navigator.webdriver) return; // automated browsers / AI agents: show everything at once (full-page screenshots)
     const rv = new IntersectionObserver((ents) => ents.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("in"); rv.unobserve(en.target); } }), { rootMargin: "0px 0px -8% 0px" });
     $$(".section-head, .reason, .trend, .update-col, .rules li, .hw-card, .model-card").forEach((el) => { el.classList.add("reveal"); rv.observe(el); });
   }
@@ -521,5 +555,11 @@
   // Extra course filters start folded on phones to keep the list close to the search box
   if (matchMedia("(max-width: 600px)").matches) $("#moreFilters").open = false;
   I18N.onChange(renderAll);
-  I18N.start().then(setupObservers);
+  const focusId = readUrl();
+  I18N.start().then(() => {
+    setupObservers();
+    // Content is rendered by script, so re-apply the #anchor (and ?course=) once the page has its final height
+    if (focusId) focusCourse(focusId);
+    else if (location.hash.length > 1) { const t = document.getElementById(decodeURIComponent(location.hash.slice(1))); if (t) t.scrollIntoView({ behavior: "instant" }); }
+  });
 })();

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://chediy.github.io/ai-engineer-hub/</loc><xhtml:link rel="alternate" hreflang="en" href="https://chediy.github.io/ai-engineer-hub/"/><xhtml:link rel="alternate" hreflang="fr" href="https://chediy.github.io/ai-engineer-hub/?lang=fr"/><xhtml:link rel="alternate" hreflang="de" href="https://chediy.github.io/ai-engineer-hub/?lang=de"/></url>
+  <url><loc>https://chediy.github.io/ai-engineer-hub/?lang=fr</loc><xhtml:link rel="alternate" hreflang="en" href="https://chediy.github.io/ai-engineer-hub/"/><xhtml:link rel="alternate" hreflang="fr" href="https://chediy.github.io/ai-engineer-hub/?lang=fr"/><xhtml:link rel="alternate" hreflang="de" href="https://chediy.github.io/ai-engineer-hub/?lang=de"/></url>
+  <url><loc>https://chediy.github.io/ai-engineer-hub/?lang=de</loc><xhtml:link rel="alternate" hreflang="en" href="https://chediy.github.io/ai-engineer-hub/"/><xhtml:link rel="alternate" hreflang="fr" href="https://chediy.github.io/ai-engineer-hub/?lang=fr"/><xhtml:link rel="alternate" hreflang="de" href="https://chediy.github.io/ai-engineer-hub/?lang=de"/></url>
+  <url><loc>https://chediy.github.io/ai-engineer-hub/llms.txt</loc></url>
+  <url><loc>https://chediy.github.io/ai-engineer-hub/llms-full.txt</loc></url>
+  <url><loc>https://chediy.github.io/ai-engineer-hub/api/courses.json</loc></url>
+  <url><loc>https://chediy.github.io/ai-engineer-hub/api/paths.json</loc></url>
+</urlset>

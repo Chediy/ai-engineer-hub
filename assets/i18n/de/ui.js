@@ -5,9 +5,9 @@ I18N.add("de", { ui: {
   "nav.roadmap": "Lernpfad", "nav.concepts": "Konzepte", "nav.courses": "Kurse", "nav.providers": "Anbieter",
   "nav.local": "Lokale KI", "nav.harness": "Harness", "nav.quiz": "Quiz", "nav.updates": "Auf dem Laufenden",
   "a.lang": "Sprache", "a.theme": "Helles/dunkles Design umschalten", "a.menu": "Menü öffnen", "a.progress": "Dein Fortschritt",
-  "hero.pill": "🧭 Aktuell für die Ära der Agenten · Nov. 2026",
+  "hero.pill": "🧭 Aktuell für die Ära der Agenten · Dez. 2026",
   "hero.title": "Alles, was Softwareentwickler brauchen, um <span class=\"grad\">AI Engineer</span> zu werden.",
-  "hero.lead": "Ein kuratierter, größtenteils kostenloser Lernpfad: LLMs, RAG, agentische KI, der gesamte Harness drumherum (Tools, Automatisierung, Ops) sowie offene &amp; lokale Modelle — mit Kursen nach Niveau und Anbieter, praxisnahen Deployment-Anleitungen und einem adaptiven Quiz, das dir sagt, was du als Nächstes lernen solltest.",
+  "hero.lead": "Ein kuratierter, größtenteils kostenloser Lernpfad: LLMs, RAG, agentische KI, der gesamte Harness drumherum (Tools, Automatisierung, Ops) sowie offene &amp; lokale Modelle — mit Kursen nach Niveau und Anbieter, einem Forward-Deployed-Engineer-Track und einem adaptiven Quiz, das dir sagt, was du als Nächstes lernen solltest.",
   "hero.cta1": "Lernpfad starten →", "hero.cta2": "🎯 Mein Niveau testen",
   "s1.eyebrow": "01 · Lernpfad", "s1.title": "Der Lernpfad zum AI Engineer",
   "s1.lead": "Drei Stufen vom KI-kundigen Entwickler bis zum AI Engineer in der Produktion. Klicke auf einen Schritt, um die besten Ressourcen dafür zu sehen.",
@@ -87,5 +87,6 @@ I18N.add("de", { ui: {
   "fd.all": "Alle FDE-Ressourcen ansehen →",
   "concept.start": "Wo du anfängst",
   "concept.startSub": "Ausgewählte Kurse für jedes Level. Die Praxis findet in den Kursen statt.",
-  "local.cta": "{level}: Kurse"
+  "local.cta": "{level}: Kurse",
+  "ft.agents": "🤖 Für KI-Agenten:"
 }});

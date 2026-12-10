@@ -1,0 +1,3753 @@
+{
+ "name": "AI Engineer Hub — course catalog",
+ "site": "https://chediy.github.io/ai-engineer-hub/",
+ "description": "Curated links to external AI learning resources. Content belongs to the linked owners; this file is licensed CC BY 4.0.",
+ "languages": [
+  "en",
+  "fr",
+  "de"
+ ],
+ "count": 174,
+ "levels": {
+  "beginner": {
+   "label": "Beginner",
+   "description": "AI literacy, first API calls, prompting, how LLMs work at a high level."
+  },
+  "intermediate": {
+   "label": "Intermediate",
+   "description": "Build real apps: RAG, tool use, agents, MCP, evals, running local models."
+  },
+  "professional": {
+   "label": "Professional",
+   "description": "Production systems: harness & context engineering, serving at scale, training internals, security."
+  }
+ },
+ "topics": {
+  "foundations": "ML & DL Foundations",
+  "llm": "LLMs & Transformers",
+  "prompt": "Prompt Engineering",
+  "rag": "RAG & Retrieval",
+  "agents": "Agentic AI",
+  "harness": "AI Harness & Tooling",
+  "automation": "Automation & Workflows",
+  "local": "Open & Local Models",
+  "finetune": "Fine-tuning",
+  "llmops": "Evals & LLMOps",
+  "safety": "Safety & Security",
+  "fde": "Forward Deployed Engineering"
+ },
+ "formats": {
+  "course": "Course",
+  "docs": "Docs",
+  "video": "Video",
+  "repo": "Repo",
+  "article": "Article",
+  "book": "Book",
+  "paper": "Paper",
+  "interactive": "Interactive"
+ },
+ "providers": {
+  "anthropic": {
+   "name": "Anthropic",
+   "site": "https://www.anthropic.com/learn",
+   "description": "Makers of Claude. Anthropic Academy, prompt-engineering tutorials, the Claude & Claude Code docs, MCP and excellent engineering articles on agents and context engineering."
+  },
+  "google": {
+   "name": "Google",
+   "site": "https://ai.google.dev",
+   "description": "Gemini & Gemma. ML Crash Course, Cloud Skills Boost generative-AI paths, the Kaggle GenAI intensive, Agent Development Kit and Gemini cookbook."
+  },
+  "openai": {
+   "name": "OpenAI",
+   "site": "https://academy.openai.com",
+   "description": "GPT models & gpt-oss open weights. OpenAI Academy, Cookbook, platform guides, Agents SDK and Codex."
+  },
+  "microsoft": {
+   "name": "Microsoft",
+   "site": "https://learn.microsoft.com/en-us/ai/",
+   "description": "Famous free GitHub curricula (Generative AI / AI Agents / ML for Beginners), Phi small models, GraphRAG and Microsoft Learn."
+  },
+  "meta": {
+   "name": "Meta",
+   "site": "https://www.llama.com/docs/overview",
+   "description": "Llama open-weight models with official docs and the Llama cookbook."
+  },
+  "huggingface": {
+   "name": "Hugging Face",
+   "site": "https://huggingface.co/learn",
+   "description": "The home of open models. Free LLM, Agents, MCP and Deep RL courses plus Transformers, PEFT and TRL libraries."
+  },
+  "deeplearningai": {
+   "name": "DeepLearning.AI",
+   "site": "https://www.deeplearning.ai/short-courses/",
+   "description": "Andrew Ng's platform. Dozens of 1-2h short courses built with Anthropic, OpenAI, Google, LangChain, AWS and more."
+  },
+  "aws": {
+   "name": "AWS",
+   "site": "https://skillbuilder.aws",
+   "description": "AWS Skill Builder and Amazon Bedrock documentation for building GenAI on AWS."
+  },
+  "nvidia": {
+   "name": "NVIDIA",
+   "site": "https://www.nvidia.com/en-us/training/",
+   "description": "Deep Learning Institute courses and high-performance inference stacks (TensorRT-LLM)."
+  },
+  "mistral": {
+   "name": "Mistral AI",
+   "site": "https://docs.mistral.ai",
+   "description": "European open-weight and commercial models with clear developer docs."
+  },
+  "langchain": {
+   "name": "LangChain",
+   "site": "https://academy.langchain.com",
+   "description": "LangChain & LangGraph frameworks, LangChain Academy courses for agents."
+  },
+  "academia": {
+   "name": "Universities",
+   "site": "https://web.stanford.edu/class/cs224n/",
+   "description": "Stanford, MIT and others publish world-class lectures and material for free."
+  },
+  "palantir": {
+   "name": "Palantir",
+   "site": "https://learn.palantir.com",
+   "description": "The company that popularized the Forward Deployed Engineer role. Free training on its data and AI platforms (Foundry, AIP)."
+  },
+  "policy": {
+   "name": "Standards & regulators",
+   "site": "https://www.nist.gov/itl/ai-risk-management-framework",
+   "description": "Official frameworks and laws every enterprise AI project must respect: NIST AI RMF, the EU AI Act and more."
+  },
+  "community": {
+   "name": "Community & Indie",
+   "site": "https://github.com/mlabonne/llm-course",
+   "description": "Independent educators and open-source projects: Karpathy, fast.ai, 3Blue1Brown, Raschka, Ollama, llama.cpp, vLLM..."
+  }
+ },
+ "courses": [
+  {
+   "id": "anth-academy",
+   "title": "Anthropic Academy (AI Fluency & more)",
+   "url": "https://www.anthropic.com/learn",
+   "provider": "anthropic",
+   "level": "beginner",
+   "topics": [
+    "foundations",
+    "prompt"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "1–4h per course",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Official Anthropic learning hub: AI Fluency framework, Claude for work, building with the API and Claude Code.",
+    "fr": "Le hub d'apprentissage officiel d'Anthropic : cadre AI Fluency, Claude au travail, développer avec l'API et Claude Code.",
+    "de": "Anthropics offizieller Lern-Hub: AI-Fluency-Framework, Claude im Job, Entwickeln mit der API und Claude Code."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=anth-academy#courses"
+  },
+  {
+   "id": "anth-prompt-tut",
+   "title": "Prompt Engineering Interactive Tutorial",
+   "url": "https://github.com/anthropics/prompt-eng-interactive-tutorial",
+   "provider": "anthropic",
+   "level": "beginner",
+   "topics": [
+    "prompt"
+   ],
+   "format": "interactive",
+   "cost": "free",
+   "duration": "~4h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "9 chapters with exercises: clear instructions, roles, XML tags, examples, chaining, avoiding hallucinations.",
+    "fr": "9 chapitres avec exercices : instructions claires, rôles, balises XML, exemples, chaînage, éviter les hallucinations.",
+    "de": "9 Kapitel mit Übungen: klare Anweisungen, Rollen, XML-Tags, Beispiele, Verkettung, Halluzinationen vermeiden."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=anth-prompt-tut#courses"
+  },
+  {
+   "id": "claude-prompt-docs",
+   "title": "Claude Prompt Engineering Guide",
+   "url": "https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview",
+   "provider": "anthropic",
+   "level": "beginner",
+   "topics": [
+    "prompt"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "1–2h",
+   "alsoAvailableIn": [
+    "fr",
+    "de"
+   ],
+   "description": {
+    "en": "Official best practices: be clear & direct, multishot examples, chain of thought, XML tags, system prompts.",
+    "fr": "Bonnes pratiques officielles : être clair et direct, exemples multiples, chaîne de pensée, balises XML, prompts système.",
+    "de": "Offizielle Best Practices: klar & direkt sein, Multishot-Beispiele, Chain of Thought, XML-Tags, System-Prompts."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=claude-prompt-docs#courses"
+  },
+  {
+   "id": "google-ai-essentials",
+   "title": "Google AI Essentials",
+   "url": "https://grow.google/ai-essentials/",
+   "provider": "google",
+   "level": "beginner",
+   "topics": [
+    "foundations",
+    "prompt"
+   ],
+   "format": "course",
+   "cost": "paid",
+   "duration": "~10h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Practical, non-technical intro to using generative AI tools productively and responsibly.",
+    "fr": "Introduction pratique et non technique pour utiliser les outils d'IA générative de façon productive et responsable.",
+    "de": "Praxisnahe, nicht-technische Einführung, um generative KI-Tools produktiv und verantwortungsvoll zu nutzen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=google-ai-essentials#courses"
+  },
+  {
+   "id": "google-intro-genai",
+   "title": "Introduction to Generative AI (learning path)",
+   "url": "https://www.cloudskillsboost.google/paths/118",
+   "provider": "google",
+   "level": "beginner",
+   "topics": [
+    "foundations",
+    "llm"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "~5h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Google Cloud Skills Boost path: intro to GenAI, LLMs, responsible AI, image generation, attention.",
+    "fr": "Parcours Google Cloud Skills Boost : intro à l'IA générative, LLM, IA responsable, génération d'images, attention.",
+    "de": "Lernpfad bei Google Cloud Skills Boost: Einführung in GenAI, LLMs, verantwortungsvolle KI, Bildgenerierung, Attention."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=google-intro-genai#courses"
+  },
+  {
+   "id": "google-mlcc",
+   "title": "Machine Learning Crash Course",
+   "url": "https://developers.google.com/machine-learning/crash-course",
+   "provider": "google",
+   "level": "beginner",
+   "topics": [
+    "foundations"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "~15h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Regression, classification, embeddings, neural networks and LLM basics with interactive visualizations.",
+    "fr": "Régression, classification, embeddings, réseaux de neurones et bases des LLM avec visualisations interactives.",
+    "de": "Regression, Klassifikation, Embeddings, neuronale Netze und LLM-Grundlagen mit interaktiven Visualisierungen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=google-mlcc#courses"
+  },
+  {
+   "id": "gemini-quickstart",
+   "title": "Gemini API Quickstart",
+   "url": "https://ai.google.dev/gemini-api/docs/quickstart",
+   "provider": "google",
+   "level": "beginner",
+   "topics": [
+    "llm"
+   ],
+   "format": "docs",
+   "cost": "freemium",
+   "duration": "30 min",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Get an API key and make your first Gemini call in Python, JS, Go or REST.",
+    "fr": "Obtenez une clé d'API et faites votre premier appel Gemini en Python, JS, Go ou REST.",
+    "de": "API-Schlüssel holen und den ersten Gemini-Aufruf in Python, JS, Go oder REST machen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=gemini-quickstart#courses"
+  },
+  {
+   "id": "ms-genai-beginners",
+   "title": "Generative AI for Beginners (21 lessons)",
+   "url": "https://github.com/microsoft/generative-ai-for-beginners",
+   "provider": "microsoft",
+   "level": "beginner",
+   "topics": [
+    "llm",
+    "prompt",
+    "rag"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "~20h",
+   "alsoAvailableIn": [
+    "fr",
+    "de"
+   ],
+   "description": {
+    "en": "Hugely popular free curriculum: prompting, chat apps, RAG, vector DBs, agents, fine-tuning, security.",
+    "fr": "Cursus gratuit très populaire : prompting, chatbots, RAG, bases vectorielles, agents, fine-tuning, sécurité.",
+    "de": "Sehr beliebter kostenloser Lehrplan: Prompting, Chat-Apps, RAG, Vektordatenbanken, Agenten, Fine-Tuning, Sicherheit."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=ms-genai-beginners#courses"
+  },
+  {
+   "id": "ms-ai-beginners",
+   "title": "AI for Beginners (12 weeks)",
+   "url": "https://github.com/microsoft/AI-For-Beginners",
+   "provider": "microsoft",
+   "level": "beginner",
+   "topics": [
+    "foundations"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "12 weeks",
+   "alsoAvailableIn": [
+    "fr",
+    "de"
+   ],
+   "description": {
+    "en": "Classic AI, neural networks, computer vision, NLP and ethics with notebooks.",
+    "fr": "IA classique, réseaux de neurones, vision par ordinateur, NLP et éthique avec des notebooks.",
+    "de": "Klassische KI, neuronale Netze, Computer Vision, NLP und Ethik mit Notebooks."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=ms-ai-beginners#courses"
+  },
+  {
+   "id": "ms-ml-beginners",
+   "title": "ML for Beginners",
+   "url": "https://github.com/microsoft/ML-For-Beginners",
+   "provider": "microsoft",
+   "level": "beginner",
+   "topics": [
+    "foundations"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "12 weeks",
+   "alsoAvailableIn": [
+    "fr",
+    "de"
+   ],
+   "description": {
+    "en": "26 lessons of classic machine learning with Scikit-learn.",
+    "fr": "26 leçons de machine learning classique avec Scikit-learn.",
+    "de": "26 Lektionen klassisches Machine Learning mit Scikit-learn."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=ms-ml-beginners#courses"
+  },
+  {
+   "id": "ms-learn-ai",
+   "title": "Microsoft Learn — AI hub",
+   "url": "https://learn.microsoft.com/en-us/ai/",
+   "provider": "microsoft",
+   "level": "beginner",
+   "topics": [
+    "foundations",
+    "llm"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "self-paced",
+   "alsoAvailableIn": [
+    "fr",
+    "de"
+   ],
+   "description": {
+    "en": "Learning paths and docs for Azure AI Foundry, Copilot and AI fundamentals.",
+    "fr": "Parcours et documentation pour Azure AI Foundry, Copilot et les fondamentaux de l'IA.",
+    "de": "Lernpfade und Doku zu Azure AI Foundry, Copilot und KI-Grundlagen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=ms-learn-ai#courses"
+  },
+  {
+   "id": "dlai-ai-everyone",
+   "title": "AI for Everyone",
+   "url": "https://www.deeplearning.ai/courses/ai-for-everyone/",
+   "provider": "deeplearningai",
+   "level": "beginner",
+   "topics": [
+    "foundations"
+   ],
+   "format": "course",
+   "cost": "freemium",
+   "duration": "~6h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Andrew Ng's non-technical course on what AI can and cannot do and how to adopt it.",
+    "fr": "Le cours non technique d'Andrew Ng sur ce que l'IA peut et ne peut pas faire, et comment l'adopter.",
+    "de": "Andrew Ngs nicht-technischer Kurs darüber, was KI kann und was nicht — und wie man sie einführt."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=dlai-ai-everyone#courses"
+  },
+  {
+   "id": "dlai-prompt-devs",
+   "title": "ChatGPT Prompt Engineering for Developers",
+   "url": "https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/",
+   "provider": "deeplearningai",
+   "level": "beginner",
+   "topics": [
+    "prompt"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "~1.5h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "The classic short course (with OpenAI): prompting principles, summarizing, inferring, transforming.",
+    "fr": "Le cours court classique (avec OpenAI) : principes de prompting, résumer, inférer, transformer.",
+    "de": "Der Kurzkurs-Klassiker (mit OpenAI): Prompting-Prinzipien, Zusammenfassen, Ableiten, Umwandeln."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=dlai-prompt-devs#courses"
+  },
+  {
+   "id": "dlai-ml-spec",
+   "title": "Machine Learning Specialization",
+   "url": "https://www.deeplearning.ai/courses/machine-learning-specialization/",
+   "provider": "deeplearningai",
+   "level": "beginner",
+   "topics": [
+    "foundations"
+   ],
+   "format": "course",
+   "cost": "freemium",
+   "duration": "~2 months",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Andrew Ng's modern ML foundations: supervised, unsupervised, recommenders, RL.",
+    "fr": "Les fondations modernes du ML par Andrew Ng : supervisé, non supervisé, systèmes de recommandation, RL.",
+    "de": "Andrew Ngs moderne ML-Grundlagen: überwacht, unüberwacht, Empfehlungssysteme, RL."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=dlai-ml-spec#courses"
+  },
+  {
+   "id": "openai-academy",
+   "title": "OpenAI Academy",
+   "url": "https://academy.openai.com",
+   "provider": "openai",
+   "level": "beginner",
+   "topics": [
+    "foundations",
+    "prompt"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "self-paced",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Free workshops, videos and guides from OpenAI for all levels.",
+    "fr": "Ateliers, vidéos et guides gratuits d'OpenAI pour tous les niveaux.",
+    "de": "Kostenlose Workshops, Videos und Guides von OpenAI für alle Niveaus."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=openai-academy#courses"
+  },
+  {
+   "id": "openai-prompt-guide",
+   "title": "OpenAI Prompt Engineering Guide",
+   "url": "https://platform.openai.com/docs/guides/prompt-engineering",
+   "provider": "openai",
+   "level": "beginner",
+   "topics": [
+    "prompt"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Official strategies for getting better results from GPT models.",
+    "fr": "Stratégies officielles pour obtenir de meilleurs résultats avec les modèles GPT.",
+    "de": "Offizielle Strategien für bessere Ergebnisse mit GPT-Modellen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=openai-prompt-guide#courses"
+  },
+  {
+   "id": "elements-ai",
+   "title": "Elements of AI",
+   "url": "https://www.elementsofai.com",
+   "provider": "academia",
+   "level": "beginner",
+   "topics": [
+    "foundations"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "~30h",
+   "alsoAvailableIn": [
+    "fr",
+    "de"
+   ],
+   "description": {
+    "en": "University of Helsinki's free online course, taken by more than a million people.",
+    "fr": "Le cours en ligne gratuit de l'Université d'Helsinki, suivi par plus d'un million de personnes — disponible en français.",
+    "de": "Der kostenlose Onlinekurs der Universität Helsinki, absolviert von über einer Million Menschen — auch auf Deutsch."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=elements-ai#courses"
+  },
+  {
+   "id": "mit-6s191",
+   "title": "MIT 6.S191 Introduction to Deep Learning",
+   "url": "http://introtodeeplearning.com",
+   "provider": "academia",
+   "level": "beginner",
+   "topics": [
+    "foundations",
+    "llm"
+   ],
+   "format": "video",
+   "cost": "free",
+   "duration": "~10h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "MIT's yearly bootcamp: lectures + labs on deep learning, LLMs and generative models.",
+    "fr": "Le bootcamp annuel du MIT : cours + travaux pratiques sur le deep learning, les LLM et les modèles génératifs.",
+    "de": "Das jährliche Bootcamp des MIT: Vorlesungen + Labs zu Deep Learning, LLMs und generativen Modellen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=mit-6s191#courses"
+  },
+  {
+   "id": "3b1b-nn",
+   "title": "Neural Networks series (3Blue1Brown)",
+   "url": "https://www.3blue1brown.com/topics/neural-networks",
+   "provider": "community",
+   "level": "beginner",
+   "topics": [
+    "foundations",
+    "llm"
+   ],
+   "format": "video",
+   "cost": "free",
+   "duration": "~3h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Beautiful visual explanations of neural nets, backprop, GPT and attention.",
+    "fr": "De superbes explications visuelles des réseaux de neurones, de la rétropropagation, de GPT et de l'attention.",
+    "de": "Wunderschöne visuelle Erklärungen zu neuronalen Netzen, Backpropagation, GPT und Attention."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=3b1b-nn#courses"
+  },
+  {
+   "id": "karpathy-intro-llm",
+   "title": "Intro to Large Language Models (Karpathy)",
+   "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g",
+   "provider": "community",
+   "level": "beginner",
+   "topics": [
+    "llm"
+   ],
+   "format": "video",
+   "cost": "free",
+   "duration": "1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "The best 1-hour overview of what LLMs are, how they're trained and where they're going.",
+    "fr": "Le meilleur aperçu en 1 heure de ce que sont les LLM, comment ils sont entraînés et où ils vont.",
+    "de": "Der beste einstündige Überblick: was LLMs sind, wie sie trainiert werden und wohin die Reise geht."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=karpathy-intro-llm#courses"
+  },
+  {
+   "id": "karpathy-deep-dive",
+   "title": "Deep Dive into LLMs like ChatGPT (Karpathy)",
+   "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI",
+   "provider": "community",
+   "level": "beginner",
+   "topics": [
+    "llm"
+   ],
+   "format": "video",
+   "cost": "free",
+   "duration": "3.5h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "General-audience deep dive: pretraining, tokenization, post-training, RLHF, hallucinations.",
+    "fr": "Plongée grand public : pré-entraînement, tokenisation, post-entraînement, RLHF, hallucinations.",
+    "de": "Deep Dive für alle: Pretraining, Tokenisierung, Post-Training, RLHF, Halluzinationen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=karpathy-deep-dive#courses"
+  },
+  {
+   "id": "promptingguide",
+   "title": "Prompt Engineering Guide (DAIR.AI)",
+   "url": "https://www.promptingguide.ai",
+   "provider": "community",
+   "level": "beginner",
+   "topics": [
+    "prompt",
+    "rag",
+    "agents"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "self-paced",
+   "alsoAvailableIn": [
+    "fr",
+    "de"
+   ],
+   "description": {
+    "en": "Encyclopedic open guide to prompting techniques, RAG and agents with paper references.",
+    "fr": "Guide ouvert et encyclopédique des techniques de prompting, du RAG et des agents, avec références aux publications.",
+    "de": "Enzyklopädischer offener Guide zu Prompting-Techniken, RAG und Agenten mit Paper-Verweisen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=promptingguide#courses"
+  },
+  {
+   "id": "kaggle-intro-ml",
+   "title": "Kaggle Learn — Intro to Machine Learning",
+   "url": "https://www.kaggle.com/learn/intro-to-machine-learning",
+   "provider": "google",
+   "level": "beginner",
+   "topics": [
+    "foundations"
+   ],
+   "format": "interactive",
+   "cost": "free",
+   "duration": "~3h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Hands-on micro-course in browser notebooks.",
+    "fr": "Micro-cours pratique dans des notebooks directement dans le navigateur.",
+    "de": "Praxisnaher Mikrokurs in Notebooks direkt im Browser."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=kaggle-intro-ml#courses"
+  },
+  {
+   "id": "llm-viz",
+   "title": "LLM Visualization (3D GPT walkthrough)",
+   "url": "https://bbycroft.net/llm",
+   "provider": "community",
+   "level": "beginner",
+   "topics": [
+    "llm"
+   ],
+   "format": "interactive",
+   "cost": "free",
+   "duration": "1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Interactive 3D visualization of every step inside a GPT-style model.",
+    "fr": "Visualisation 3D interactive de chaque étape à l'intérieur d'un modèle de type GPT.",
+    "de": "Interaktive 3D-Visualisierung jedes Schritts in einem GPT-artigen Modell."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=llm-viz#courses"
+  },
+  {
+   "id": "ollama",
+   "title": "Ollama — run models locally",
+   "url": "https://ollama.com",
+   "provider": "community",
+   "level": "beginner",
+   "topics": [
+    "local"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "15 min",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "The easiest way to download and run open models on your laptop with one command and an OpenAI-compatible API.",
+    "fr": "Le moyen le plus simple de télécharger et lancer des modèles ouverts sur votre portable, en une commande, avec une API compatible OpenAI.",
+    "de": "Der einfachste Weg, offene Modelle mit einem Befehl auf dem Laptop zu laden und auszuführen — mit OpenAI-kompatibler API."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=ollama#courses"
+  },
+  {
+   "id": "lmstudio",
+   "title": "LM Studio",
+   "url": "https://lmstudio.ai/docs",
+   "provider": "community",
+   "level": "beginner",
+   "topics": [
+    "local"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "15 min",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Desktop app to discover, download and chat with local models; includes a local server.",
+    "fr": "Application de bureau pour découvrir, télécharger et discuter avec des modèles locaux ; inclut un serveur local.",
+    "de": "Desktop-App zum Entdecken, Herunterladen und Chatten mit lokalen Modellen; inklusive lokalem Server."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=lmstudio#courses"
+  },
+  {
+   "id": "open-webui",
+   "title": "Open WebUI",
+   "url": "https://github.com/open-webui/open-webui",
+   "provider": "community",
+   "level": "beginner",
+   "topics": [
+    "local"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "30 min",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Self-hosted ChatGPT-like interface for Ollama & OpenAI-compatible backends, with RAG built in.",
+    "fr": "Interface auto-hébergée de type ChatGPT pour Ollama et les backends compatibles OpenAI, avec RAG intégré.",
+    "de": "Selbst gehostete ChatGPT-ähnliche Oberfläche für Ollama & OpenAI-kompatible Backends, mit integriertem RAG."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=open-webui#courses"
+  },
+  {
+   "id": "llama-docs",
+   "title": "Llama Docs — Getting Started",
+   "url": "https://www.llama.com/docs/overview",
+   "provider": "meta",
+   "level": "beginner",
+   "topics": [
+    "local",
+    "llm"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Official guides to download, run, prompt and fine-tune Llama models.",
+    "fr": "Guides officiels pour télécharger, exécuter, prompter et fine-tuner les modèles Llama.",
+    "de": "Offizielle Guides zum Herunterladen, Ausführen, Prompten und Fine-Tunen von Llama-Modellen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=llama-docs#courses"
+  },
+  {
+   "id": "aws-skillbuilder",
+   "title": "AWS Skill Builder — Generative AI",
+   "url": "https://skillbuilder.aws",
+   "provider": "aws",
+   "level": "beginner",
+   "topics": [
+    "foundations",
+    "llm"
+   ],
+   "format": "course",
+   "cost": "freemium",
+   "duration": "self-paced",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Free and subscription courses on GenAI fundamentals and Amazon Bedrock.",
+    "fr": "Cours gratuits et sur abonnement sur les fondamentaux de l'IA générative et Amazon Bedrock.",
+    "de": "Kostenlose und Abo-Kurse zu GenAI-Grundlagen und Amazon Bedrock."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=aws-skillbuilder#courses"
+  },
+  {
+   "id": "bluedot",
+   "title": "AI Safety Fundamentals (BlueDot Impact)",
+   "url": "https://bluedot.org",
+   "provider": "community",
+   "level": "beginner",
+   "topics": [
+    "safety"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "~8 weeks",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Cohort-based courses on AI alignment and governance.",
+    "fr": "Cours en cohorte sur l'alignement et la gouvernance de l'IA.",
+    "de": "Kohortenbasierte Kurse zu KI-Alignment und KI-Governance."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=bluedot#courses"
+  },
+  {
+   "id": "anth-courses",
+   "title": "Anthropic Courses: API, Prompting, Evals, Tool Use",
+   "url": "https://github.com/anthropics/courses",
+   "provider": "anthropic",
+   "level": "intermediate",
+   "topics": [
+    "prompt",
+    "llmops",
+    "agents"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "~10h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Five notebook courses: API fundamentals, prompt engineering, real-world prompting, prompt evaluations and tool use.",
+    "fr": "Cinq cours en notebooks : fondamentaux de l'API, prompt engineering, prompting en conditions réelles, évaluation de prompts et appels d'outils.",
+    "de": "Fünf Notebook-Kurse: API-Grundlagen, Prompt Engineering, Prompting in der Praxis, Prompt-Evaluierung und Tool-Nutzung."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=anth-courses#courses"
+  },
+  {
+   "id": "anth-cookbook",
+   "title": "Claude Cookbooks",
+   "url": "https://github.com/anthropics/anthropic-cookbook",
+   "provider": "anthropic",
+   "level": "intermediate",
+   "topics": [
+    "rag",
+    "agents",
+    "llm"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "self-paced",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Recipes for RAG, tool use, sub-agents, structured output, vision, prompt caching and more.",
+    "fr": "Recettes pour RAG, appels d'outils, sous-agents, sorties structurées, vision, prompt caching et plus.",
+    "de": "Rezepte für RAG, Tool-Nutzung, Sub-Agenten, strukturierte Ausgaben, Vision, Prompt Caching und mehr."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=anth-cookbook#courses"
+  },
+  {
+   "id": "anth-effective-agents",
+   "title": "Building Effective Agents",
+   "url": "https://www.anthropic.com/engineering/building-effective-agents",
+   "provider": "anthropic",
+   "level": "intermediate",
+   "topics": [
+    "agents"
+   ],
+   "format": "article",
+   "cost": "free",
+   "duration": "30 min",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Must-read: workflows vs. agents, prompt chaining, routing, orchestrator-workers, evaluator-optimizer.",
+    "fr": "Incontournable : workflows vs agents, chaînage de prompts, routage, orchestrateur-workers, évaluateur-optimiseur.",
+    "de": "Pflichtlektüre: Workflows vs. Agenten, Prompt-Verkettung, Routing, Orchestrator-Worker, Evaluator-Optimizer."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=anth-effective-agents#courses"
+  },
+  {
+   "id": "anth-cc-best",
+   "title": "Claude Code: Best Practices for Agentic Coding",
+   "url": "https://www.anthropic.com/engineering/claude-code-best-practices",
+   "provider": "anthropic",
+   "level": "intermediate",
+   "topics": [
+    "harness"
+   ],
+   "format": "article",
+   "cost": "free",
+   "duration": "30 min",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "CLAUDE.md files, explore-plan-code-commit, TDD with agents, headless mode and multi-agent workflows.",
+    "fr": "Fichiers CLAUDE.md, explorer-planifier-coder-committer, TDD avec des agents, mode headless et workflows multi-agents.",
+    "de": "CLAUDE.md-Dateien, Erkunden-Planen-Coden-Committen, TDD mit Agenten, Headless-Modus und Multi-Agenten-Workflows."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=anth-cc-best#courses"
+  },
+  {
+   "id": "claude-code-docs",
+   "title": "Claude Code Documentation",
+   "url": "https://docs.claude.com/en/docs/claude-code/overview",
+   "provider": "anthropic",
+   "level": "intermediate",
+   "topics": [
+    "harness",
+    "agents"
+   ],
+   "format": "docs",
+   "cost": "freemium",
+   "duration": "self-paced",
+   "alsoAvailableIn": [
+    "fr",
+    "de"
+   ],
+   "description": {
+    "en": "The agentic coding tool: memory, hooks, subagents, skills, MCP, permissions and the SDK.",
+    "fr": "L'outil de codage agentique : mémoire, hooks, sous-agents, skills, MCP, permissions et SDK.",
+    "de": "Das agentische Coding-Tool: Gedächtnis, Hooks, Sub-Agenten, Skills, MCP, Berechtigungen und das SDK."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=claude-code-docs#courses"
+  },
+  {
+   "id": "mcp-docs",
+   "title": "Model Context Protocol (MCP)",
+   "url": "https://modelcontextprotocol.io",
+   "provider": "anthropic",
+   "level": "intermediate",
+   "topics": [
+    "agents",
+    "harness"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "2h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Open standard to connect AI apps to tools and data. Spec, SDKs and server/client tutorials.",
+    "fr": "Standard ouvert pour connecter les applications d'IA à des outils et des données. Spécification, SDK et tutoriels serveur/client.",
+    "de": "Offener Standard, um KI-Apps mit Tools und Daten zu verbinden. Spezifikation, SDKs und Server-/Client-Tutorials."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=mcp-docs#courses"
+  },
+  {
+   "id": "dlai-mcp",
+   "title": "MCP: Build Rich-Context AI Apps with Anthropic",
+   "url": "https://www.deeplearning.ai/short-courses/mcp-build-rich-context-ai-apps-with-anthropic/",
+   "provider": "deeplearningai",
+   "level": "intermediate",
+   "topics": [
+    "agents",
+    "harness"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "~1.5h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Build MCP servers and clients and connect them to a chatbot.",
+    "fr": "Construisez des serveurs et clients MCP et connectez-les à un chatbot.",
+    "de": "MCP-Server und -Clients bauen und mit einem Chatbot verbinden."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=dlai-mcp#courses"
+  },
+  {
+   "id": "dlai-claude-code",
+   "title": "Claude Code: A Highly Agentic Coding Assistant",
+   "url": "https://www.deeplearning.ai/short-courses/claude-code-a-highly-agentic-coding-assistant/",
+   "provider": "deeplearningai",
+   "level": "intermediate",
+   "topics": [
+    "harness"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "~2h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Hands-on workflows with Claude Code: context, subagents, hooks, MCP, GitHub integration.",
+    "fr": "Workflows pratiques avec Claude Code : contexte, sous-agents, hooks, MCP, intégration GitHub.",
+    "de": "Praxis-Workflows mit Claude Code: Kontext, Sub-Agenten, Hooks, MCP, GitHub-Integration."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=dlai-claude-code#courses"
+  },
+  {
+   "id": "dlai-agentic",
+   "title": "Agentic AI (Andrew Ng)",
+   "url": "https://www.deeplearning.ai/courses/agentic-ai/",
+   "provider": "deeplearningai",
+   "level": "intermediate",
+   "topics": [
+    "agents"
+   ],
+   "format": "course",
+   "cost": "freemium",
+   "duration": "~6h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Design patterns: reflection, tool use, planning, multi-agent; plus evals and error analysis.",
+    "fr": "Design patterns : réflexion, appels d'outils, planification, multi-agents ; plus évaluations et analyse d'erreurs.",
+    "de": "Design Patterns: Reflexion, Tool-Nutzung, Planung, Multi-Agenten; dazu Evals und Fehleranalyse."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=dlai-agentic#courses"
+  },
+  {
+   "id": "dlai-genai-llms",
+   "title": "Generative AI with Large Language Models",
+   "url": "https://www.deeplearning.ai/courses/generative-ai-with-llms/",
+   "provider": "deeplearningai",
+   "level": "intermediate",
+   "topics": [
+    "llm",
+    "finetune"
+   ],
+   "format": "course",
+   "cost": "freemium",
+   "duration": "~16h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "With AWS: LLM lifecycle, pretraining, scaling laws, fine-tuning, PEFT, RLHF.",
+    "fr": "Avec AWS : cycle de vie d'un LLM, pré-entraînement, lois d'échelle, fine-tuning, PEFT, RLHF.",
+    "de": "Mit AWS: LLM-Lebenszyklus, Pretraining, Skalierungsgesetze, Fine-Tuning, PEFT, RLHF."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=dlai-genai-llms#courses"
+  },
+  {
+   "id": "dlai-langchain",
+   "title": "LangChain for LLM Application Development",
+   "url": "https://www.deeplearning.ai/short-courses/langchain-for-llm-application-development/",
+   "provider": "deeplearningai",
+   "level": "intermediate",
+   "topics": [
+    "rag",
+    "agents"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "~1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Models, prompts, memory, chains, Q&A over documents and agents.",
+    "fr": "Modèles, prompts, mémoire, chaînes, questions-réponses sur documents et agents.",
+    "de": "Modelle, Prompts, Gedächtnis, Chains, Fragen & Antworten über Dokumente und Agenten."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=dlai-langchain#courses"
+  },
+  {
+   "id": "dlai-adv-rag",
+   "title": "Building and Evaluating Advanced RAG",
+   "url": "https://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag/",
+   "provider": "deeplearningai",
+   "level": "intermediate",
+   "topics": [
+    "rag",
+    "llmops"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "~1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Sentence-window and auto-merging retrieval plus the RAG triad of evaluation metrics.",
+    "fr": "Récupération par fenêtre de phrases et fusion automatique, plus la triade d'évaluation du RAG.",
+    "de": "Sentence-Window- und Auto-Merging-Retrieval plus die RAG-Triade der Evaluierungsmetriken."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=dlai-adv-rag#courses"
+  },
+  {
+   "id": "dlai-langgraph",
+   "title": "AI Agents in LangGraph",
+   "url": "https://www.deeplearning.ai/short-courses/ai-agents-in-langgraph/",
+   "provider": "deeplearningai",
+   "level": "intermediate",
+   "topics": [
+    "agents"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "~1.5h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Build an agent from scratch, then with LangGraph: persistence, human-in-the-loop, search tools.",
+    "fr": "Construisez un agent de zéro, puis avec LangGraph : persistance, humain dans la boucle, outils de recherche.",
+    "de": "Einen Agenten von Grund auf bauen, dann mit LangGraph: Persistenz, Human-in-the-Loop, Such-Tools."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=dlai-langgraph#courses"
+  },
+  {
+   "id": "dlai-short",
+   "title": "DeepLearning.AI Short Courses (catalog)",
+   "url": "https://www.deeplearning.ai/short-courses/",
+   "provider": "deeplearningai",
+   "level": "intermediate",
+   "topics": [
+    "llm",
+    "rag",
+    "agents",
+    "llmops"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "1–2h each",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Fresh 1–2h courses every month from top AI companies. Bookmark this one.",
+    "fr": "De nouveaux cours de 1–2 h chaque mois, créés avec les grandes entreprises de l'IA. À mettre en favori.",
+    "de": "Jeden Monat neue 1–2-stündige Kurse von führenden KI-Unternehmen. Unbedingt als Lesezeichen speichern."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=dlai-short#courses"
+  },
+  {
+   "id": "hf-llm-course",
+   "title": "Hugging Face LLM Course",
+   "url": "https://huggingface.co/learn/llm-course",
+   "provider": "huggingface",
+   "level": "intermediate",
+   "topics": [
+    "llm",
+    "finetune"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "~20h",
+   "alsoAvailableIn": [
+    "fr"
+   ],
+   "description": {
+    "en": "Transformers, tokenizers, datasets, fine-tuning, reasoning models — from the open-source leaders.",
+    "fr": "Transformers, tokenizers, datasets, fine-tuning, modèles de raisonnement — par les leaders de l'open source (partiellement en français).",
+    "de": "Transformer, Tokenizer, Datasets, Fine-Tuning, Reasoning-Modelle — von den Open-Source-Vorreitern."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=hf-llm-course#courses"
+  },
+  {
+   "id": "hf-agents",
+   "title": "Hugging Face Agents Course",
+   "url": "https://huggingface.co/learn/agents-course",
+   "provider": "huggingface",
+   "level": "intermediate",
+   "topics": [
+    "agents"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "~15h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Certified course: agent fundamentals, smolagents, LlamaIndex, LangGraph, final project.",
+    "fr": "Cours certifiant : fondamentaux des agents, smolagents, LlamaIndex, LangGraph, projet final.",
+    "de": "Zertifizierter Kurs: Agenten-Grundlagen, smolagents, LlamaIndex, LangGraph, Abschlussprojekt."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=hf-agents#courses"
+  },
+  {
+   "id": "hf-mcp",
+   "title": "Hugging Face MCP Course",
+   "url": "https://huggingface.co/learn/mcp-course",
+   "provider": "huggingface",
+   "level": "intermediate",
+   "topics": [
+    "agents",
+    "harness"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "~6h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Learn MCP from basics to building and deploying MCP-powered apps.",
+    "fr": "Apprenez MCP des bases jusqu'à la création et au déploiement d'applications propulsées par MCP.",
+    "de": "MCP von den Grundlagen bis zum Bauen und Deployen MCP-basierter Apps."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=hf-mcp#courses"
+  },
+  {
+   "id": "hf-transformers",
+   "title": "Transformers Library Docs",
+   "url": "https://huggingface.co/docs/transformers",
+   "provider": "huggingface",
+   "level": "intermediate",
+   "topics": [
+    "llm",
+    "local"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "self-paced",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Load, run and fine-tune thousands of open models in PyTorch.",
+    "fr": "Chargez, exécutez et fine-tunez des milliers de modèles ouverts en PyTorch.",
+    "de": "Tausende offene Modelle in PyTorch laden, ausführen und fine-tunen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=hf-transformers#courses"
+  },
+  {
+   "id": "kaggle-genai",
+   "title": "5-Day Gen AI Intensive (Google × Kaggle)",
+   "url": "https://www.kaggle.com/learn-guide/5-day-genai",
+   "provider": "google",
+   "level": "intermediate",
+   "topics": [
+    "llm",
+    "rag",
+    "agents",
+    "llmops"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "5 days",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Whitepapers, podcasts and codelabs: foundations, prompting, embeddings, agents, MLOps for GenAI.",
+    "fr": "Livres blancs, podcasts et codelabs : fondations, prompting, embeddings, agents, MLOps pour l'IA générative.",
+    "de": "Whitepaper, Podcasts und Codelabs: Grundlagen, Prompting, Embeddings, Agenten, MLOps für GenAI."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=kaggle-genai#courses"
+  },
+  {
+   "id": "gemini-cookbook",
+   "title": "Gemini Cookbook",
+   "url": "https://github.com/google-gemini/cookbook",
+   "provider": "google",
+   "level": "intermediate",
+   "topics": [
+    "llm",
+    "agents",
+    "rag"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "self-paced",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Notebooks for function calling, long context, multimodal, grounding and live API.",
+    "fr": "Notebooks sur l'appel de fonctions, le long contexte, le multimodal, l'ancrage et la Live API.",
+    "de": "Notebooks zu Function Calling, langem Kontext, Multimodalität, Grounding und Live API."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=gemini-cookbook#courses"
+  },
+  {
+   "id": "google-adk",
+   "title": "Agent Development Kit (ADK)",
+   "url": "https://google.github.io/adk-docs/",
+   "provider": "google",
+   "level": "intermediate",
+   "topics": [
+    "agents"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "self-paced",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Google's open-source framework to build, evaluate and deploy multi-agent systems.",
+    "fr": "Le framework open source de Google pour construire, évaluer et déployer des systèmes multi-agents.",
+    "de": "Googles Open-Source-Framework, um Multi-Agenten-Systeme zu bauen, zu evaluieren und zu deployen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=google-adk#courses"
+  },
+  {
+   "id": "gemma-docs",
+   "title": "Gemma Open Models Docs",
+   "url": "https://ai.google.dev/gemma",
+   "provider": "google",
+   "level": "intermediate",
+   "topics": [
+    "local",
+    "finetune"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "self-paced",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Run and fine-tune Google's open Gemma family on laptops, phones and servers.",
+    "fr": "Exécutez et fine-tunez la famille ouverte Gemma de Google sur portables, téléphones et serveurs.",
+    "de": "Googles offene Gemma-Familie auf Laptops, Smartphones und Servern ausführen und fine-tunen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=gemma-docs#courses"
+  },
+  {
+   "id": "gemini-cli",
+   "title": "Gemini CLI",
+   "url": "https://github.com/google-gemini/gemini-cli",
+   "provider": "google",
+   "level": "intermediate",
+   "topics": [
+    "harness"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Open-source terminal coding agent — a great harness to read the source of.",
+    "fr": "Agent de codage open source en terminal — un excellent harness dont on peut lire le code.",
+    "de": "Open-Source-Coding-Agent fürs Terminal — ein großartiger Harness, dessen Quellcode sich zu lesen lohnt."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=gemini-cli#courses"
+  },
+  {
+   "id": "openai-cookbook",
+   "title": "OpenAI Cookbook",
+   "url": "https://cookbook.openai.com",
+   "provider": "openai",
+   "level": "intermediate",
+   "topics": [
+    "llm",
+    "rag",
+    "agents"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "self-paced",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Example code and guides: embeddings, RAG, function calling, evals, structured outputs.",
+    "fr": "Exemples de code et guides : embeddings, RAG, appels de fonctions, évaluations, sorties structurées.",
+    "de": "Codebeispiele und Guides: Embeddings, RAG, Function Calling, Evals, strukturierte Ausgaben."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=openai-cookbook#courses"
+  },
+  {
+   "id": "openai-agents-sdk",
+   "title": "OpenAI Agents SDK",
+   "url": "https://openai.github.io/openai-agents-python/",
+   "provider": "openai",
+   "level": "intermediate",
+   "topics": [
+    "agents"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "2h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Lightweight framework: agents, handoffs, guardrails, tracing.",
+    "fr": "Framework léger : agents, transferts (handoffs), garde-fous, traçage.",
+    "de": "Schlankes Framework: Agenten, Handoffs, Guardrails, Tracing."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=openai-agents-sdk#courses"
+  },
+  {
+   "id": "openai-codex",
+   "title": "OpenAI Codex Docs",
+   "url": "https://developers.openai.com/codex",
+   "provider": "openai",
+   "level": "intermediate",
+   "topics": [
+    "harness"
+   ],
+   "format": "docs",
+   "cost": "freemium",
+   "duration": "1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "OpenAI's coding agent for CLI, IDE and cloud; learn AGENTS.md and agent workflows.",
+    "fr": "L'agent de codage d'OpenAI en CLI, IDE et cloud ; découvrez AGENTS.md et les workflows d'agents.",
+    "de": "OpenAIs Coding-Agent für CLI, IDE und Cloud; lerne AGENTS.md und Agenten-Workflows kennen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=openai-codex#courses"
+  },
+  {
+   "id": "gpt-oss",
+   "title": "gpt-oss open-weight models",
+   "url": "https://github.com/openai/gpt-oss",
+   "provider": "openai",
+   "level": "intermediate",
+   "topics": [
+    "local"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "OpenAI's open-weight reasoning models with reference implementations and tool-use harmony format.",
+    "fr": "Les modèles de raisonnement à poids ouverts d'OpenAI, avec implémentations de référence et format « harmony » pour les outils.",
+    "de": "OpenAIs Reasoning-Modelle mit offenen Gewichten, inklusive Referenzimplementierungen und „harmony“-Format für Tools."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=gpt-oss#courses"
+  },
+  {
+   "id": "ms-agents-beginners",
+   "title": "AI Agents for Beginners",
+   "url": "https://github.com/microsoft/ai-agents-for-beginners",
+   "provider": "microsoft",
+   "level": "intermediate",
+   "topics": [
+    "agents"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "~12h",
+   "alsoAvailableIn": [
+    "fr",
+    "de"
+   ],
+   "description": {
+    "en": "Lessons on agentic design patterns, tool use, RAG agents, multi-agent, planning, production.",
+    "fr": "Leçons sur les design patterns agentiques, les outils, les agents RAG, le multi-agents, la planification, la production.",
+    "de": "Lektionen zu agentischen Design Patterns, Tool-Nutzung, RAG-Agenten, Multi-Agenten, Planung, Produktion."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=ms-agents-beginners#courses"
+  },
+  {
+   "id": "phi-cookbook",
+   "title": "Phi Cookbook (small language models)",
+   "url": "https://github.com/microsoft/PhiCookbook",
+   "provider": "microsoft",
+   "level": "intermediate",
+   "topics": [
+    "local",
+    "finetune"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "self-paced",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Run, fine-tune and deploy Microsoft's Phi SLMs on edge devices and cloud.",
+    "fr": "Exécutez, fine-tunez et déployez les petits modèles Phi de Microsoft en périphérie et dans le cloud.",
+    "de": "Microsofts kleine Phi-Modelle auf Edge-Geräten und in der Cloud ausführen, fine-tunen und deployen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=phi-cookbook#courses"
+  },
+  {
+   "id": "llama-cookbook",
+   "title": "Llama Cookbook",
+   "url": "https://github.com/meta-llama/llama-cookbook",
+   "provider": "meta",
+   "level": "intermediate",
+   "topics": [
+    "local",
+    "rag",
+    "finetune"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "self-paced",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Official recipes for inference, fine-tuning, RAG and end-to-end apps with Llama.",
+    "fr": "Recettes officielles pour l'inférence, le fine-tuning, le RAG et des applications complètes avec Llama.",
+    "de": "Offizielle Rezepte für Inferenz, Fine-Tuning, RAG und komplette Apps mit Llama."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=llama-cookbook#courses"
+  },
+  {
+   "id": "mistral-docs",
+   "title": "Mistral AI Docs",
+   "url": "https://docs.mistral.ai",
+   "provider": "mistral",
+   "level": "intermediate",
+   "topics": [
+    "llm",
+    "local"
+   ],
+   "format": "docs",
+   "cost": "freemium",
+   "duration": "self-paced",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "API and open-weight model guides: function calling, fine-tuning, self-deployment.",
+    "fr": "Guides de l'API et des modèles ouverts : appels de fonctions, fine-tuning, auto-déploiement.",
+    "de": "Guides zu API und offenen Modellen: Function Calling, Fine-Tuning, Self-Deployment."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=mistral-docs#courses"
+  },
+  {
+   "id": "langchain-academy",
+   "title": "LangChain Academy — Intro to LangGraph",
+   "url": "https://academy.langchain.com",
+   "provider": "langchain",
+   "level": "intermediate",
+   "topics": [
+    "agents"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "~6h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Free official courses on building stateful agents with LangGraph.",
+    "fr": "Cours officiels gratuits pour construire des agents avec état grâce à LangGraph.",
+    "de": "Kostenlose offizielle Kurse zum Bau zustandsbehafteter Agenten mit LangGraph."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=langchain-academy#courses"
+  },
+  {
+   "id": "langgraph-docs",
+   "title": "LangGraph Docs",
+   "url": "https://langchain-ai.github.io/langgraph/",
+   "provider": "langchain",
+   "level": "intermediate",
+   "topics": [
+    "agents"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "self-paced",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Low-level orchestration framework for controllable, durable agents.",
+    "fr": "Framework d'orchestration bas niveau pour des agents contrôlables et durables.",
+    "de": "Low-Level-Orchestrierungs-Framework für steuerbare, langlebige Agenten."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=langgraph-docs#courses"
+  },
+  {
+   "id": "llamaindex",
+   "title": "LlamaIndex Docs",
+   "url": "https://docs.llamaindex.ai",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "rag",
+    "agents"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "self-paced",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Data framework for RAG: ingestion, indexing, query engines and agent workflows.",
+    "fr": "Framework de données pour le RAG : ingestion, indexation, moteurs de requête et workflows d'agents.",
+    "de": "Daten-Framework für RAG: Ingestion, Indexierung, Query Engines und Agenten-Workflows."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=llamaindex#courses"
+  },
+  {
+   "id": "pinecone-learn",
+   "title": "Pinecone Learning Center",
+   "url": "https://www.pinecone.io/learn/",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "rag"
+   ],
+   "format": "article",
+   "cost": "free",
+   "duration": "self-paced",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Great free articles on embeddings, vector search, chunking, hybrid search and reranking.",
+    "fr": "Excellents articles gratuits sur les embeddings, la recherche vectorielle, le découpage, la recherche hybride et le reranking.",
+    "de": "Großartige kostenlose Artikel zu Embeddings, Vektorsuche, Chunking, hybrider Suche und Reranking."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=pinecone-learn#courses"
+  },
+  {
+   "id": "weaviate-academy",
+   "title": "Weaviate Academy",
+   "url": "https://weaviate.io/developers/academy",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "rag"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "self-paced",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Short free courses on vector databases and semantic search.",
+    "fr": "Cours courts et gratuits sur les bases vectorielles et la recherche sémantique.",
+    "de": "Kurze kostenlose Kurse zu Vektordatenbanken und semantischer Suche."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=weaviate-academy#courses"
+  },
+  {
+   "id": "illustrated-transformer",
+   "title": "The Illustrated Transformer",
+   "url": "https://jalammar.github.io/illustrated-transformer/",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "llm"
+   ],
+   "format": "article",
+   "cost": "free",
+   "duration": "45 min",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "The legendary visual explanation of self-attention and the transformer.",
+    "fr": "La légendaire explication visuelle de l'auto-attention et du transformer.",
+    "de": "Die legendäre visuelle Erklärung von Self-Attention und dem Transformer."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=illustrated-transformer#courses"
+  },
+  {
+   "id": "karpathy-zth",
+   "title": "Neural Networks: Zero to Hero (Karpathy)",
+   "url": "https://karpathy.ai/zero-to-hero.html",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "foundations",
+    "llm"
+   ],
+   "format": "video",
+   "cost": "free",
+   "duration": "~20h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Build backprop, makemore and GPT from scratch in code. The best hands-on LLM internals course.",
+    "fr": "Codez la rétropropagation, makemore et GPT de zéro. Le meilleur cours pratique sur les entrailles des LLM.",
+    "de": "Backprop, makemore und GPT von Grund auf programmieren. Der beste Praxiskurs zu LLM-Interna."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=karpathy-zth#courses"
+  },
+  {
+   "id": "karpathy-gpt",
+   "title": "Let's build GPT: from scratch, in code",
+   "url": "https://www.youtube.com/watch?v=kCc8FmEb1nY",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "llm"
+   ],
+   "format": "video",
+   "cost": "free",
+   "duration": "2h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Code a transformer language model step by step.",
+    "fr": "Codez pas à pas un modèle de langage transformer.",
+    "de": "Ein Transformer-Sprachmodell Schritt für Schritt programmieren."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=karpathy-gpt#courses"
+  },
+  {
+   "id": "3b1b-gpt",
+   "title": "But what is a GPT? (3Blue1Brown)",
+   "url": "https://www.youtube.com/watch?v=wjZofJX0v4M",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "llm"
+   ],
+   "format": "video",
+   "cost": "free",
+   "duration": "27 min",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Visual intro to transformers, embeddings and next-token prediction.",
+    "fr": "Introduction visuelle aux transformers, embeddings et à la prédiction du prochain token.",
+    "de": "Visuelle Einführung in Transformer, Embeddings und Next-Token-Vorhersage."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=3b1b-gpt#courses"
+  },
+  {
+   "id": "3b1b-attention",
+   "title": "Attention in transformers, visually explained",
+   "url": "https://www.youtube.com/watch?v=eMlx5fFNoYc",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "llm"
+   ],
+   "format": "video",
+   "cost": "free",
+   "duration": "26 min",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Queries, keys, values and multi-head attention — visually.",
+    "fr": "Requêtes, clés, valeurs et attention multi-têtes — en images.",
+    "de": "Queries, Keys, Values und Multi-Head-Attention — visuell erklärt."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=3b1b-attention#courses"
+  },
+  {
+   "id": "fastai",
+   "title": "Practical Deep Learning for Coders (fast.ai)",
+   "url": "https://course.fast.ai",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "foundations"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "~30h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Top-down, code-first deep learning course used by thousands of practitioners.",
+    "fr": "Cours de deep learning « top-down » axé sur le code, suivi par des milliers de praticiens.",
+    "de": "Top-down, Code-first-Deep-Learning-Kurs, den Tausende Praktiker genutzt haben."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=fastai#courses"
+  },
+  {
+   "id": "dlai-dl-spec",
+   "title": "Deep Learning Specialization",
+   "url": "https://www.deeplearning.ai/courses/deep-learning-specialization/",
+   "provider": "deeplearningai",
+   "level": "intermediate",
+   "topics": [
+    "foundations"
+   ],
+   "format": "course",
+   "cost": "freemium",
+   "duration": "~3 months",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "CNNs, RNNs, transformers and how to structure ML projects.",
+    "fr": "CNN, RNN, transformers et comment structurer des projets de ML.",
+    "de": "CNNs, RNNs, Transformer und wie man ML-Projekte strukturiert."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=dlai-dl-spec#courses"
+  },
+  {
+   "id": "raschka-scratch",
+   "title": "Build a Large Language Model (From Scratch)",
+   "url": "https://github.com/rasbt/LLMs-from-scratch",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "llm",
+    "finetune"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "~30h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Code for Sebastian Raschka's book: tokenizer, attention, GPT, pretraining, fine-tuning (book is paid, code is free).",
+    "fr": "Le code du livre de Sebastian Raschka : tokenizer, attention, GPT, pré-entraînement, fine-tuning (livre payant, code gratuit).",
+    "de": "Code zu Sebastian Raschkas Buch: Tokenizer, Attention, GPT, Pretraining, Fine-Tuning (Buch kostenpflichtig, Code kostenlos)."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=raschka-scratch#courses"
+  },
+  {
+   "id": "mlabonne",
+   "title": "The LLM Course (Maxime Labonne)",
+   "url": "https://github.com/mlabonne/llm-course",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "llm",
+    "finetune",
+    "local"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "self-paced",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Roadmaps + notebooks: LLM fundamentals, the LLM scientist and the LLM engineer tracks.",
+    "fr": "Feuilles de route + notebooks : fondamentaux des LLM, parcours « LLM scientist » et « LLM engineer ».",
+    "de": "Roadmaps + Notebooks: LLM-Grundlagen, die Tracks „LLM Scientist“ und „LLM Engineer“."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=mlabonne#courses"
+  },
+  {
+   "id": "unsloth",
+   "title": "Unsloth Docs — fast fine-tuning",
+   "url": "https://docs.unsloth.ai",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "finetune",
+    "local"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "2h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Fine-tune open models 2× faster with less VRAM; free Colab notebooks for LoRA/QLoRA.",
+    "fr": "Fine-tunez des modèles ouverts 2× plus vite avec moins de VRAM ; notebooks Colab gratuits pour LoRA/QLoRA.",
+    "de": "Offene Modelle 2× schneller mit weniger VRAM fine-tunen; kostenlose Colab-Notebooks für LoRA/QLoRA."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=unsloth#courses"
+  },
+  {
+   "id": "llamacpp",
+   "title": "llama.cpp",
+   "url": "https://github.com/ggml-org/llama.cpp",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "local"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "The C/C++ engine behind most local AI: GGUF format, quantization, CPU/GPU/Metal inference, server.",
+    "fr": "Le moteur C/C++ derrière la plupart de l'IA locale : format GGUF, quantification, inférence CPU/GPU/Metal, serveur.",
+    "de": "Die C/C++-Engine hinter den meisten lokalen KI-Setups: GGUF-Format, Quantisierung, CPU-/GPU-/Metal-Inferenz, Server."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=llamacpp#courses"
+  },
+  {
+   "id": "mlx",
+   "title": "MLX & mlx-lm (Apple silicon)",
+   "url": "https://github.com/ml-explore/mlx-lm",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "local",
+    "finetune"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Run and fine-tune LLMs efficiently on Macs with unified memory.",
+    "fr": "Exécutez et fine-tunez des LLM efficacement sur Mac grâce à la mémoire unifiée.",
+    "de": "LLMs effizient auf Macs mit Unified Memory ausführen und fine-tunen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=mlx#courses"
+  },
+  {
+   "id": "jan",
+   "title": "Jan — offline ChatGPT alternative",
+   "url": "https://jan.ai",
+   "provider": "community",
+   "level": "beginner",
+   "topics": [
+    "local"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "15 min",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Open-source desktop app that runs models 100% offline.",
+    "fr": "Application de bureau open source qui fait tourner les modèles 100 % hors ligne.",
+    "de": "Open-Source-Desktop-App, die Modelle zu 100 % offline ausführt."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=jan#courses"
+  },
+  {
+   "id": "aider",
+   "title": "Aider — AI pair programming in your terminal",
+   "url": "https://aider.chat",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "harness"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Open-source coding agent that works with many models, including local ones.",
+    "fr": "Agent de codage open source qui fonctionne avec de nombreux modèles, y compris locaux.",
+    "de": "Open-Source-Coding-Agent, der mit vielen Modellen funktioniert, auch mit lokalen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=aider#courses"
+  },
+  {
+   "id": "agents-md",
+   "title": "AGENTS.md — instructions for coding agents",
+   "url": "https://agents.md",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "harness"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "15 min",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Open format to give coding agents project context, adopted by many tools.",
+    "fr": "Format ouvert pour donner le contexte d'un projet aux agents de codage, adopté par de nombreux outils.",
+    "de": "Offenes Format, um Coding-Agenten Projektkontext zu geben — von vielen Tools übernommen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=agents-md#courses"
+  },
+  {
+   "id": "weng-agents",
+   "title": "LLM Powered Autonomous Agents (Lilian Weng)",
+   "url": "https://lilianweng.github.io/posts/2023-06-23-agent/",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "agents"
+   ],
+   "format": "article",
+   "cost": "free",
+   "duration": "1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Foundational overview: planning, memory, tool use, with references.",
+    "fr": "Panorama fondateur : planification, mémoire, appels d'outils, avec références.",
+    "de": "Grundlegender Überblick: Planung, Gedächtnis, Tool-Nutzung, mit Quellen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=weng-agents#courses"
+  },
+  {
+   "id": "hamel-evals",
+   "title": "Your AI Product Needs Evals (Hamel Husain)",
+   "url": "https://hamel.dev/blog/posts/evals/",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "llmops"
+   ],
+   "format": "article",
+   "cost": "free",
+   "duration": "45 min",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Practical guide to building eval systems: unit tests, LLM-as-judge, error analysis.",
+    "fr": "Guide pratique pour bâtir un système d'évaluation : tests unitaires, LLM-juge, analyse d'erreurs.",
+    "de": "Praxis-Guide zum Aufbau von Eval-Systemen: Unit-Tests, LLM-as-Judge, Fehleranalyse."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=hamel-evals#courses"
+  },
+  {
+   "id": "ragas",
+   "title": "Ragas — RAG evaluation",
+   "url": "https://docs.ragas.io",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "rag",
+    "llmops"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Metrics for faithfulness, answer relevancy, context precision/recall.",
+    "fr": "Métriques de fidélité, de pertinence des réponses, de précision/rappel du contexte.",
+    "de": "Metriken für Faithfulness, Antwortrelevanz, Kontext-Precision/-Recall."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=ragas#courses"
+  },
+  {
+   "id": "fsdl-llm",
+   "title": "Full Stack LLM Bootcamp",
+   "url": "https://fullstackdeeplearning.com/llm-bootcamp/",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "llmops",
+    "prompt",
+    "rag"
+   ],
+   "format": "video",
+   "cost": "free",
+   "duration": "~10h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Prompting, augmenting, UX, LLMOps, and shipping LLM products.",
+    "fr": "Prompting, augmentation, UX, LLMOps et mise en production de produits LLM.",
+    "de": "Prompting, Augmentierung, UX, LLMOps und das Ausliefern von LLM-Produkten."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=fsdl-llm#courses"
+  },
+  {
+   "id": "owasp-llm",
+   "title": "OWASP Top 10 for LLM Applications",
+   "url": "https://genai.owasp.org/llm-top-10/",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "safety"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Prompt injection, data leakage, excessive agency... the security checklist every AI engineer needs.",
+    "fr": "Injection de prompt, fuite de données, agentivité excessive… la checklist sécurité de tout ingénieur IA.",
+    "de": "Prompt Injection, Datenlecks, übermäßige Handlungsfreiheit … die Sicherheits-Checkliste für jeden AI Engineer."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=owasp-llm#courses"
+  },
+  {
+   "id": "cs229",
+   "title": "Stanford CS229 Machine Learning",
+   "url": "https://cs229.stanford.edu",
+   "provider": "academia",
+   "level": "intermediate",
+   "topics": [
+    "foundations"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "~40h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Rigorous ML theory: supervised learning, kernels, learning theory, unsupervised, RL.",
+    "fr": "Théorie rigoureuse du ML : apprentissage supervisé, noyaux, théorie de l'apprentissage, non supervisé, RL.",
+    "de": "Fundierte ML-Theorie: überwachtes Lernen, Kernel, Lerntheorie, unüberwachtes Lernen, RL."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=cs229#courses"
+  },
+  {
+   "id": "bedrock-docs",
+   "title": "Amazon Bedrock User Guide",
+   "url": "https://docs.aws.amazon.com/bedrock/",
+   "provider": "aws",
+   "level": "intermediate",
+   "topics": [
+    "llm",
+    "rag",
+    "agents"
+   ],
+   "format": "docs",
+   "cost": "freemium",
+   "duration": "self-paced",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Use foundation models, knowledge bases (RAG), agents and guardrails on AWS.",
+    "fr": "Utilisez des modèles de fondation, des bases de connaissances (RAG), des agents et des garde-fous sur AWS.",
+    "de": "Foundation Models, Knowledge Bases (RAG), Agenten und Guardrails auf AWS nutzen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=bedrock-docs#courses"
+  },
+  {
+   "id": "nvidia-dli",
+   "title": "NVIDIA Deep Learning Institute",
+   "url": "https://www.nvidia.com/en-us/training/",
+   "provider": "nvidia",
+   "level": "intermediate",
+   "topics": [
+    "foundations",
+    "llm",
+    "local"
+   ],
+   "format": "course",
+   "cost": "freemium",
+   "duration": "self-paced",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Self-paced and instructor-led courses on GenAI, RAG, accelerated computing; some free.",
+    "fr": "Cours en autonomie et avec formateur sur l'IA générative, le RAG, le calcul accéléré ; certains gratuits.",
+    "de": "Selbstlern- und Präsenzkurse zu GenAI, RAG und beschleunigtem Rechnen; teilweise kostenlos."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=nvidia-dli#courses"
+  },
+  {
+   "id": "qwen",
+   "title": "Qwen open models (GitHub)",
+   "url": "https://github.com/QwenLM",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "local"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Alibaba's popular open-weight family: chat, coder, vision, reasoning in many sizes.",
+    "fr": "La famille ouverte populaire d'Alibaba : chat, code, vision, raisonnement, en de nombreuses tailles.",
+    "de": "Alibabas beliebte offene Modellfamilie: Chat, Code, Vision, Reasoning in vielen Größen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=qwen#courses"
+  },
+  {
+   "id": "anth-context-eng",
+   "title": "Effective Context Engineering for AI Agents",
+   "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+   "provider": "anthropic",
+   "level": "professional",
+   "topics": [
+    "harness",
+    "agents"
+   ],
+   "format": "article",
+   "cost": "free",
+   "duration": "40 min",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Treat context as a finite resource: compaction, note-taking, just-in-time retrieval, sub-agents.",
+    "fr": "Traiter le contexte comme une ressource finie : compaction, prise de notes, récupération juste-à-temps, sous-agents.",
+    "de": "Kontext als endliche Ressource behandeln: Compaction, Notizen, Just-in-time-Retrieval, Sub-Agenten."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=anth-context-eng#courses"
+  },
+  {
+   "id": "anth-tools-agents",
+   "title": "Writing Effective Tools for Agents",
+   "url": "https://www.anthropic.com/engineering/writing-tools-for-agents",
+   "provider": "anthropic",
+   "level": "professional",
+   "topics": [
+    "harness",
+    "agents"
+   ],
+   "format": "article",
+   "cost": "free",
+   "duration": "30 min",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Design, evaluate and optimize tools (and MCP servers) with agents in the loop.",
+    "fr": "Concevoir, évaluer et optimiser des outils (et des serveurs MCP) avec des agents dans la boucle.",
+    "de": "Tools (und MCP-Server) mit Agenten im Loop entwerfen, evaluieren und optimieren."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=anth-tools-agents#courses"
+  },
+  {
+   "id": "anth-skills",
+   "title": "Equipping Agents with Agent Skills",
+   "url": "https://www.anthropic.com/engineering/equipping-agents-for-the-real-world-with-agent-skills",
+   "provider": "anthropic",
+   "level": "professional",
+   "topics": [
+    "harness"
+   ],
+   "format": "article",
+   "cost": "free",
+   "duration": "20 min",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Progressive disclosure: package instructions, scripts and resources that agents load on demand.",
+    "fr": "Divulgation progressive : empaqueter instructions, scripts et ressources que les agents chargent à la demande.",
+    "de": "Progressive Disclosure: Anweisungen, Skripte und Ressourcen bündeln, die Agenten bei Bedarf laden."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=anth-skills#courses"
+  },
+  {
+   "id": "anth-multiagent",
+   "title": "How We Built Our Multi-Agent Research System",
+   "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+   "provider": "anthropic",
+   "level": "professional",
+   "topics": [
+    "agents",
+    "harness"
+   ],
+   "format": "article",
+   "cost": "free",
+   "duration": "30 min",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Orchestrator + parallel subagents, prompting lessons, evals and production reliability.",
+    "fr": "Orchestrateur + sous-agents en parallèle, leçons de prompting, évaluations et fiabilité en production.",
+    "de": "Orchestrator + parallele Sub-Agenten, Prompting-Lektionen, Evals und Zuverlässigkeit in Produktion."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=anth-multiagent#courses"
+  },
+  {
+   "id": "anth-long-running",
+   "title": "Effective Harnesses for Long-Running Agents",
+   "url": "https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents",
+   "provider": "anthropic",
+   "level": "professional",
+   "topics": [
+    "harness"
+   ],
+   "format": "article",
+   "cost": "free",
+   "duration": "20 min",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "How to keep agents productive across many context windows: progress files, initializer agents, testing.",
+    "fr": "Garder des agents productifs sur de nombreuses fenêtres de contexte : fichiers de progression, agents d'initialisation, tests.",
+    "de": "Agenten über viele Kontextfenster hinweg produktiv halten: Fortschrittsdateien, Initializer-Agenten, Tests."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=anth-long-running#courses"
+  },
+  {
+   "id": "agent-sdk",
+   "title": "Claude Agent SDK",
+   "url": "https://docs.claude.com/en/docs/agent-sdk/overview",
+   "provider": "anthropic",
+   "level": "professional",
+   "topics": [
+    "harness",
+    "agents"
+   ],
+   "format": "docs",
+   "cost": "freemium",
+   "duration": "self-paced",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Build your own agents on the same harness that powers Claude Code: tools, permissions, sessions, subagents.",
+    "fr": "Construisez vos propres agents sur le harness qui propulse Claude Code : outils, permissions, sessions, sous-agents.",
+    "de": "Eigene Agenten auf dem Harness bauen, der Claude Code antreibt: Tools, Berechtigungen, Sessions, Sub-Agenten."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=agent-sdk#courses"
+  },
+  {
+   "id": "cs224n",
+   "title": "Stanford CS224N: NLP with Deep Learning",
+   "url": "https://web.stanford.edu/class/cs224n/",
+   "provider": "academia",
+   "level": "professional",
+   "topics": [
+    "llm",
+    "foundations"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "~40h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "The reference NLP course: word vectors, transformers, pretraining, post-training, LLM topics.",
+    "fr": "Le cours de référence en NLP : vecteurs de mots, transformers, pré-entraînement, post-entraînement, sujets LLM.",
+    "de": "Der Referenzkurs für NLP: Wortvektoren, Transformer, Pretraining, Post-Training, LLM-Themen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=cs224n#courses"
+  },
+  {
+   "id": "cs336",
+   "title": "Stanford CS336: Language Modeling from Scratch",
+   "url": "https://stanford-cs336.github.io/",
+   "provider": "academia",
+   "level": "professional",
+   "topics": [
+    "llm",
+    "finetune"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "~60h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Build every piece of an LLM: tokenizer, architecture, GPU kernels, scaling, data, alignment.",
+    "fr": "Construisez chaque brique d'un LLM : tokenizer, architecture, noyaux GPU, passage à l'échelle, données, alignement.",
+    "de": "Jeden Baustein eines LLM selbst bauen: Tokenizer, Architektur, GPU-Kernel, Skalierung, Daten, Alignment."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=cs336#courses"
+  },
+  {
+   "id": "attention-paper",
+   "title": "Attention Is All You Need (2017)",
+   "url": "https://arxiv.org/abs/1706.03762",
+   "provider": "academia",
+   "level": "professional",
+   "topics": [
+    "llm"
+   ],
+   "format": "paper",
+   "cost": "free",
+   "duration": "2h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "The paper that introduced the transformer.",
+    "fr": "La publication qui a introduit le transformer.",
+    "de": "Das Paper, das den Transformer eingeführt hat."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=attention-paper#courses"
+  },
+  {
+   "id": "rag-paper",
+   "title": "Retrieval-Augmented Generation (Lewis et al., 2020)",
+   "url": "https://arxiv.org/abs/2005.11401",
+   "provider": "academia",
+   "level": "professional",
+   "topics": [
+    "rag"
+   ],
+   "format": "paper",
+   "cost": "free",
+   "duration": "1.5h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "The original RAG paper combining parametric and non-parametric memory.",
+    "fr": "La publication RAG originale, combinant mémoire paramétrique et non paramétrique.",
+    "de": "Das ursprüngliche RAG-Paper, das parametrisches und nicht-parametrisches Gedächtnis kombiniert."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=rag-paper#courses"
+  },
+  {
+   "id": "react-paper",
+   "title": "ReAct: Reasoning + Acting (2022)",
+   "url": "https://arxiv.org/abs/2210.03629",
+   "provider": "academia",
+   "level": "professional",
+   "topics": [
+    "agents"
+   ],
+   "format": "paper",
+   "cost": "free",
+   "duration": "1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "The thought → action → observation loop at the heart of most agents.",
+    "fr": "La boucle pensée → action → observation au cœur de la plupart des agents.",
+    "de": "Die Schleife Gedanke → Aktion → Beobachtung im Herzen der meisten Agenten."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=react-paper#courses"
+  },
+  {
+   "id": "graphrag",
+   "title": "Microsoft GraphRAG",
+   "url": "https://microsoft.github.io/graphrag/",
+   "provider": "microsoft",
+   "level": "professional",
+   "topics": [
+    "rag"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "2h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Knowledge-graph-based RAG for global questions over large corpora.",
+    "fr": "RAG basé sur un graphe de connaissances pour les questions globales sur de grands corpus.",
+    "de": "Wissensgraph-basiertes RAG für globale Fragen über große Korpora."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=graphrag#courses"
+  },
+  {
+   "id": "vllm",
+   "title": "vLLM — high-throughput serving",
+   "url": "https://docs.vllm.ai",
+   "provider": "community",
+   "level": "professional",
+   "topics": [
+    "local",
+    "llmops"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "2h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "PagedAttention, continuous batching, tensor parallelism, OpenAI-compatible server for production.",
+    "fr": "PagedAttention, batching continu, parallélisme tensoriel, serveur compatible OpenAI pour la production.",
+    "de": "PagedAttention, Continuous Batching, Tensor-Parallelismus, OpenAI-kompatibler Server für die Produktion."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=vllm#courses"
+  },
+  {
+   "id": "sglang",
+   "title": "SGLang",
+   "url": "https://github.com/sgl-project/sglang",
+   "provider": "community",
+   "level": "professional",
+   "topics": [
+    "local",
+    "llmops"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "2h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Fast serving framework with RadixAttention prefix caching and structured generation.",
+    "fr": "Framework de serving rapide avec cache de préfixes RadixAttention et génération structurée.",
+    "de": "Schnelles Serving-Framework mit RadixAttention-Prefix-Caching und strukturierter Generierung."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=sglang#courses"
+  },
+  {
+   "id": "trtllm",
+   "title": "TensorRT-LLM",
+   "url": "https://github.com/NVIDIA/TensorRT-LLM",
+   "provider": "nvidia",
+   "level": "professional",
+   "topics": [
+    "local",
+    "llmops"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "self-paced",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "NVIDIA's optimized inference library for maximum GPU performance.",
+    "fr": "La bibliothèque d'inférence optimisée de NVIDIA pour des performances GPU maximales.",
+    "de": "NVIDIAs optimierte Inferenz-Bibliothek für maximale GPU-Leistung."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=trtllm#courses"
+  },
+  {
+   "id": "hf-peft",
+   "title": "PEFT — LoRA & parameter-efficient fine-tuning",
+   "url": "https://huggingface.co/docs/peft",
+   "provider": "huggingface",
+   "level": "professional",
+   "topics": [
+    "finetune"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "2h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "LoRA, QLoRA, adapters: fine-tune billions of parameters on a single GPU.",
+    "fr": "LoRA, QLoRA, adaptateurs : fine-tunez des milliards de paramètres sur un seul GPU.",
+    "de": "LoRA, QLoRA, Adapter: Milliarden Parameter auf einer einzigen GPU fine-tunen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=hf-peft#courses"
+  },
+  {
+   "id": "hf-trl",
+   "title": "TRL — RLHF, DPO, GRPO",
+   "url": "https://huggingface.co/docs/trl",
+   "provider": "huggingface",
+   "level": "professional",
+   "topics": [
+    "finetune"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "3h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Post-training library for SFT, reward modeling, DPO and RL with verifiable rewards.",
+    "fr": "Bibliothèque de post-entraînement pour SFT, modèles de récompense, DPO et RL à récompenses vérifiables.",
+    "de": "Post-Training-Bibliothek für SFT, Reward Modeling, DPO und RL mit verifizierbaren Belohnungen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=hf-trl#courses"
+  },
+  {
+   "id": "hf-deep-rl",
+   "title": "Hugging Face Deep RL Course",
+   "url": "https://huggingface.co/learn/deep-rl-course",
+   "provider": "huggingface",
+   "level": "professional",
+   "topics": [
+    "foundations",
+    "finetune"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "~30h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Reinforcement learning from Q-learning to PPO — foundation for RLHF and reasoning models.",
+    "fr": "L'apprentissage par renforcement du Q-learning à PPO — la base du RLHF et des modèles de raisonnement.",
+    "de": "Reinforcement Learning von Q-Learning bis PPO — die Grundlage für RLHF und Reasoning-Modelle."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=hf-deep-rl#courses"
+  },
+  {
+   "id": "spinning-up",
+   "title": "Spinning Up in Deep RL",
+   "url": "https://spinningup.openai.com",
+   "provider": "openai",
+   "level": "professional",
+   "topics": [
+    "foundations"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "~20h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "OpenAI's educational resource on deep reinforcement learning.",
+    "fr": "La ressource pédagogique d'OpenAI sur l'apprentissage par renforcement profond.",
+    "de": "OpenAIs Lernressource zu Deep Reinforcement Learning."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=spinning-up#courses"
+  },
+  {
+   "id": "chip-ai-eng",
+   "title": "AI Engineering (Chip Huyen, O'Reilly)",
+   "url": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/",
+   "provider": "community",
+   "level": "professional",
+   "topics": [
+    "llmops",
+    "rag",
+    "agents",
+    "finetune"
+   ],
+   "format": "book",
+   "cost": "paid",
+   "duration": "book",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "The reference book on building applications with foundation models: evals, RAG, agents, fine-tuning, inference.",
+    "fr": "Le livre de référence pour construire des applications avec des modèles de fondation : évaluations, RAG, agents, fine-tuning, inférence.",
+    "de": "Das Referenzbuch zum Bau von Anwendungen mit Foundation Models: Evals, RAG, Agenten, Fine-Tuning, Inferenz."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=chip-ai-eng#courses"
+  },
+  {
+   "id": "eugene-patterns",
+   "title": "Patterns for Building LLM-based Systems",
+   "url": "https://eugeneyan.com/writing/llm-patterns/",
+   "provider": "community",
+   "level": "professional",
+   "topics": [
+    "llmops",
+    "rag"
+   ],
+   "format": "article",
+   "cost": "free",
+   "duration": "1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Evals, RAG, fine-tuning, caching, guardrails, defensive UX, user feedback.",
+    "fr": "Évaluations, RAG, fine-tuning, cache, garde-fous, UX défensive, retours utilisateurs.",
+    "de": "Evals, RAG, Fine-Tuning, Caching, Guardrails, defensive UX, Nutzerfeedback."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=eugene-patterns#courses"
+  },
+  {
+   "id": "langfuse",
+   "title": "Langfuse — open-source LLM observability",
+   "url": "https://langfuse.com/docs",
+   "provider": "community",
+   "level": "professional",
+   "topics": [
+    "llmops"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "2h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Tracing, prompt management, evals and datasets; self-hostable.",
+    "fr": "Traçage, gestion des prompts, évaluations et datasets ; auto-hébergeable.",
+    "de": "Tracing, Prompt-Management, Evals und Datasets; selbst hostbar."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=langfuse#courses"
+  },
+  {
+   "id": "phoenix",
+   "title": "Arize Phoenix — tracing & evals",
+   "url": "https://phoenix.arize.com",
+   "provider": "community",
+   "level": "professional",
+   "topics": [
+    "llmops"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "2h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Open-source observability with OpenTelemetry tracing and LLM evals.",
+    "fr": "Observabilité open source avec traçage OpenTelemetry et évaluations LLM.",
+    "de": "Open-Source-Observability mit OpenTelemetry-Tracing und LLM-Evals."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=phoenix#courses"
+  },
+  {
+   "id": "swebench",
+   "title": "SWE-bench",
+   "url": "https://www.swebench.com",
+   "provider": "academia",
+   "level": "professional",
+   "topics": [
+    "harness",
+    "llmops"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "The benchmark for coding agents on real GitHub issues — study how harnesses are compared.",
+    "fr": "Le benchmark des agents de codage sur de vraies issues GitHub — pour comprendre comment on compare les harnesses.",
+    "de": "Der Benchmark für Coding-Agenten auf echten GitHub-Issues — so werden Harnesses verglichen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=swebench#courses"
+  },
+  {
+   "id": "openhands",
+   "title": "OpenHands — open-source coding agent",
+   "url": "https://github.com/All-Hands-AI/OpenHands",
+   "provider": "community",
+   "level": "professional",
+   "topics": [
+    "harness",
+    "agents"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "2h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Read the source of a full agent harness: sandboxed runtime, tools, event stream, micro-agents.",
+    "fr": "Lisez le code d'un harness d'agent complet : runtime isolé, outils, flux d'événements, micro-agents.",
+    "de": "Lies den Quellcode eines kompletten Agent-Harness: isolierte Runtime, Tools, Event-Stream, Micro-Agenten."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=openhands#courses"
+  },
+  {
+   "id": "deepseek",
+   "title": "DeepSeek open models (GitHub)",
+   "url": "https://github.com/deepseek-ai",
+   "provider": "community",
+   "level": "professional",
+   "topics": [
+    "local",
+    "llm"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "2h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Open MoE and reasoning models with detailed technical reports — great to study.",
+    "fr": "Modèles MoE et de raisonnement ouverts avec des rapports techniques détaillés — parfaits à étudier.",
+    "de": "Offene MoE- und Reasoning-Modelle mit ausführlichen technischen Berichten — ideal zum Studieren."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=deepseek#courses"
+  },
+  {
+   "id": "anth-research",
+   "title": "Anthropic Research (alignment & interpretability)",
+   "url": "https://www.anthropic.com/research",
+   "provider": "anthropic",
+   "level": "professional",
+   "topics": [
+    "safety"
+   ],
+   "format": "article",
+   "cost": "free",
+   "duration": "self-paced",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Interpretability, alignment and societal-impact research papers.",
+    "fr": "Publications de recherche sur l'interprétabilité, l'alignement et l'impact sociétal.",
+    "de": "Forschungspapiere zu Interpretierbarkeit, Alignment und gesellschaftlichen Auswirkungen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=anth-research#courses"
+  },
+  {
+   "id": "lmarena",
+   "title": "LMArena leaderboard",
+   "url": "https://lmarena.ai",
+   "provider": "community",
+   "level": "professional",
+   "topics": [
+    "llmops"
+   ],
+   "format": "interactive",
+   "cost": "free",
+   "duration": "—",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Crowd-sourced head-to-head model rankings. Use with other evals, never alone.",
+    "fr": "Classement participatif des modèles en duels. À utiliser avec d'autres évaluations, jamais seul.",
+    "de": "Crowdsourcing-Rangliste aus direkten Modellvergleichen. Nur zusammen mit anderen Evals nutzen, nie allein."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=lmarena#courses"
+  },
+  {
+   "id": "n8n-docs",
+   "title": "n8n — AI workflow automation",
+   "url": "https://docs.n8n.io",
+   "provider": "community",
+   "level": "beginner",
+   "topics": [
+    "automation",
+    "agents"
+   ],
+   "format": "docs",
+   "cost": "freemium",
+   "duration": "2h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Open-source, self-hostable workflow automation with AI agent nodes, 400+ integrations, webhooks and schedules.",
+    "fr": "Automatisation de workflows open source et auto-hébergeable, avec nœuds d'agents IA, 400+ intégrations, webhooks et planifications.",
+    "de": "Selbst hostbare Open-Source-Workflow-Automatisierung mit KI-Agenten-Knoten, 400+ Integrationen, Webhooks und Zeitplänen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=n8n-docs#courses"
+  },
+  {
+   "id": "zapier-ai",
+   "title": "Zapier — AI automation",
+   "url": "https://zapier.com/ai",
+   "provider": "community",
+   "level": "beginner",
+   "topics": [
+    "automation"
+   ],
+   "format": "docs",
+   "cost": "freemium",
+   "duration": "1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "No-code automations connecting thousands of apps, with AI steps, agents and MCP.",
+    "fr": "Automatisations sans code reliant des milliers d'applications, avec étapes IA, agents et MCP.",
+    "de": "No-Code-Automatisierungen, die Tausende Apps verbinden — mit KI-Schritten, Agenten und MCP."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=zapier-ai#courses"
+  },
+  {
+   "id": "make",
+   "title": "Make — visual automation",
+   "url": "https://www.make.com",
+   "provider": "community",
+   "level": "beginner",
+   "topics": [
+    "automation"
+   ],
+   "format": "docs",
+   "cost": "freemium",
+   "duration": "1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Drag-and-drop scenarios mixing app integrations and AI modules.",
+    "fr": "Scénarios en glisser-déposer mêlant intégrations d'applications et modules IA.",
+    "de": "Drag-and-drop-Szenarien, die App-Integrationen und KI-Module kombinieren."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=make#courses"
+  },
+  {
+   "id": "power-automate",
+   "title": "Microsoft Power Automate",
+   "url": "https://learn.microsoft.com/en-us/power-automate/",
+   "provider": "microsoft",
+   "level": "beginner",
+   "topics": [
+    "automation"
+   ],
+   "format": "docs",
+   "cost": "freemium",
+   "duration": "self-paced",
+   "alsoAvailableIn": [
+    "fr",
+    "de"
+   ],
+   "description": {
+    "en": "Enterprise workflow & RPA automation in the Microsoft ecosystem, with Copilot and AI Builder.",
+    "fr": "Automatisation de workflows et RPA d'entreprise dans l'écosystème Microsoft, avec Copilot et AI Builder.",
+    "de": "Workflow-Automatisierung & RPA für Unternehmen im Microsoft-Ökosystem, mit Copilot und AI Builder."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=power-automate#courses"
+  },
+  {
+   "id": "openrouter",
+   "title": "OpenRouter — one API, many models",
+   "url": "https://openrouter.ai/docs",
+   "provider": "community",
+   "level": "beginner",
+   "topics": [
+    "llm"
+   ],
+   "format": "docs",
+   "cost": "freemium",
+   "duration": "30 min",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Access hundreds of closed and open models through a single OpenAI-compatible API.",
+    "fr": "Accédez à des centaines de modèles fermés et ouverts via une seule API compatible OpenAI.",
+    "de": "Zugriff auf Hunderte geschlossene und offene Modelle über eine einzige OpenAI-kompatible API."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=openrouter#courses"
+  },
+  {
+   "id": "chroma",
+   "title": "Chroma — open-source vector DB",
+   "url": "https://docs.trychroma.com",
+   "provider": "community",
+   "level": "beginner",
+   "topics": [
+    "rag"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "The simplest embedded vector database for prototyping RAG.",
+    "fr": "La base vectorielle embarquée la plus simple pour prototyper un RAG.",
+    "de": "Die einfachste eingebettete Vektordatenbank für RAG-Prototypen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=chroma#courses"
+  },
+  {
+   "id": "cc-actions",
+   "title": "Claude Code GitHub Actions",
+   "url": "https://docs.claude.com/en/docs/claude-code/github-actions",
+   "provider": "anthropic",
+   "level": "intermediate",
+   "topics": [
+    "automation",
+    "harness"
+   ],
+   "format": "docs",
+   "cost": "freemium",
+   "duration": "1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Run a coding agent in CI: answer @mentions, review PRs, implement issues automatically.",
+    "fr": "Un agent de codage dans la CI : répondre aux @mentions, relire les PR, implémenter des issues automatiquement.",
+    "de": "Ein Coding-Agent in der CI: auf @Erwähnungen antworten, PRs reviewen, Issues automatisch umsetzen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=cc-actions#courses"
+  },
+  {
+   "id": "litellm",
+   "title": "LiteLLM — LLM gateway",
+   "url": "https://docs.litellm.ai",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "llmops",
+    "llm"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Open-source proxy for 100+ providers: unified API, fallbacks, budgets, rate limits, logging.",
+    "fr": "Proxy open source pour 100+ fournisseurs : API unifiée, repli, budgets, limites de débit, journalisation.",
+    "de": "Open-Source-Proxy für 100+ Anbieter: einheitliche API, Fallbacks, Budgets, Rate Limits, Logging."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=litellm#courses"
+  },
+  {
+   "id": "pydantic-ai",
+   "title": "Pydantic AI",
+   "url": "https://ai.pydantic.dev",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "agents"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "2h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Type-safe Python agent framework with structured outputs, tools, dependency injection and evals.",
+    "fr": "Framework d'agents Python typé avec sorties structurées, outils, injection de dépendances et évaluations.",
+    "de": "Typsicheres Python-Agenten-Framework mit strukturierten Ausgaben, Tools, Dependency Injection und Evals."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=pydantic-ai#courses"
+  },
+  {
+   "id": "crewai",
+   "title": "CrewAI",
+   "url": "https://docs.crewai.com",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "agents",
+    "automation"
+   ],
+   "format": "docs",
+   "cost": "freemium",
+   "duration": "2h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Role-based multi-agent crews and event-driven flows for automating business processes.",
+    "fr": "Équipes multi-agents par rôles et flux événementiels pour automatiser des processus métier.",
+    "de": "Rollenbasierte Multi-Agenten-Crews und ereignisgesteuerte Flows zur Automatisierung von Geschäftsprozessen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=crewai#courses"
+  },
+  {
+   "id": "ai-sdk",
+   "title": "AI SDK (TypeScript)",
+   "url": "https://ai-sdk.dev",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "agents",
+    "llm"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "2h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Build AI apps & agents in TypeScript: streaming UI, tool calling, structured outputs, any provider.",
+    "fr": "Construisez des applications et agents IA en TypeScript : UI en streaming, appels d'outils, sorties structurées, tout fournisseur.",
+    "de": "KI-Apps & Agenten in TypeScript bauen: Streaming-UI, Tool-Aufrufe, strukturierte Ausgaben, jeder Anbieter."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=ai-sdk#courses"
+  },
+  {
+   "id": "qdrant",
+   "title": "Qdrant Documentation",
+   "url": "https://qdrant.tech/documentation/",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "rag"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "2h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "High-performance open-source vector search engine with filtering and hybrid search.",
+    "fr": "Moteur de recherche vectorielle open source haute performance avec filtrage et recherche hybride.",
+    "de": "Leistungsstarke Open-Source-Vektorsuchmaschine mit Filterung und hybrider Suche."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=qdrant#courses"
+  },
+  {
+   "id": "pgvector",
+   "title": "pgvector — vectors in PostgreSQL",
+   "url": "https://github.com/pgvector/pgvector",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "rag"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Keep embeddings next to your relational data — often all you need for RAG.",
+    "fr": "Gardez vos embeddings à côté de vos données relationnelles — souvent tout ce qu'il faut pour un RAG.",
+    "de": "Embeddings direkt neben den relationalen Daten speichern — oft alles, was man für RAG braucht."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=pgvector#courses"
+  },
+  {
+   "id": "promptfoo",
+   "title": "Promptfoo — evals & red-teaming",
+   "url": "https://www.promptfoo.dev",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "llmops",
+    "safety"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "2h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Test prompts, models and agents in CI; automated red-teaming for injections and jailbreaks.",
+    "fr": "Testez prompts, modèles et agents en CI ; red-teaming automatisé contre injections et jailbreaks.",
+    "de": "Prompts, Modelle und Agenten in der CI testen; automatisiertes Red-Teaming gegen Injections und Jailbreaks."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=promptfoo#courses"
+  },
+  {
+   "id": "temporal",
+   "title": "Temporal — durable workflows",
+   "url": "https://docs.temporal.io",
+   "provider": "community",
+   "level": "professional",
+   "topics": [
+    "automation",
+    "agents"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "3h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Durable execution for long-running agents and automations: retries, state, resumption after crashes.",
+    "fr": "Exécution durable pour agents et automatisations au long cours : reprises, état, redémarrage après plantage.",
+    "de": "Durable Execution für langlebige Agenten und Automatisierungen: Wiederholungen, Zustand, Fortsetzung nach Abstürzen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=temporal#courses"
+  },
+  {
+   "id": "a2a",
+   "title": "Agent2Agent (A2A) Protocol",
+   "url": "https://a2a-protocol.org",
+   "provider": "community",
+   "level": "professional",
+   "topics": [
+    "agents"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Open protocol for agents from different vendors to discover each other and collaborate (complements MCP).",
+    "fr": "Protocole ouvert permettant à des agents de différents éditeurs de se découvrir et de collaborer (complète MCP).",
+    "de": "Offenes Protokoll, mit dem sich Agenten verschiedener Anbieter gegenseitig finden und zusammenarbeiten (ergänzt MCP)."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=a2a#courses"
+  },
+  {
+   "id": "nemo-guardrails",
+   "title": "NeMo Guardrails",
+   "url": "https://github.com/NVIDIA/NeMo-Guardrails",
+   "provider": "nvidia",
+   "level": "professional",
+   "topics": [
+    "safety",
+    "llmops"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "2h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Programmable input/output/dialog rails for LLM apps and agents.",
+    "fr": "Garde-fous programmables en entrée/sortie/dialogue pour applications LLM et agents.",
+    "de": "Programmierbare Eingabe-/Ausgabe-/Dialog-Guardrails für LLM-Apps und Agenten."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=nemo-guardrails#courses"
+  },
+  {
+   "id": "fde-wiki",
+   "title": "Forward Deployed Engineer (Wikipedia)",
+   "url": "https://en.wikipedia.org/wiki/Forward_Deployed_Engineer",
+   "provider": "community",
+   "level": "beginner",
+   "topics": [
+    "fde"
+   ],
+   "format": "article",
+   "cost": "free",
+   "duration": "15 min",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Neutral overview of the role: origin at Palantir, responsibilities and how it spread to AI companies.",
+    "fr": "Présentation neutre du rôle : origine chez Palantir, responsabilités et diffusion dans les entreprises d'IA.",
+    "de": "Neutraler Überblick über die Rolle: Ursprung bei Palantir, Aufgaben und Verbreitung in KI-Unternehmen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=fde-wiki#courses"
+  },
+  {
+   "id": "fde-datacamp",
+   "title": "What Is a Forward Deployed Engineer? (DataCamp)",
+   "url": "https://www.datacamp.com/blog/what-is-forward-deployed-engineer",
+   "provider": "community",
+   "level": "beginner",
+   "topics": [
+    "fde"
+   ],
+   "format": "article",
+   "cost": "free",
+   "duration": "20 min",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Day-to-day work, required skills, career paths and how FDE differs from solutions and support engineering.",
+    "fr": "Le quotidien, les compétences requises, les évolutions de carrière et la différence avec les ingénieurs solutions et support.",
+    "de": "Arbeitsalltag, nötige Skills, Karrierewege und der Unterschied zu Solutions- und Support-Engineering."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=fde-datacamp#courses"
+  },
+  {
+   "id": "palantir-learn",
+   "title": "Palantir Learning (Foundry & AIP)",
+   "url": "https://learn.palantir.com",
+   "provider": "palantir",
+   "level": "intermediate",
+   "topics": [
+    "fde",
+    "agents"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "self-paced",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Free official training on the platform where the FDE model was born: data integration, ontology and AI workflows.",
+    "fr": "Formation officielle gratuite sur la plateforme où le modèle FDE est né : intégration de données, ontologie et workflows d'IA.",
+    "de": "Kostenlose offizielle Schulung auf der Plattform, auf der das FDE-Modell entstand: Datenintegration, Ontologie und KI-Workflows."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=palantir-learn#courses"
+  },
+  {
+   "id": "fde-bootcamp",
+   "title": "Forward Deployed Engineer Bootcamp (open syllabus)",
+   "url": "https://github.com/vivianaranha/forward-deployed-engineer-bootcamp-2026",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "fde",
+    "agents"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "self-paced",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Community-made open syllabus: FDE operating principles, data integration, agents with MCP and a capstone.",
+    "fr": "Programme ouvert créé par la communauté : principes de travail des FDE, intégration de données, agents avec MCP et projet final.",
+    "de": "Offener Lehrplan aus der Community: FDE-Arbeitsprinzipien, Datenintegration, Agenten mit MCP und ein Abschlussprojekt."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=fde-bootcamp#courses"
+  },
+  {
+   "id": "momtest",
+   "title": "The Mom Test (customer discovery)",
+   "url": "https://www.momtestbook.com",
+   "provider": "community",
+   "level": "beginner",
+   "topics": [
+    "fde"
+   ],
+   "format": "book",
+   "cost": "paid",
+   "duration": "book",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "How to talk to customers and learn what they really need, even when everyone is being polite. A classic for FDEs.",
+    "fr": "Comment parler aux clients et comprendre ce dont ils ont vraiment besoin, même quand tout le monde est poli. Un classique pour les FDE.",
+    "de": "Wie du mit Kunden sprichst und herausfindest, was sie wirklich brauchen, auch wenn alle höflich sind. Ein Klassiker für FDEs."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=momtest#courses"
+  },
+  {
+   "id": "google-tech-writing",
+   "title": "Technical Writing Courses (Google)",
+   "url": "https://developers.google.com/tech-writing",
+   "provider": "google",
+   "level": "beginner",
+   "topics": [
+    "fde"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "~6h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Write clear design docs, READMEs and customer-facing explanations. Short, free and practical.",
+    "fr": "Rédiger des documents de conception, des README et des explications claires pour les clients. Court, gratuit et pratique.",
+    "de": "Klare Design-Docs, READMEs und Erklärungen für Kunden schreiben. Kurz, kostenlos und praxisnah."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=google-tech-writing#courses"
+  },
+  {
+   "id": "dlai-genai-everyone",
+   "title": "Generative AI for Everyone",
+   "url": "https://www.deeplearning.ai/courses/generative-ai-for-everyone/",
+   "provider": "deeplearningai",
+   "level": "beginner",
+   "topics": [
+    "fde",
+    "foundations"
+   ],
+   "format": "course",
+   "cost": "freemium",
+   "duration": "~3h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Andrew Ng on what GenAI can do for a business, how projects are scoped and how to talk about it with non-engineers.",
+    "fr": "Andrew Ng sur ce que l'IA générative peut apporter à une entreprise, comment cadrer un projet et en parler à des non-ingénieurs.",
+    "de": "Andrew Ng darüber, was generative KI für ein Unternehmen leisten kann, wie man Projekte zuschneidet und mit Nicht-Engineers darüber spricht."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=dlai-genai-everyone#courses"
+  },
+  {
+   "id": "system-design",
+   "title": "The System Design Primer",
+   "url": "https://github.com/donnemartin/system-design-primer",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "fde"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "self-paced",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Scalability, caching, queues, databases and trade-offs: the architecture vocabulary every FDE uses with customers.",
+    "fr": "Passage à l'échelle, cache, files d'attente, bases de données et compromis : le vocabulaire d'architecture que tout FDE utilise avec ses clients.",
+    "de": "Skalierung, Caching, Queues, Datenbanken und Trade-offs: das Architekturvokabular, das jeder FDE mit Kunden nutzt."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=system-design#courses"
+  },
+  {
+   "id": "fastapi",
+   "title": "FastAPI Tutorial",
+   "url": "https://fastapi.tiangolo.com",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "fde",
+    "automation"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "~6h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "The most popular way to wrap AI features in a clean Python API that enterprise systems can call.",
+    "fr": "La façon la plus répandue d'exposer des fonctions d'IA via une API Python propre, appelable par les systèmes de l'entreprise.",
+    "de": "Der verbreitetste Weg, KI-Funktionen hinter einer sauberen Python-API bereitzustellen, die Unternehmenssysteme aufrufen können."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=fastapi#courses"
+  },
+  {
+   "id": "docker-start",
+   "title": "Docker — Get Started",
+   "url": "https://docs.docker.com/get-started/",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "fde",
+    "local"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "~3h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Package any AI service so it runs the same on your laptop, the customer's servers and the cloud.",
+    "fr": "Empaqueter n'importe quel service d'IA pour qu'il tourne de la même façon sur votre portable, les serveurs du client et le cloud.",
+    "de": "Jeden KI-Dienst so verpacken, dass er auf deinem Laptop, den Servern des Kunden und in der Cloud gleich läuft."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=docker-start#courses"
+  },
+  {
+   "id": "openai-agents-guide",
+   "title": "A Practical Guide to Building Agents (OpenAI)",
+   "url": "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf",
+   "provider": "openai",
+   "level": "intermediate",
+   "topics": [
+    "fde",
+    "agents"
+   ],
+   "format": "article",
+   "cost": "free",
+   "duration": "1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "When agents are worth it, how to design tools and instructions, guardrails and human intervention. Written for teams deploying at customers.",
+    "fr": "Quand un agent vaut la peine, comment concevoir outils et instructions, garde-fous et intervention humaine. Écrit pour les équipes qui déploient chez des clients.",
+    "de": "Wann sich Agenten lohnen, wie man Tools und Anweisungen gestaltet, Guardrails und menschliches Eingreifen. Geschrieben für Teams, die bei Kunden ausrollen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=openai-agents-guide#courses"
+  },
+  {
+   "id": "openai-enterprise",
+   "title": "AI in the Enterprise (OpenAI)",
+   "url": "https://cdn.openai.com/business-guides-and-resources/ai-in-the-enterprise.pdf",
+   "provider": "openai",
+   "level": "beginner",
+   "topics": [
+    "fde"
+   ],
+   "format": "article",
+   "cost": "free",
+   "duration": "45 min",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Lessons from real enterprise deployments: start with evals, embed AI in products, unblock developers, measure impact.",
+    "fr": "Leçons tirées de vrais déploiements en entreprise : commencer par les évals, intégrer l'IA aux produits, débloquer les développeurs, mesurer l'impact.",
+    "de": "Lehren aus echten Unternehmenseinführungen: mit Evals beginnen, KI in Produkte einbauen, Entwickler entlasten, Wirkung messen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=openai-enterprise#courses"
+  },
+  {
+   "id": "anth-api-course",
+   "title": "Building with the Claude API (Anthropic Academy)",
+   "url": "https://anthropic.skilljar.com/claude-with-the-anthropic-api",
+   "provider": "anthropic",
+   "level": "intermediate",
+   "topics": [
+    "fde",
+    "llm",
+    "agents"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "~8h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Official course with certificate: API basics, prompt evaluation, tool use, RAG, MCP and agent workflows.",
+    "fr": "Cours officiel avec certificat : bases de l'API, évaluation de prompts, utilisation d'outils, RAG, MCP et workflows d'agents.",
+    "de": "Offizieller Kurs mit Zertifikat: API-Grundlagen, Prompt-Evaluation, Tool-Nutzung, RAG, MCP und Agenten-Workflows."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=anth-api-course#courses"
+  },
+  {
+   "id": "anth-bedrock",
+   "title": "Claude with Amazon Bedrock (Anthropic Academy)",
+   "url": "https://anthropic.skilljar.com/claude-in-amazon-bedrock",
+   "provider": "anthropic",
+   "level": "intermediate",
+   "topics": [
+    "fde",
+    "llm"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "~6h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Deploy Claude inside a customer's AWS account: the typical enterprise setup FDEs meet in the field.",
+    "fr": "Déployer Claude dans le compte AWS d'un client : la configuration d'entreprise typique que rencontrent les FDE sur le terrain.",
+    "de": "Claude im AWS-Konto eines Kunden bereitstellen: das typische Unternehmens-Setup, dem FDEs in der Praxis begegnen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=anth-bedrock#courses"
+  },
+  {
+   "id": "anth-vertex",
+   "title": "Claude with Google Vertex AI (Anthropic Academy)",
+   "url": "https://anthropic.skilljar.com/claude-with-google-vertex",
+   "provider": "anthropic",
+   "level": "intermediate",
+   "topics": [
+    "fde",
+    "llm"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "~6h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "The same skills on Google Cloud: access, security and building applications in a customer's GCP project.",
+    "fr": "Les mêmes compétences sur Google Cloud : accès, sécurité et création d'applications dans le projet GCP d'un client.",
+    "de": "Dieselben Skills auf Google Cloud: Zugriff, Sicherheit und Anwendungen im GCP-Projekt eines Kunden bauen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=anth-vertex#courses"
+  },
+  {
+   "id": "az-ai-102",
+   "title": "Azure AI Engineer Associate (AI-102)",
+   "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/",
+   "provider": "microsoft",
+   "level": "intermediate",
+   "topics": [
+    "fde",
+    "agents",
+    "rag"
+   ],
+   "format": "course",
+   "cost": "freemium",
+   "duration": "self-paced",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Free learning paths (paid exam) on Azure AI Foundry, agents, RAG and responsible AI. Recognized by enterprise customers.",
+    "fr": "Parcours gratuits (examen payant) sur Azure AI Foundry, les agents, le RAG et l'IA responsable. Reconnu par les clients entreprise.",
+    "de": "Kostenlose Lernpfade (Prüfung kostenpflichtig) zu Azure AI Foundry, Agenten, RAG und verantwortungsvoller KI. Bei Unternehmenskunden anerkannt."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=az-ai-102#courses"
+  },
+  {
+   "id": "aws-ai-practitioner",
+   "title": "AWS Certified AI Practitioner",
+   "url": "https://aws.amazon.com/certification/certified-ai-practitioner/",
+   "provider": "aws",
+   "level": "beginner",
+   "topics": [
+    "fde",
+    "foundations"
+   ],
+   "format": "course",
+   "cost": "freemium",
+   "duration": "self-paced",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Entry certification on AI, GenAI and responsible AI on AWS, with free preparation material.",
+    "fr": "Certification d'entrée sur l'IA, l'IA générative et l'IA responsable sur AWS, avec du matériel de préparation gratuit.",
+    "de": "Einstiegszertifizierung zu KI, generativer KI und verantwortungsvoller KI auf AWS, mit kostenlosem Vorbereitungsmaterial."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=aws-ai-practitioner#courses"
+  },
+  {
+   "id": "gcp-genai-leader",
+   "title": "Google Cloud Generative AI Leader",
+   "url": "https://cloud.google.com/learn/certification/generative-ai-leader",
+   "provider": "google",
+   "level": "beginner",
+   "topics": [
+    "fde"
+   ],
+   "format": "course",
+   "cost": "freemium",
+   "duration": "self-paced",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Business-level certification: GenAI strategy, use cases, agents and adoption in organizations.",
+    "fr": "Certification orientée métier : stratégie IA générative, cas d'usage, agents et adoption dans les organisations.",
+    "de": "Zertifizierung auf Business-Ebene: GenAI-Strategie, Anwendungsfälle, Agenten und Einführung in Organisationen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=gcp-genai-leader#courses"
+  },
+  {
+   "id": "llm-zoomcamp",
+   "title": "LLM Zoomcamp (DataTalks.Club)",
+   "url": "https://github.com/DataTalksClub/llm-zoomcamp",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "fde",
+    "rag",
+    "llmops"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "~10 weeks",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Free project-based course: build, evaluate and monitor a RAG application end to end.",
+    "fr": "Cours gratuit par projet : construire, évaluer et superviser une application RAG de bout en bout.",
+    "de": "Kostenloser projektbasierter Kurs: eine RAG-Anwendung von Anfang bis Ende bauen, evaluieren und überwachen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=llm-zoomcamp#courses"
+  },
+  {
+   "id": "de-zoomcamp",
+   "title": "Data Engineering Zoomcamp (DataTalks.Club)",
+   "url": "https://github.com/DataTalksClub/data-engineering-zoomcamp",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "fde"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "~9 weeks",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Pipelines, warehouses, orchestration and streaming: customer data is where most FDE work starts.",
+    "fr": "Pipelines, entrepôts de données, orchestration et streaming : la plupart des missions FDE commencent par les données du client.",
+    "de": "Pipelines, Data Warehouses, Orchestrierung und Streaming: Die meiste FDE-Arbeit beginnt bei den Daten des Kunden."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=de-zoomcamp#courses"
+  },
+  {
+   "id": "madewithml",
+   "title": "Made With ML",
+   "url": "https://madewithml.com",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "fde",
+    "llmops"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "self-paced",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Design, develop, deploy and iterate on production ML systems with software engineering best practices.",
+    "fr": "Concevoir, développer, déployer et améliorer des systèmes de ML en production avec les bonnes pratiques du génie logiciel.",
+    "de": "ML-Systeme für die Produktion entwerfen, entwickeln, ausrollen und verbessern, mit Best Practices aus dem Software-Engineering."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=madewithml#courses"
+  },
+  {
+   "id": "applied-llms",
+   "title": "What We Learned from a Year of Building with LLMs",
+   "url": "https://applied-llms.org",
+   "provider": "community",
+   "level": "professional",
+   "topics": [
+    "fde",
+    "llmops"
+   ],
+   "format": "article",
+   "cost": "free",
+   "duration": "2h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Tactical, operational and strategic lessons from practitioners who shipped LLM products to real users.",
+    "fr": "Leçons tactiques, opérationnelles et stratégiques de praticiens qui ont livré des produits LLM à de vrais utilisateurs.",
+    "de": "Taktische, operative und strategische Lehren von Praktikern, die LLM-Produkte an echte Nutzer ausgeliefert haben."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=applied-llms#courses"
+  },
+  {
+   "id": "12-factor-agents",
+   "title": "12-Factor Agents",
+   "url": "https://github.com/humanlayer/12-factor-agents",
+   "provider": "community",
+   "level": "professional",
+   "topics": [
+    "fde",
+    "agents"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Principles for reliable agents in production: own your prompts, control flow and context, and keep humans in the loop.",
+    "fr": "Principes pour des agents fiables en production : maîtriser ses prompts, son flux de contrôle et son contexte, et garder l'humain dans la boucle.",
+    "de": "Prinzipien für zuverlässige Agenten in Produktion: eigene Prompts, Kontrollfluss und Kontext beherrschen und Menschen in der Schleife halten."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=12-factor-agents#courses"
+  },
+  {
+   "id": "ai-evals-course",
+   "title": "AI Evals for Engineers & PMs (Maven)",
+   "url": "https://maven.com/parlance-labs/evals",
+   "provider": "community",
+   "level": "professional",
+   "topics": [
+    "fde",
+    "llmops"
+   ],
+   "format": "course",
+   "cost": "paid",
+   "duration": "4 weeks",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Live course by Hamel Husain and Shreya Shankar: error analysis, eval design and LLM-as-judge, the core of proving value to customers.",
+    "fr": "Cours en direct de Hamel Husain et Shreya Shankar : analyse d'erreurs, conception d'évals et LLM-as-judge, le cœur de la preuve de valeur auprès des clients.",
+    "de": "Live-Kurs von Hamel Husain und Shreya Shankar: Fehleranalyse, Eval-Design und LLM-as-Judge, der Kern, um Kunden den Nutzen zu beweisen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=ai-evals-course#courses"
+  },
+  {
+   "id": "nist-rmf",
+   "title": "NIST AI Risk Management Framework",
+   "url": "https://www.nist.gov/itl/ai-risk-management-framework",
+   "provider": "policy",
+   "level": "professional",
+   "topics": [
+    "fde",
+    "safety"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "2h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "The reference framework enterprises use to govern, map, measure and manage AI risks.",
+    "fr": "Le cadre de référence utilisé par les entreprises pour gouverner, cartographier, mesurer et gérer les risques de l'IA.",
+    "de": "Das Referenz-Rahmenwerk, mit dem Unternehmen KI-Risiken steuern, erfassen, messen und managen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=nist-rmf#courses"
+  },
+  {
+   "id": "eu-ai-act",
+   "title": "EU AI Act Explorer",
+   "url": "https://artificialintelligenceact.eu",
+   "provider": "policy",
+   "level": "intermediate",
+   "topics": [
+    "fde",
+    "safety"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Read the EU AI Act by article, with summaries: risk levels, obligations and timelines for AI systems in Europe.",
+    "fr": "Lire l'AI Act européen article par article, avec des résumés : niveaux de risque, obligations et calendrier pour les systèmes d'IA en Europe.",
+    "de": "Den EU AI Act Artikel für Artikel lesen, mit Zusammenfassungen: Risikostufen, Pflichten und Fristen für KI-Systeme in Europa."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=eu-ai-act#courses"
+  },
+  {
+   "id": "anth-cc-action",
+   "title": "Claude Code in Action (Anthropic Academy)",
+   "url": "https://anthropic.skilljar.com/claude-code-in-action",
+   "provider": "anthropic",
+   "level": "intermediate",
+   "topics": [
+    "harness",
+    "agents"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "~3h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Official course: how a coding agent works, context management, custom commands, MCP servers and GitHub integration.",
+    "fr": "Cours officiel : fonctionnement d'un agent de code, gestion du contexte, commandes personnalisées, serveurs MCP et intégration GitHub.",
+    "de": "Offizieller Kurs: wie ein Coding-Agent funktioniert, Kontextmanagement, eigene Befehle, MCP-Server und GitHub-Integration."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=anth-cc-action#courses"
+  },
+  {
+   "id": "anth-mcp-intro",
+   "title": "Introduction to Model Context Protocol (Anthropic Academy)",
+   "url": "https://anthropic.skilljar.com/introduction-to-model-context-protocol",
+   "provider": "anthropic",
+   "level": "intermediate",
+   "topics": [
+    "agents",
+    "harness"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "~2h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Build MCP servers and clients from scratch: tools, resources and prompts.",
+    "fr": "Construire des serveurs et clients MCP de zéro : outils, ressources et prompts.",
+    "de": "MCP-Server und -Clients von Grund auf bauen: Tools, Ressourcen und Prompts."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=anth-mcp-intro#courses"
+  },
+  {
+   "id": "kaggle-agents",
+   "title": "5-Day AI Agents Intensive (Google × Kaggle)",
+   "url": "https://www.kaggle.com/learn-guide/5-day-agents",
+   "provider": "google",
+   "level": "intermediate",
+   "topics": [
+    "agents",
+    "llmops"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "5 days",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Whitepapers and codelabs on agent architectures, tools, memory, evaluation and taking agents to production.",
+    "fr": "Livres blancs et codelabs sur les architectures d'agents, les outils, la mémoire, l'évaluation et la mise en production.",
+    "de": "Whitepaper und Codelabs zu Agentenarchitekturen, Tools, Gedächtnis, Evaluation und dem Weg in die Produktion."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=kaggle-agents#courses"
+  },
+  {
+   "id": "ms-mcp-beginners",
+   "title": "MCP for Beginners",
+   "url": "https://github.com/microsoft/mcp-for-beginners",
+   "provider": "microsoft",
+   "level": "beginner",
+   "topics": [
+    "agents",
+    "harness"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "~10h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Free curriculum on the Model Context Protocol with examples in several languages, from basics to security.",
+    "fr": "Programme gratuit sur le Model Context Protocol avec des exemples dans plusieurs langages, des bases à la sécurité.",
+    "de": "Kostenloser Lehrplan zum Model Context Protocol mit Beispielen in mehreren Sprachen, von den Grundlagen bis zur Sicherheit."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=ms-mcp-beginners#courses"
+  },
+  {
+   "id": "ms-edgeai-beginners",
+   "title": "Edge AI for Beginners",
+   "url": "https://github.com/microsoft/edgeai-for-beginners",
+   "provider": "microsoft",
+   "level": "beginner",
+   "topics": [
+    "local"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "~20h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Free curriculum on running small language models on devices: optimization, deployment and real-world cases.",
+    "fr": "Programme gratuit pour faire tourner de petits modèles de langage sur des appareils : optimisation, déploiement et cas réels.",
+    "de": "Kostenloser Lehrplan, um kleine Sprachmodelle auf Geräten laufen zu lassen: Optimierung, Bereitstellung und Praxisfälle."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=ms-edgeai-beginners#courses"
+  },
+  {
+   "id": "dlai-open-models",
+   "title": "Open Source Models with Hugging Face",
+   "url": "https://www.deeplearning.ai/short-courses/open-source-models-hugging-face/",
+   "provider": "deeplearningai",
+   "level": "beginner",
+   "topics": [
+    "local",
+    "llm"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "~1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Find and use open models for text, audio and images, and share them as small demos.",
+    "fr": "Trouver et utiliser des modèles ouverts pour le texte, l'audio et l'image, et les partager sous forme de petites démos.",
+    "de": "Offene Modelle für Text, Audio und Bilder finden und nutzen und sie als kleine Demos teilen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=dlai-open-models#courses"
+  },
+  {
+   "id": "dlai-quant",
+   "title": "Quantization Fundamentals with Hugging Face",
+   "url": "https://www.deeplearning.ai/short-courses/quantization-fundamentals-with-hugging-face/",
+   "provider": "deeplearningai",
+   "level": "intermediate",
+   "topics": [
+    "local"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "~1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Understand how models are compressed to 8 and 4 bits, and what it costs in quality.",
+    "fr": "Comprendre comment les modèles sont compressés en 8 et 4 bits, et ce que cela coûte en qualité.",
+    "de": "Verstehen, wie Modelle auf 8 und 4 Bit komprimiert werden und was das an Qualität kostet."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=dlai-quant#courses"
+  },
+  {
+   "id": "dlai-serving",
+   "title": "Efficiently Serving LLMs",
+   "url": "https://www.deeplearning.ai/short-courses/efficiently-serving-llms/",
+   "provider": "deeplearningai",
+   "level": "professional",
+   "topics": [
+    "local",
+    "llmops"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "~1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "How production servers handle many users: KV caching, batching, quantization and LoRA serving.",
+    "fr": "Comment les serveurs de production gèrent de nombreux utilisateurs : cache KV, batching, quantification et serving LoRA.",
+    "de": "Wie Produktionsserver viele Nutzer bedienen: KV-Cache, Batching, Quantisierung und LoRA-Serving."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=dlai-serving#courses"
+  },
+  {
+   "id": "dlai-eval-agents",
+   "title": "Evaluating AI Agents",
+   "url": "https://www.deeplearning.ai/short-courses/evaluating-ai-agents/",
+   "provider": "deeplearningai",
+   "level": "intermediate",
+   "topics": [
+    "agents",
+    "llmops"
+   ],
+   "format": "course",
+   "cost": "free",
+   "duration": "~2h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Trace, evaluate and improve each step of an agent: routing, tool calls and final answers.",
+    "fr": "Tracer, évaluer et améliorer chaque étape d'un agent : routage, appels d'outils et réponses finales.",
+    "de": "Jeden Schritt eines Agenten nachverfolgen, bewerten und verbessern: Routing, Tool-Aufrufe und finale Antworten."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=dlai-eval-agents#courses"
+  },
+  {
+   "id": "hf-cookbook",
+   "title": "Open-Source AI Cookbook (Hugging Face)",
+   "url": "https://huggingface.co/learn/cookbook",
+   "provider": "huggingface",
+   "level": "intermediate",
+   "topics": [
+    "rag",
+    "agents",
+    "local"
+   ],
+   "format": "repo",
+   "cost": "free",
+   "duration": "self-paced",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Community notebooks for practical tasks with open models: RAG, agents, evaluation, fine-tuning.",
+    "fr": "Notebooks communautaires pour des tâches concrètes avec des modèles ouverts : RAG, agents, évaluation, fine-tuning.",
+    "de": "Community-Notebooks für praktische Aufgaben mit offenen Modellen: RAG, Agenten, Evaluation, Fine-Tuning."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=hf-cookbook#courses"
+  },
+  {
+   "id": "dspy",
+   "title": "DSPy — programming, not prompting",
+   "url": "https://dspy.ai",
+   "provider": "community",
+   "level": "professional",
+   "topics": [
+    "prompt",
+    "llmops"
+   ],
+   "format": "docs",
+   "cost": "free",
+   "duration": "3h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Declare what your LLM pipeline should do and let optimizers tune prompts and examples against your metric.",
+    "fr": "Déclarez ce que doit faire votre pipeline LLM et laissez des optimiseurs ajuster prompts et exemples selon votre métrique.",
+    "de": "Beschreibe, was deine LLM-Pipeline tun soll, und lass Optimierer Prompts und Beispiele anhand deiner Metrik abstimmen."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=dspy#courses"
+  },
+  {
+   "id": "chip-llm-prod",
+   "title": "Building LLM Applications for Production (Chip Huyen)",
+   "url": "https://huyenchip.com/2023/04/11/llm-engineering.html",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "llmops",
+    "fde"
+   ],
+   "format": "article",
+   "cost": "free",
+   "duration": "1h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "Why demos are easy and production is hard: ambiguity, cost, latency, composability and choosing use cases.",
+    "fr": "Pourquoi les démos sont faciles et la production difficile : ambiguïté, coût, latence, composabilité et choix des cas d'usage.",
+    "de": "Warum Demos leicht und Produktion schwer ist: Mehrdeutigkeit, Kosten, Latenz, Kombinierbarkeit und die Wahl der Anwendungsfälle."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=chip-llm-prod#courses"
+  },
+  {
+   "id": "willison-injection",
+   "title": "Prompt Injection series (Simon Willison)",
+   "url": "https://simonwillison.net/series/prompt-injection/",
+   "provider": "community",
+   "level": "intermediate",
+   "topics": [
+    "safety",
+    "agents"
+   ],
+   "format": "article",
+   "cost": "free",
+   "duration": "2h",
+   "alsoAvailableIn": [],
+   "description": {
+    "en": "The clearest ongoing explanation of prompt injection and why it matters even more for agents with tools.",
+    "fr": "L'explication continue la plus claire de l'injection de prompt et de pourquoi elle compte encore plus pour les agents dotés d'outils.",
+    "de": "Die klarste fortlaufende Erklärung von Prompt Injection und warum sie für Agenten mit Tools noch wichtiger ist."
+   },
+   "page": "https://chediy.github.io/ai-engineer-hub/?course=willison-injection#courses"
+  }
+ ]
+}

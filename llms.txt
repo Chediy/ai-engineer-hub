@@ -1,0 +1,60 @@
+# AI Engineer Hub
+
+> A free, curated gateway for software engineers who want to become AI engineers: LLMs, prompt engineering, RAG, agentic AI, the AI harness (tools, automation, ops), open & local models, evals, safety and the Forward Deployed Engineer (FDE) track. 174 links to external courses from 15 providers, sorted by level (beginner, intermediate, professional). Available in English, French and German.
+
+The site only links to external resources; it hosts no course content. Original text is licensed CC BY 4.0.
+
+## How to use this site (for agents)
+
+- Everything on the page is also available without JavaScript in the files below. Prefer them to scraping.
+- Language: add `?lang=fr` or `?lang=de` to any page URL.
+- Deep links to a filtered course list: `https://chediy.github.io/ai-engineer-hub/?topic=<topic>&level=<level>#courses`. Other parameters: `provider`, `format`, `cost` (free | freemium | paid), `q` (search text).
+  - Topics: `foundations`, `llm`, `prompt`, `rag`, `agents`, `harness`, `automation`, `local`, `finetune`, `llmops`, `safety`, `fde`
+  - Levels: `beginner`, `intermediate`, `professional`
+  - Providers: `anthropic`, `google`, `openai`, `microsoft`, `meta`, `huggingface`, `deeplearningai`, `aws`, `nvidia`, `mistral`, `langchain`, `academia`, `palantir`, `policy`, `community`
+- Highlight one resource: `https://chediy.github.io/ai-engineer-hub/?course=<id>#courses` (ids are in api/courses.json).
+- Open a concept explainer: `https://chediy.github.io/ai-engineer-hub/?concept=llm|rag|agents|harness#concepts`.
+- In the page, every course card is `<article id="course-<id>">` with `data-level` and `data-topics` attributes.
+
+## Machine-readable data
+
+- [Full catalog in Markdown](https://chediy.github.io/ai-engineer-hub/llms-full.txt): every resource with description, plus the roadmap, the FDE path and the key concepts
+- [All courses as JSON](https://chediy.github.io/ai-engineer-hub/api/courses.json): id, title, url, provider, level, topics, format, cost, duration, descriptions in EN/FR/DE
+- [Learning paths as JSON](https://chediy.github.io/ai-engineer-hub/api/paths.json): the 3-stage roadmap and the 8-step FDE path, with linked resources
+
+## Site sections
+
+- [Roadmap](https://chediy.github.io/ai-engineer-hub/#roadmap): 3 stages from AI-literate developer to production AI engineer
+- [Core concepts](https://chediy.github.io/ai-engineer-hub/#concepts): LLMs, RAG, agentic AI and the AI harness, explained in plain words
+- [Course library](https://chediy.github.io/ai-engineer-hub/#courses): 174 filterable resources
+- [By organization](https://chediy.github.io/ai-engineer-hub/#providers): courses grouped by company and institution
+- [Open & local models](https://chediy.github.io/ai-engineer-hub/#local): why they matter and the key ideas; hands-on deployment is in the linked courses
+- [Harness AI engineering](https://chediy.github.io/ai-engineer-hub/#harness): the layers around the model (apps, automation, agents, tools, data, gateways, models, ops)
+- [FDE track](https://chediy.github.io/ai-engineer-hub/#fde): what a Forward Deployed Engineer does, skill pillars and learning path
+- [Adaptive quiz](https://chediy.github.io/ai-engineer-hub/#quiz): 81 questions that estimate your level and recommend courses
+- [Stay up to date](https://chediy.github.io/ai-engineer-hub/#updates): trends and news sources
+
+## Learning paths (summary)
+
+- Stage 1 — AI-literate developer: AI & ML vocabulary; How LLMs work (intuition); Prompt engineering; Your first API call; Run a model on your laptop
+- Stage 2 — AI application builder: Embeddings & vector search; RAG end-to-end; Tool use & structured outputs; Agents & agentic patterns; MCP & tool ecosystems; Evals, not vibes; Transformers internals; Agentic coding tools; Automate with AI workflows
+- Stage 3 — AI engineer in production: Harness & context engineering; Multi-agent systems; Durable workflows & agent interop; Gateways, routing & cost; Advanced RAG; Fine-tuning & post-training; Serving & inference optimization; LLMOps & observability; Security & safety; Deep theory
+- Forward Deployed Engineer: Understand the role; Solid software & cloud foundations; Build with LLMs end to end; Data integration; Production & evals; Enterprise cloud platforms; Discovery, writing & communication; Trust, security & governance
+
+## Optional
+
+- [Beginner courses](https://chediy.github.io/ai-engineer-hub/?level=beginner#courses): 48 resources
+- [Intermediate courses](https://chediy.github.io/ai-engineer-hub/?level=intermediate#courses): 89 resources
+- [Professional courses](https://chediy.github.io/ai-engineer-hub/?level=professional#courses): 37 resources
+- [ML & DL Foundations](https://chediy.github.io/ai-engineer-hub/?topic=foundations#courses): 25 resources
+- [LLMs & Transformers](https://chediy.github.io/ai-engineer-hub/?topic=llm#courses): 40 resources
+- [Prompt Engineering](https://chediy.github.io/ai-engineer-hub/?topic=prompt#courses): 12 resources
+- [RAG & Retrieval](https://chediy.github.io/ai-engineer-hub/?topic=rag#courses): 26 resources
+- [Agentic AI](https://chediy.github.io/ai-engineer-hub/?topic=agents#courses): 50 resources
+- [AI Harness & Tooling](https://chediy.github.io/ai-engineer-hub/?topic=harness#courses): 22 resources
+- [Automation & Workflows](https://chediy.github.io/ai-engineer-hub/?topic=automation#courses): 8 resources
+- [Open & Local Models](https://chediy.github.io/ai-engineer-hub/?topic=local#courses): 27 resources
+- [Fine-tuning](https://chediy.github.io/ai-engineer-hub/?topic=finetune#courses): 14 resources
+- [Evals & LLMOps](https://chediy.github.io/ai-engineer-hub/?topic=llmops#courses): 28 resources
+- [Safety & Security](https://chediy.github.io/ai-engineer-hub/?topic=safety#courses): 8 resources
+- [Forward Deployed Engineering](https://chediy.github.io/ai-engineer-hub/?topic=fde#courses): 27 resources

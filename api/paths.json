@@ -1,0 +1,1030 @@
+{
+ "site": "https://chediy.github.io/ai-engineer-hub/",
+ "roadmap": [
+  {
+   "level": "beginner",
+   "title": "Stage 1 — AI-literate developer",
+   "duration": "≈ 4–6 weeks",
+   "steps": [
+    {
+     "step": 1,
+     "title": {
+      "en": "AI & ML vocabulary",
+      "fr": "Vocabulaire IA & ML",
+      "de": "KI- & ML-Vokabular"
+     },
+     "description": {
+      "en": "Supervised vs. unsupervised, training vs. inference, overfitting, neural networks, embeddings.",
+      "fr": "Supervisé vs non supervisé, entraînement vs inférence, surapprentissage, réseaux de neurones, embeddings.",
+      "de": "Überwacht vs. unüberwacht, Training vs. Inferenz, Overfitting, neuronale Netze, Embeddings."
+     },
+     "resources": [
+      {
+       "id": "elements-ai",
+       "title": "Elements of AI",
+       "url": "https://www.elementsofai.com"
+      },
+      {
+       "id": "google-mlcc",
+       "title": "Machine Learning Crash Course",
+       "url": "https://developers.google.com/machine-learning/crash-course"
+      },
+      {
+       "id": "3b1b-nn",
+       "title": "Neural Networks series (3Blue1Brown)",
+       "url": "https://www.3blue1brown.com/topics/neural-networks"
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "title": {
+      "en": "How LLMs work (intuition)",
+      "fr": "Comment fonctionnent les LLM (intuition)",
+      "de": "Wie LLMs funktionieren (Intuition)"
+     },
+     "description": {
+      "en": "Tokens, next-token prediction, pretraining vs. post-training, context window, temperature, hallucinations.",
+      "fr": "Tokens, prédiction du prochain token, pré-entraînement vs post-entraînement, fenêtre de contexte, température, hallucinations.",
+      "de": "Tokens, Next-Token-Vorhersage, Pretraining vs. Post-Training, Kontextfenster, Temperatur, Halluzinationen."
+     },
+     "resources": [
+      {
+       "id": "karpathy-intro-llm",
+       "title": "Intro to Large Language Models (Karpathy)",
+       "url": "https://www.youtube.com/watch?v=zjkBMFhNj_g"
+      },
+      {
+       "id": "karpathy-deep-dive",
+       "title": "Deep Dive into LLMs like ChatGPT (Karpathy)",
+       "url": "https://www.youtube.com/watch?v=7xTGNNLPyMI"
+      },
+      {
+       "id": "llm-viz",
+       "title": "LLM Visualization (3D GPT walkthrough)",
+       "url": "https://bbycroft.net/llm"
+      }
+     ]
+    },
+    {
+     "step": 3,
+     "title": {
+      "en": "Prompt engineering",
+      "fr": "Prompt engineering",
+      "de": "Prompt Engineering"
+     },
+     "description": {
+      "en": "Clear instructions, roles/system prompts, few-shot examples, XML/structured prompts, chain of thought.",
+      "fr": "Instructions claires, rôles/prompts système, exemples few-shot, prompts structurés/XML, chaîne de pensée.",
+      "de": "Klare Anweisungen, Rollen/System-Prompts, Few-Shot-Beispiele, XML/strukturierte Prompts, Chain of Thought."
+     },
+     "resources": [
+      {
+       "id": "anth-prompt-tut",
+       "title": "Prompt Engineering Interactive Tutorial",
+       "url": "https://github.com/anthropics/prompt-eng-interactive-tutorial"
+      },
+      {
+       "id": "claude-prompt-docs",
+       "title": "Claude Prompt Engineering Guide",
+       "url": "https://docs.claude.com/en/docs/build-with-claude/prompt-engineering/overview"
+      },
+      {
+       "id": "dlai-prompt-devs",
+       "title": "ChatGPT Prompt Engineering for Developers",
+       "url": "https://www.deeplearning.ai/short-courses/chatgpt-prompt-engineering-for-developers/"
+      }
+     ]
+    },
+    {
+     "step": 4,
+     "title": {
+      "en": "Your first API call",
+      "fr": "Votre premier appel d'API",
+      "de": "Dein erster API-Aufruf"
+     },
+     "description": {
+      "en": "API keys, messages format, streaming, tokens & pricing, rate limits. Build a tiny chatbot.",
+      "fr": "Clés d'API, format des messages, streaming, tokens & tarification, limites de débit. Construisez un petit chatbot.",
+      "de": "API-Schlüssel, Nachrichtenformat, Streaming, Tokens & Preise, Rate Limits. Baue einen kleinen Chatbot."
+     },
+     "resources": [
+      {
+       "id": "gemini-quickstart",
+       "title": "Gemini API Quickstart",
+       "url": "https://ai.google.dev/gemini-api/docs/quickstart"
+      },
+      {
+       "id": "ms-genai-beginners",
+       "title": "Generative AI for Beginners (21 lessons)",
+       "url": "https://github.com/microsoft/generative-ai-for-beginners"
+      },
+      {
+       "id": "anth-academy",
+       "title": "Anthropic Academy (AI Fluency & more)",
+       "url": "https://www.anthropic.com/learn"
+      }
+     ]
+    },
+    {
+     "step": 5,
+     "title": {
+      "en": "Run a model on your laptop",
+      "fr": "Lancer un modèle sur votre portable",
+      "de": "Ein Modell auf dem Laptop ausführen"
+     },
+     "description": {
+      "en": "Install Ollama or LM Studio, pull a 3–8B model, chat offline, call its local API.",
+      "fr": "Installez Ollama ou LM Studio, téléchargez un modèle de 3–8B, discutez hors ligne, appelez son API locale.",
+      "de": "Installiere Ollama oder LM Studio, lade ein 3–8B-Modell, chatte offline, rufe die lokale API auf."
+     },
+     "resources": [
+      {
+       "id": "ollama",
+       "title": "Ollama — run models locally",
+       "url": "https://ollama.com"
+      },
+      {
+       "id": "lmstudio",
+       "title": "LM Studio",
+       "url": "https://lmstudio.ai/docs"
+      },
+      {
+       "id": "jan",
+       "title": "Jan — offline ChatGPT alternative",
+       "url": "https://jan.ai"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": "intermediate",
+   "title": "Stage 2 — AI application builder",
+   "duration": "≈ 2–4 months",
+   "steps": [
+    {
+     "step": 1,
+     "title": {
+      "en": "Embeddings & vector search",
+      "fr": "Embeddings & recherche vectorielle",
+      "de": "Embeddings & Vektorsuche"
+     },
+     "description": {
+      "en": "Cosine similarity, chunking strategies, vector DBs, hybrid search (BM25 + vectors), reranking.",
+      "fr": "Similarité cosinus, stratégies de découpage, bases vectorielles, recherche hybride (BM25 + vecteurs), reranking.",
+      "de": "Kosinus-Ähnlichkeit, Chunking-Strategien, Vektordatenbanken, hybride Suche (BM25 + Vektoren), Reranking."
+     },
+     "resources": [
+      {
+       "id": "pinecone-learn",
+       "title": "Pinecone Learning Center",
+       "url": "https://www.pinecone.io/learn/"
+      },
+      {
+       "id": "weaviate-academy",
+       "title": "Weaviate Academy",
+       "url": "https://weaviate.io/developers/academy"
+      },
+      {
+       "id": "llamaindex",
+       "title": "LlamaIndex Docs",
+       "url": "https://docs.llamaindex.ai"
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "title": {
+      "en": "RAG end-to-end",
+      "fr": "RAG de bout en bout",
+      "de": "RAG von A bis Z"
+     },
+     "description": {
+      "en": "Ingest → chunk → embed → retrieve → augment prompt → generate → cite sources. Then evaluate it.",
+      "fr": "Ingestion → découpage → embedding → récupération → enrichissement du prompt → génération → citation des sources. Puis évaluez-le.",
+      "de": "Einlesen → Chunken → Embedden → Abrufen → Prompt anreichern → Generieren → Quellen zitieren. Dann evaluieren."
+     },
+     "resources": [
+      {
+       "id": "dlai-adv-rag",
+       "title": "Building and Evaluating Advanced RAG",
+       "url": "https://www.deeplearning.ai/short-courses/building-evaluating-advanced-rag/"
+      },
+      {
+       "id": "anth-cookbook",
+       "title": "Claude Cookbooks",
+       "url": "https://github.com/anthropics/anthropic-cookbook"
+      },
+      {
+       "id": "ragas",
+       "title": "Ragas — RAG evaluation",
+       "url": "https://docs.ragas.io"
+      }
+     ]
+    },
+    {
+     "step": 3,
+     "title": {
+      "en": "Tool use & structured outputs",
+      "fr": "Appels d'outils & sorties structurées",
+      "de": "Tool-Nutzung & strukturierte Ausgaben"
+     },
+     "description": {
+      "en": "Function calling, JSON schemas, validation, retries; the model decides, your code executes.",
+      "fr": "Function calling, schémas JSON, validation, nouvelles tentatives ; le modèle décide, votre code exécute.",
+      "de": "Function Calling, JSON-Schemas, Validierung, Wiederholungen; das Modell entscheidet, dein Code führt aus."
+     },
+     "resources": [
+      {
+       "id": "anth-courses",
+       "title": "Anthropic Courses: API, Prompting, Evals, Tool Use",
+       "url": "https://github.com/anthropics/courses"
+      },
+      {
+       "id": "openai-cookbook",
+       "title": "OpenAI Cookbook",
+       "url": "https://cookbook.openai.com"
+      },
+      {
+       "id": "gemini-cookbook",
+       "title": "Gemini Cookbook",
+       "url": "https://github.com/google-gemini/cookbook"
+      }
+     ]
+    },
+    {
+     "step": 4,
+     "title": {
+      "en": "Agents & agentic patterns",
+      "fr": "Agents & patterns agentiques",
+      "de": "Agenten & agentische Muster"
+     },
+     "description": {
+      "en": "ReAct loop, prompt chaining, routing, orchestrator-workers, reflection, human-in-the-loop.",
+      "fr": "Boucle ReAct, chaînage de prompts, routage, orchestrateur-workers, réflexion, humain dans la boucle.",
+      "de": "ReAct-Schleife, Prompt-Verkettung, Routing, Orchestrator-Worker, Reflexion, Human-in-the-Loop."
+     },
+     "resources": [
+      {
+       "id": "anth-effective-agents",
+       "title": "Building Effective Agents",
+       "url": "https://www.anthropic.com/engineering/building-effective-agents"
+      },
+      {
+       "id": "dlai-agentic",
+       "title": "Agentic AI (Andrew Ng)",
+       "url": "https://www.deeplearning.ai/courses/agentic-ai/"
+      },
+      {
+       "id": "hf-agents",
+       "title": "Hugging Face Agents Course",
+       "url": "https://huggingface.co/learn/agents-course"
+      }
+     ]
+    },
+    {
+     "step": 5,
+     "title": {
+      "en": "MCP & tool ecosystems",
+      "fr": "MCP & écosystèmes d'outils",
+      "de": "MCP & Tool-Ökosysteme"
+     },
+     "description": {
+      "en": "Connect agents to data and tools through the Model Context Protocol; build a server.",
+      "fr": "Connectez des agents aux données et outils via le Model Context Protocol ; construisez un serveur.",
+      "de": "Agenten über das Model Context Protocol mit Daten und Tools verbinden; einen eigenen Server bauen."
+     },
+     "resources": [
+      {
+       "id": "mcp-docs",
+       "title": "Model Context Protocol (MCP)",
+       "url": "https://modelcontextprotocol.io"
+      },
+      {
+       "id": "dlai-mcp",
+       "title": "MCP: Build Rich-Context AI Apps with Anthropic",
+       "url": "https://www.deeplearning.ai/short-courses/mcp-build-rich-context-ai-apps-with-anthropic/"
+      },
+      {
+       "id": "hf-mcp",
+       "title": "Hugging Face MCP Course",
+       "url": "https://huggingface.co/learn/mcp-course"
+      }
+     ]
+    },
+    {
+     "step": 6,
+     "title": {
+      "en": "Evals, not vibes",
+      "fr": "Des évaluations, pas des impressions",
+      "de": "Evals statt Bauchgefühl"
+     },
+     "description": {
+      "en": "Golden datasets, assertions, LLM-as-judge, error analysis, regression testing of prompts.",
+      "fr": "Jeux de données de référence, assertions, LLM-juge, analyse d'erreurs, tests de régression des prompts.",
+      "de": "Golden Datasets, Assertions, LLM-as-Judge, Fehleranalyse, Regressionstests für Prompts."
+     },
+     "resources": [
+      {
+       "id": "hamel-evals",
+       "title": "Your AI Product Needs Evals (Hamel Husain)",
+       "url": "https://hamel.dev/blog/posts/evals/"
+      },
+      {
+       "id": "anth-courses",
+       "title": "Anthropic Courses: API, Prompting, Evals, Tool Use",
+       "url": "https://github.com/anthropics/courses"
+      },
+      {
+       "id": "kaggle-genai",
+       "title": "5-Day Gen AI Intensive (Google × Kaggle)",
+       "url": "https://www.kaggle.com/learn-guide/5-day-genai"
+      }
+     ]
+    },
+    {
+     "step": 7,
+     "title": {
+      "en": "Transformers internals",
+      "fr": "Les entrailles des transformers",
+      "de": "Transformer-Interna"
+     },
+     "description": {
+      "en": "Self-attention, QKV, positional encodings, decoder-only architecture — build a mini GPT.",
+      "fr": "Auto-attention, QKV, encodages positionnels, architecture décodeur seul — codez un mini GPT.",
+      "de": "Self-Attention, QKV, Positionskodierungen, Decoder-only-Architektur — baue ein Mini-GPT."
+     },
+     "resources": [
+      {
+       "id": "illustrated-transformer",
+       "title": "The Illustrated Transformer",
+       "url": "https://jalammar.github.io/illustrated-transformer/"
+      },
+      {
+       "id": "karpathy-zth",
+       "title": "Neural Networks: Zero to Hero (Karpathy)",
+       "url": "https://karpathy.ai/zero-to-hero.html"
+      },
+      {
+       "id": "raschka-scratch",
+       "title": "Build a Large Language Model (From Scratch)",
+       "url": "https://github.com/rasbt/LLMs-from-scratch"
+      }
+     ]
+    },
+    {
+     "step": 8,
+     "title": {
+      "en": "Agentic coding tools",
+      "fr": "Outils de codage agentique",
+      "de": "Agentische Coding-Tools"
+     },
+     "description": {
+      "en": "Use Claude Code / Codex / Gemini CLI effectively: project memory files, plan mode, tests as guardrails.",
+      "fr": "Utilisez efficacement Claude Code / Codex / Gemini CLI : fichiers mémoire du projet, mode plan, tests comme garde-fous.",
+      "de": "Claude Code / Codex / Gemini CLI effektiv nutzen: Projekt-Gedächtnisdateien, Plan-Modus, Tests als Leitplanken."
+     },
+     "resources": [
+      {
+       "id": "anth-cc-best",
+       "title": "Claude Code: Best Practices for Agentic Coding",
+       "url": "https://www.anthropic.com/engineering/claude-code-best-practices"
+      },
+      {
+       "id": "dlai-claude-code",
+       "title": "Claude Code: A Highly Agentic Coding Assistant",
+       "url": "https://www.deeplearning.ai/short-courses/claude-code-a-highly-agentic-coding-assistant/"
+      },
+      {
+       "id": "agents-md",
+       "title": "AGENTS.md — instructions for coding agents",
+       "url": "https://agents.md"
+      }
+     ]
+    },
+    {
+     "step": 9,
+     "title": {
+      "en": "Automate with AI workflows",
+      "fr": "Automatiser avec des workflows IA",
+      "de": "Automatisieren mit KI-Workflows"
+     },
+     "description": {
+      "en": "Trigger LLM steps from events (webhooks, emails, schedules, git pushes). Low-code with n8n/Zapier/Make, or code and CI agents.",
+      "fr": "Déclenchez des étapes LLM à partir d'événements (webhooks, e-mails, planifications, git push). Low-code avec n8n/Zapier/Make, ou code et agents en CI.",
+      "de": "LLM-Schritte durch Ereignisse auslösen (Webhooks, E-Mails, Zeitpläne, Git-Pushes). Low-Code mit n8n/Zapier/Make oder Code und CI-Agenten."
+     },
+     "resources": [
+      {
+       "id": "n8n-docs",
+       "title": "n8n — AI workflow automation",
+       "url": "https://docs.n8n.io"
+      },
+      {
+       "id": "cc-actions",
+       "title": "Claude Code GitHub Actions",
+       "url": "https://docs.claude.com/en/docs/claude-code/github-actions"
+      },
+      {
+       "id": "zapier-ai",
+       "title": "Zapier — AI automation",
+       "url": "https://zapier.com/ai"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "level": "professional",
+   "title": "Stage 3 — AI engineer in production",
+   "duration": "ongoing",
+   "steps": [
+    {
+     "step": 1,
+     "title": {
+      "en": "Harness & context engineering",
+      "fr": "Harness & context engineering",
+      "de": "Harness- & Context Engineering"
+     },
+     "description": {
+      "en": "Design the loop around the model: tool design, context budgeting, compaction, subagents, skills, permissions, sandboxes.",
+      "fr": "Concevez la boucle autour du modèle : design des outils, budget de contexte, compaction, sous-agents, skills, permissions, sandbox.",
+      "de": "Die Schleife um das Modell gestalten: Tool-Design, Kontextbudget, Compaction, Sub-Agenten, Skills, Berechtigungen, Sandboxes."
+     },
+     "resources": [
+      {
+       "id": "anth-context-eng",
+       "title": "Effective Context Engineering for AI Agents",
+       "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents"
+      },
+      {
+       "id": "anth-tools-agents",
+       "title": "Writing Effective Tools for Agents",
+       "url": "https://www.anthropic.com/engineering/writing-tools-for-agents"
+      },
+      {
+       "id": "agent-sdk",
+       "title": "Claude Agent SDK",
+       "url": "https://docs.claude.com/en/docs/agent-sdk/overview"
+      }
+     ]
+    },
+    {
+     "step": 2,
+     "title": {
+      "en": "Multi-agent systems",
+      "fr": "Systèmes multi-agents",
+      "de": "Multi-Agenten-Systeme"
+     },
+     "description": {
+      "en": "Orchestrator/worker topologies, parallelism, shared state, failure handling, cost control.",
+      "fr": "Topologies orchestrateur/workers, parallélisme, état partagé, gestion des échecs, maîtrise des coûts.",
+      "de": "Orchestrator-/Worker-Topologien, Parallelität, gemeinsamer Zustand, Fehlerbehandlung, Kostenkontrolle."
+     },
+     "resources": [
+      {
+       "id": "anth-multiagent",
+       "title": "How We Built Our Multi-Agent Research System",
+       "url": "https://www.anthropic.com/engineering/multi-agent-research-system"
+      },
+      {
+       "id": "langgraph-docs",
+       "title": "LangGraph Docs",
+       "url": "https://langchain-ai.github.io/langgraph/"
+      },
+      {
+       "id": "google-adk",
+       "title": "Agent Development Kit (ADK)",
+       "url": "https://google.github.io/adk-docs/"
+      }
+     ]
+    },
+    {
+     "step": 3,
+     "title": {
+      "en": "Durable workflows & agent interop",
+      "fr": "Workflows durables & interopérabilité des agents",
+      "de": "Langlebige Workflows & Agenten-Interop"
+     },
+     "description": {
+      "en": "Long-running automations that survive crashes (retries, idempotency, resumable state) and agents that talk to other agents (A2A).",
+      "fr": "Des automatisations au long cours qui survivent aux plantages (reprises, idempotence, état reprenable) et des agents qui dialoguent entre eux (A2A).",
+      "de": "Langlaufende Automatisierungen, die Abstürze überstehen (Wiederholungen, Idempotenz, fortsetzbarer Zustand), und Agenten, die mit anderen Agenten sprechen (A2A)."
+     },
+     "resources": [
+      {
+       "id": "temporal",
+       "title": "Temporal — durable workflows",
+       "url": "https://docs.temporal.io"
+      },
+      {
+       "id": "a2a",
+       "title": "Agent2Agent (A2A) Protocol",
+       "url": "https://a2a-protocol.org"
+      },
+      {
+       "id": "crewai",
+       "title": "CrewAI",
+       "url": "https://docs.crewai.com"
+      }
+     ]
+    },
+    {
+     "step": 4,
+     "title": {
+      "en": "Gateways, routing & cost",
+      "fr": "Passerelles, routage & coûts",
+      "de": "Gateways, Routing & Kosten"
+     },
+     "description": {
+      "en": "One API over many providers: fallbacks, caching, budgets, and routing easy requests to small/local models.",
+      "fr": "Une API pour de nombreux fournisseurs : repli, cache, budgets, et routage des requêtes simples vers des modèles petits/locaux.",
+      "de": "Eine API für viele Anbieter: Fallbacks, Caching, Budgets und Routing einfacher Anfragen an kleine/lokale Modelle."
+     },
+     "resources": [
+      {
+       "id": "litellm",
+       "title": "LiteLLM — LLM gateway",
+       "url": "https://docs.litellm.ai"
+      },
+      {
+       "id": "openrouter",
+       "title": "OpenRouter — one API, many models",
+       "url": "https://openrouter.ai/docs"
+      },
+      {
+       "id": "vllm",
+       "title": "vLLM — high-throughput serving",
+       "url": "https://docs.vllm.ai"
+      }
+     ]
+    },
+    {
+     "step": 5,
+     "title": {
+      "en": "Advanced RAG",
+      "fr": "RAG avancé",
+      "de": "Fortgeschrittenes RAG"
+     },
+     "description": {
+      "en": "Query rewriting, HyDE, contextual retrieval, GraphRAG, agentic RAG, long-context vs. retrieval trade-offs.",
+      "fr": "Réécriture de requêtes, HyDE, contextual retrieval, GraphRAG, RAG agentique, arbitrage long contexte vs récupération.",
+      "de": "Query-Umschreibung, HyDE, Contextual Retrieval, GraphRAG, agentisches RAG, langer Kontext vs. Retrieval."
+     },
+     "resources": [
+      {
+       "id": "graphrag",
+       "title": "Microsoft GraphRAG",
+       "url": "https://microsoft.github.io/graphrag/"
+      },
+      {
+       "id": "eugene-patterns",
+       "title": "Patterns for Building LLM-based Systems",
+       "url": "https://eugeneyan.com/writing/llm-patterns/"
+      },
+      {
+       "id": "rag-paper",
+       "title": "Retrieval-Augmented Generation (Lewis et al., 2020)",
+       "url": "https://arxiv.org/abs/2005.11401"
+      }
+     ]
+    },
+    {
+     "step": 6,
+     "title": {
+      "en": "Fine-tuning & post-training",
+      "fr": "Fine-tuning & post-entraînement",
+      "de": "Fine-Tuning & Post-Training"
+     },
+     "description": {
+      "en": "When (not) to fine-tune, LoRA/QLoRA, SFT, DPO, GRPO, distillation, dataset quality.",
+      "fr": "Quand (ne pas) fine-tuner, LoRA/QLoRA, SFT, DPO, GRPO, distillation, qualité des données.",
+      "de": "Wann (nicht) fine-tunen, LoRA/QLoRA, SFT, DPO, GRPO, Distillation, Datenqualität."
+     },
+     "resources": [
+      {
+       "id": "hf-peft",
+       "title": "PEFT — LoRA & parameter-efficient fine-tuning",
+       "url": "https://huggingface.co/docs/peft"
+      },
+      {
+       "id": "hf-trl",
+       "title": "TRL — RLHF, DPO, GRPO",
+       "url": "https://huggingface.co/docs/trl"
+      },
+      {
+       "id": "unsloth",
+       "title": "Unsloth Docs — fast fine-tuning",
+       "url": "https://docs.unsloth.ai"
+      }
+     ]
+    },
+    {
+     "step": 7,
+     "title": {
+      "en": "Serving & inference optimization",
+      "fr": "Serving & optimisation de l'inférence",
+      "de": "Serving & Inferenz-Optimierung"
+     },
+     "description": {
+      "en": "Quantization (GGUF, AWQ, FP8), KV cache, batching, speculative decoding, vLLM/SGLang, GPU sizing.",
+      "fr": "Quantification (GGUF, AWQ, FP8), cache KV, batching, décodage spéculatif, vLLM/SGLang, dimensionnement GPU.",
+      "de": "Quantisierung (GGUF, AWQ, FP8), KV-Cache, Batching, Speculative Decoding, vLLM/SGLang, GPU-Dimensionierung."
+     },
+     "resources": [
+      {
+       "id": "vllm",
+       "title": "vLLM — high-throughput serving",
+       "url": "https://docs.vllm.ai"
+      },
+      {
+       "id": "sglang",
+       "title": "SGLang",
+       "url": "https://github.com/sgl-project/sglang"
+      },
+      {
+       "id": "trtllm",
+       "title": "TensorRT-LLM",
+       "url": "https://github.com/NVIDIA/TensorRT-LLM"
+      }
+     ]
+    },
+    {
+     "step": 8,
+     "title": {
+      "en": "LLMOps & observability",
+      "fr": "LLMOps & observabilité",
+      "de": "LLMOps & Observability"
+     },
+     "description": {
+      "en": "Tracing, prompt versioning, online evals, cost/latency dashboards, A/B tests, guardrails.",
+      "fr": "Traçage, versionnage des prompts, évaluations en ligne, tableaux de bord coût/latence, tests A/B, garde-fous.",
+      "de": "Tracing, Prompt-Versionierung, Online-Evals, Kosten-/Latenz-Dashboards, A/B-Tests, Guardrails."
+     },
+     "resources": [
+      {
+       "id": "langfuse",
+       "title": "Langfuse — open-source LLM observability",
+       "url": "https://langfuse.com/docs"
+      },
+      {
+       "id": "phoenix",
+       "title": "Arize Phoenix — tracing & evals",
+       "url": "https://phoenix.arize.com"
+      },
+      {
+       "id": "chip-ai-eng",
+       "title": "AI Engineering (Chip Huyen, O'Reilly)",
+       "url": "https://www.oreilly.com/library/view/ai-engineering/9781098166298/"
+      }
+     ]
+    },
+    {
+     "step": 9,
+     "title": {
+      "en": "Security & safety",
+      "fr": "Sécurité & sûreté",
+      "de": "Sicherheit & Schutz"
+     },
+     "description": {
+      "en": "Prompt injection, data exfiltration, excessive agency, sandboxing, least privilege, red-teaming.",
+      "fr": "Injection de prompt, exfiltration de données, agentivité excessive, sandbox, moindre privilège, red-teaming.",
+      "de": "Prompt Injection, Datenexfiltration, übermäßige Handlungsfreiheit, Sandboxing, Least Privilege, Red-Teaming."
+     },
+     "resources": [
+      {
+       "id": "owasp-llm",
+       "title": "OWASP Top 10 for LLM Applications",
+       "url": "https://genai.owasp.org/llm-top-10/"
+      },
+      {
+       "id": "anth-research",
+       "title": "Anthropic Research (alignment & interpretability)",
+       "url": "https://www.anthropic.com/research"
+      },
+      {
+       "id": "bluedot",
+       "title": "AI Safety Fundamentals (BlueDot Impact)",
+       "url": "https://bluedot.org"
+      }
+     ]
+    },
+    {
+     "step": 10,
+     "title": {
+      "en": "Deep theory",
+      "fr": "Théorie approfondie",
+      "de": "Tiefe Theorie"
+     },
+     "description": {
+      "en": "Train a language model from scratch; read the key papers; understand scaling laws.",
+      "fr": "Entraînez un modèle de langage de zéro ; lisez les publications clés ; comprenez les lois d'échelle.",
+      "de": "Ein Sprachmodell von Grund auf trainieren; die wichtigsten Paper lesen; Skalierungsgesetze verstehen."
+     },
+     "resources": [
+      {
+       "id": "cs336",
+       "title": "Stanford CS336: Language Modeling from Scratch",
+       "url": "https://stanford-cs336.github.io/"
+      },
+      {
+       "id": "cs224n",
+       "title": "Stanford CS224N: NLP with Deep Learning",
+       "url": "https://web.stanford.edu/class/cs224n/"
+      },
+      {
+       "id": "attention-paper",
+       "title": "Attention Is All You Need (2017)",
+       "url": "https://arxiv.org/abs/1706.03762"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "forwardDeployedEngineer": {
+  "roles": [
+   {
+    "title": "Forward deployed engineer",
+    "description": "Embedded with a customer. Finds the real problem, builds and deploys the solution in their environment, owns the result in production and feeds lessons back to the product."
+   },
+   {
+    "title": "Solutions engineer",
+    "description": "Mostly before the sale: demos, proofs of concept and technical answers. Hands over once the deal is signed."
+   },
+   {
+    "title": "AI product engineer",
+    "description": "Builds the core product for all customers. Deep on one codebase, less time in front of customers."
+   }
+  ],
+  "pillars": [
+   {
+    "title": "Discovery & problem framing",
+    "description": "Interview users, map the real workflow, find where AI creates measurable value and agree on success metrics before writing code."
+   },
+   {
+    "title": "Architecture & integration",
+    "description": "Connect models to enterprise systems: APIs, databases, identity (SSO), data pipelines, MCP connectors and the customer's cloud."
+   },
+   {
+    "title": "Rapid prototyping",
+    "description": "Ship a working demo in days with LLM APIs, RAG and agents, then iterate with the customer on their real data."
+   },
+   {
+    "title": "Evals & reliability",
+    "description": "Turn customer cases into evaluation sets, measure quality, latency and cost, and prove it works before scaling."
+   },
+   {
+    "title": "Security & compliance",
+    "description": "Least privilege, data residency, prompt-injection defenses, audit logs, GDPR and the EU AI Act."
+   },
+   {
+    "title": "Communication & adoption",
+    "description": "Explain trade-offs to executives, write clear docs, train users, measure ROI and lead the change."
+   }
+  ],
+  "steps": [
+   {
+    "step": 1,
+    "title": {
+     "en": "Understand the role",
+     "fr": "Comprendre le rôle",
+     "de": "Die Rolle verstehen"
+    },
+    "description": {
+     "en": "What FDEs do day to day, where the role comes from and how it differs from consulting or solutions engineering.",
+     "fr": "Ce que font les FDE au quotidien, d'où vient le rôle et en quoi il diffère du conseil ou de l'ingénierie solutions.",
+     "de": "Was FDEs im Alltag tun, woher die Rolle kommt und wie sie sich von Beratung oder Solutions Engineering unterscheidet."
+    },
+    "resources": [
+     {
+      "id": "fde-wiki",
+      "title": "Forward Deployed Engineer (Wikipedia)",
+      "url": "https://en.wikipedia.org/wiki/Forward_Deployed_Engineer"
+     },
+     {
+      "id": "fde-datacamp",
+      "title": "What Is a Forward Deployed Engineer? (DataCamp)",
+      "url": "https://www.datacamp.com/blog/what-is-forward-deployed-engineer"
+     },
+     {
+      "id": "openai-enterprise",
+      "title": "AI in the Enterprise (OpenAI)",
+      "url": "https://cdn.openai.com/business-guides-and-resources/ai-in-the-enterprise.pdf"
+     }
+    ]
+   },
+   {
+    "step": 2,
+    "title": {
+     "en": "Solid software & cloud foundations",
+     "fr": "Des bases solides en logiciel & cloud",
+     "de": "Solide Software- & Cloud-Grundlagen"
+    },
+    "description": {
+     "en": "APIs, SQL, containers, one cloud platform and system design: you will integrate with systems you didn't build.",
+     "fr": "API, SQL, conteneurs, une plateforme cloud et la conception de systèmes : vous intégrerez des systèmes que vous n'avez pas construits.",
+     "de": "APIs, SQL, Container, eine Cloud-Plattform und System Design: Du wirst Systeme integrieren, die du nicht gebaut hast."
+    },
+    "resources": [
+     {
+      "id": "fastapi",
+      "title": "FastAPI Tutorial",
+      "url": "https://fastapi.tiangolo.com"
+     },
+     {
+      "id": "docker-start",
+      "title": "Docker — Get Started",
+      "url": "https://docs.docker.com/get-started/"
+     },
+     {
+      "id": "system-design",
+      "title": "The System Design Primer",
+      "url": "https://github.com/donnemartin/system-design-primer"
+     }
+    ]
+   },
+   {
+    "step": 3,
+    "title": {
+     "en": "Build with LLMs end to end",
+     "fr": "Construire avec les LLM de bout en bout",
+     "de": "Mit LLMs von Anfang bis Ende bauen"
+    },
+    "description": {
+     "en": "Prompting, RAG, tool use, agents and MCP until you can prototype a useful assistant in a few days.",
+     "fr": "Prompting, RAG, utilisation d'outils, agents et MCP, jusqu'à savoir prototyper un assistant utile en quelques jours.",
+     "de": "Prompting, RAG, Tool-Nutzung, Agenten und MCP, bis du in wenigen Tagen einen nützlichen Assistenten prototypen kannst."
+    },
+    "resources": [
+     {
+      "id": "anth-api-course",
+      "title": "Building with the Claude API (Anthropic Academy)",
+      "url": "https://anthropic.skilljar.com/claude-with-the-anthropic-api"
+     },
+     {
+      "id": "llm-zoomcamp",
+      "title": "LLM Zoomcamp (DataTalks.Club)",
+      "url": "https://github.com/DataTalksClub/llm-zoomcamp"
+     },
+     {
+      "id": "openai-agents-guide",
+      "title": "A Practical Guide to Building Agents (OpenAI)",
+      "url": "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf"
+     }
+    ]
+   },
+   {
+    "step": 4,
+    "title": {
+     "en": "Data integration",
+     "fr": "Intégration de données",
+     "de": "Datenintegration"
+    },
+    "description": {
+     "en": "Most customer projects start with messy data: pipelines, warehouses, permissions and data quality.",
+     "fr": "La plupart des projets clients commencent par des données désordonnées : pipelines, entrepôts, droits d'accès et qualité des données.",
+     "de": "Die meisten Kundenprojekte beginnen mit unordentlichen Daten: Pipelines, Warehouses, Berechtigungen und Datenqualität."
+    },
+    "resources": [
+     {
+      "id": "de-zoomcamp",
+      "title": "Data Engineering Zoomcamp (DataTalks.Club)",
+      "url": "https://github.com/DataTalksClub/data-engineering-zoomcamp"
+     },
+     {
+      "id": "palantir-learn",
+      "title": "Palantir Learning (Foundry & AIP)",
+      "url": "https://learn.palantir.com"
+     },
+     {
+      "id": "anth-mcp-intro",
+      "title": "Introduction to Model Context Protocol (Anthropic Academy)",
+      "url": "https://anthropic.skilljar.com/introduction-to-model-context-protocol"
+     }
+    ]
+   },
+   {
+    "step": 5,
+    "title": {
+     "en": "Production & evals",
+     "fr": "Production & évals",
+     "de": "Produktion & Evals"
+    },
+    "description": {
+     "en": "Evaluate on customer cases, monitor, control cost and keep humans in the loop for risky actions.",
+     "fr": "Évaluer sur les cas du client, superviser, maîtriser les coûts et garder l'humain dans la boucle pour les actions risquées.",
+     "de": "Auf Kundenfällen evaluieren, überwachen, Kosten kontrollieren und bei riskanten Aktionen Menschen in der Schleife halten."
+    },
+    "resources": [
+     {
+      "id": "madewithml",
+      "title": "Made With ML",
+      "url": "https://madewithml.com"
+     },
+     {
+      "id": "applied-llms",
+      "title": "What We Learned from a Year of Building with LLMs",
+      "url": "https://applied-llms.org"
+     },
+     {
+      "id": "12-factor-agents",
+      "title": "12-Factor Agents",
+      "url": "https://github.com/humanlayer/12-factor-agents"
+     }
+    ]
+   },
+   {
+    "step": 6,
+    "title": {
+     "en": "Enterprise cloud platforms",
+     "fr": "Plateformes cloud d'entreprise",
+     "de": "Cloud-Plattformen für Unternehmen"
+    },
+    "description": {
+     "en": "Customers buy AI through their cloud: Bedrock, Vertex AI, Azure AI Foundry. Certifications help build trust.",
+     "fr": "Les clients achètent l'IA via leur cloud : Bedrock, Vertex AI, Azure AI Foundry. Les certifications aident à gagner leur confiance.",
+     "de": "Kunden kaufen KI über ihre Cloud: Bedrock, Vertex AI, Azure AI Foundry. Zertifizierungen helfen, Vertrauen aufzubauen."
+    },
+    "resources": [
+     {
+      "id": "anth-bedrock",
+      "title": "Claude with Amazon Bedrock (Anthropic Academy)",
+      "url": "https://anthropic.skilljar.com/claude-in-amazon-bedrock"
+     },
+     {
+      "id": "anth-vertex",
+      "title": "Claude with Google Vertex AI (Anthropic Academy)",
+      "url": "https://anthropic.skilljar.com/claude-with-google-vertex"
+     },
+     {
+      "id": "az-ai-102",
+      "title": "Azure AI Engineer Associate (AI-102)",
+      "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/"
+     }
+    ]
+   },
+   {
+    "step": 7,
+    "title": {
+     "en": "Discovery, writing & communication",
+     "fr": "Découverte, rédaction & communication",
+     "de": "Discovery, Schreiben & Kommunikation"
+    },
+    "description": {
+     "en": "Interview without leading, write clear proposals and explain AI to non-engineers.",
+     "fr": "Interroger sans orienter les réponses, rédiger des propositions claires et expliquer l'IA à des non-ingénieurs.",
+     "de": "Befragen, ohne Antworten vorzugeben, klare Vorschläge schreiben und KI für Nicht-Engineers erklären."
+    },
+    "resources": [
+     {
+      "id": "momtest",
+      "title": "The Mom Test (customer discovery)",
+      "url": "https://www.momtestbook.com"
+     },
+     {
+      "id": "google-tech-writing",
+      "title": "Technical Writing Courses (Google)",
+      "url": "https://developers.google.com/tech-writing"
+     },
+     {
+      "id": "dlai-genai-everyone",
+      "title": "Generative AI for Everyone",
+      "url": "https://www.deeplearning.ai/courses/generative-ai-for-everyone/"
+     }
+    ]
+   },
+   {
+    "step": 8,
+    "title": {
+     "en": "Trust, security & governance",
+     "fr": "Confiance, sécurité & gouvernance",
+     "de": "Vertrauen, Sicherheit & Governance"
+    },
+    "description": {
+     "en": "Threats, risk frameworks and regulation that every enterprise deployment must pass.",
+     "fr": "Menaces, cadres de gestion des risques et réglementation que tout déploiement en entreprise doit respecter.",
+     "de": "Bedrohungen, Risiko-Rahmenwerke und Regulierung, die jede Einführung im Unternehmen bestehen muss."
+    },
+    "resources": [
+     {
+      "id": "owasp-llm",
+      "title": "OWASP Top 10 for LLM Applications",
+      "url": "https://genai.owasp.org/llm-top-10/"
+     },
+     {
+      "id": "nist-rmf",
+      "title": "NIST AI Risk Management Framework",
+      "url": "https://www.nist.gov/itl/ai-risk-management-framework"
+     },
+     {
+      "id": "eu-ai-act",
+      "title": "EU AI Act Explorer",
+      "url": "https://artificialintelligenceact.eu"
+     }
+    ]
+   }
+  ]
+ }
+}

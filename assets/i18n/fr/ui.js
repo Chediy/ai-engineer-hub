@@ -5,9 +5,9 @@ I18N.add("fr", { ui: {
   "nav.roadmap": "Parcours", "nav.concepts": "Concepts", "nav.courses": "Cours", "nav.providers": "Organismes",
   "nav.local": "IA locale", "nav.harness": "Harness", "nav.quiz": "Quiz", "nav.updates": "Veille",
   "a.lang": "Langue", "a.theme": "Basculer thème clair/sombre", "a.menu": "Ouvrir le menu", "a.progress": "Votre progression",
-  "hero.pill": "🧭 À jour pour l'ère des agents · nov. 2026",
+  "hero.pill": "🧭 À jour pour l'ère des agents · déc. 2026",
   "hero.title": "Tout ce dont un développeur a besoin pour devenir <span class=\"grad\">ingénieur IA</span>.",
-  "hero.lead": "Un parcours sélectionné et en grande partie gratuit : LLM, RAG, IA agentique, tout le harness qui les entoure (outils, automatisation, ops) et les modèles ouverts &amp; locaux — avec des cours classés par niveau et par organisme, des guides de déploiement pratiques et un quiz adaptatif qui vous dit quoi apprendre ensuite.",
+  "hero.lead": "Un parcours sélectionné et en grande partie gratuit : LLM, RAG, IA agentique, tout le harness qui les entoure (outils, automatisation, ops) et les modèles ouverts &amp; locaux — avec des cours classés par niveau et par organisme, un parcours Forward Deployed Engineer et un quiz adaptatif qui vous dit quoi apprendre ensuite.",
   "hero.cta1": "Commencer le parcours →", "hero.cta2": "🎯 Tester mon niveau",
   "s1.eyebrow": "01 · Parcours d'apprentissage", "s1.title": "Le parcours de l'ingénieur IA",
   "s1.lead": "Trois étapes, du développeur initié à l'IA jusqu'à l'ingénieur IA en production. Cliquez sur une étape pour voir les meilleures ressources.",
@@ -87,5 +87,6 @@ I18N.add("fr", { ui: {
   "fd.all": "Voir toutes les ressources FDE →",
   "concept.start": "Par où commencer",
   "concept.startSub": "Des cours sélectionnés pour chaque niveau. La pratique se fait dans les cours.",
-  "local.cta": "Cours niveau {level}"
+  "local.cta": "Cours niveau {level}",
+  "ft.agents": "🤖 Pour les agents IA :"
 }});

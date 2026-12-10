@@ -1,0 +1,6 @@
+# AI agents, crawlers and search engines are welcome.
+# Machine-readable summary: https://chediy.github.io/ai-engineer-hub/llms.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://chediy.github.io/ai-engineer-hub/sitemap.xml
