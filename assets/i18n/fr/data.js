@@ -3,7 +3,7 @@ I18N.add("fr", { data: {
   topics: {
     foundations: "Bases ML & DL", llm: "LLM & Transformers", prompt: "Prompt engineering", rag: "RAG & recherche",
     agents: "IA agentique", harness: "Harness IA & outillage", automation: "Automatisation & workflows", local: "Modèles ouverts & locaux",
-    finetune: "Fine-tuning", llmops: "Évals & LLMOps", safety: "Sûreté & sécurité"
+    finetune: "Fine-tuning", llmops: "Évals & LLMOps", safety: "Sûreté & sécurité", fde: "Forward Deployed Engineering"
   },
   levels: {
     beginner: ["Débutant", "Culture IA, premiers appels d'API, prompting, fonctionnement des LLM dans les grandes lignes."],
@@ -11,7 +11,7 @@ I18N.add("fr", { data: {
     professional: ["Professionnel", "Systèmes en production : harness & context engineering, serving à grande échelle, entraînement, sécurité."]
   },
   formats: { course: "Cours", docs: "Docs", video: "Vidéo", repo: "Dépôt", article: "Article", book: "Livre", paper: "Publication", interactive: "Interactif" },
-  providerNames: { academia: "Universités", community: "Communauté & indépendants" },
+  providerNames: { academia: "Universités", community: "Communauté & indépendants", policy: "Normes & régulateurs" },
   providers: {
     anthropic: "Créateurs de Claude. Anthropic Academy, tutoriels de prompt engineering, docs de Claude & Claude Code, MCP et d'excellents articles d'ingénierie sur les agents et le context engineering.",
     google: "Gemini & Gemma. Machine Learning Crash Course, parcours IA générative de Cloud Skills Boost, l'intensif GenAI de Kaggle, Agent Development Kit et cookbook Gemini.",
@@ -25,7 +25,9 @@ I18N.add("fr", { data: {
     mistral: "Modèles européens ouverts et commerciaux, avec une documentation développeur claire.",
     langchain: "Frameworks LangChain & LangGraph, cours LangChain Academy sur les agents.",
     academia: "Stanford, le MIT et d'autres publient gratuitement des cours et supports de niveau mondial.",
-    community: "Pédagogues indépendants et projets open source : Karpathy, fast.ai, 3Blue1Brown, Raschka, Ollama, llama.cpp, vLLM…"
+    community: "Pédagogues indépendants et projets open source : Karpathy, fast.ai, 3Blue1Brown, Raschka, Ollama, llama.cpp, vLLM…",
+    palantir: "L'entreprise qui a popularisé le rôle de Forward Deployed Engineer. Formation gratuite sur ses plateformes de données et d'IA (Foundry, AIP).",
+    policy: "Cadres officiels et lois que tout projet d'IA en entreprise doit respecter : NIST AI RMF, AI Act européen et plus."
   },
   dur: { "per course": "par cours", "each": "chacun", "self-paced": "à votre rythme", "weeks": "semaines", "months": "mois", "days": "jours", "book": "livre" },
   courses: {
@@ -163,7 +165,46 @@ I18N.add("fr", { data: {
     "promptfoo": "Testez prompts, modèles et agents en CI ; red-teaming automatisé contre injections et jailbreaks.",
     "temporal": "Exécution durable pour agents et automatisations au long cours : reprises, état, redémarrage après plantage.",
     "a2a": "Protocole ouvert permettant à des agents de différents éditeurs de se découvrir et de collaborer (complète MCP).",
-    "nemo-guardrails": "Garde-fous programmables en entrée/sortie/dialogue pour applications LLM et agents."
+    "nemo-guardrails": "Garde-fous programmables en entrée/sortie/dialogue pour applications LLM et agents.",
+    "fde-wiki": "Présentation neutre du rôle : origine chez Palantir, responsabilités et diffusion dans les entreprises d'IA.",
+    "fde-datacamp": "Le quotidien, les compétences requises, les évolutions de carrière et la différence avec les ingénieurs solutions et support.",
+    "palantir-learn": "Formation officielle gratuite sur la plateforme où le modèle FDE est né : intégration de données, ontologie et workflows d'IA.",
+    "fde-bootcamp": "Programme ouvert créé par la communauté : principes de travail des FDE, intégration de données, agents avec MCP et projet final.",
+    "momtest": "Comment parler aux clients et comprendre ce dont ils ont vraiment besoin, même quand tout le monde est poli. Un classique pour les FDE.",
+    "google-tech-writing": "Rédiger des documents de conception, des README et des explications claires pour les clients. Court, gratuit et pratique.",
+    "dlai-genai-everyone": "Andrew Ng sur ce que l'IA générative peut apporter à une entreprise, comment cadrer un projet et en parler à des non-ingénieurs.",
+    "system-design": "Passage à l'échelle, cache, files d'attente, bases de données et compromis : le vocabulaire d'architecture que tout FDE utilise avec ses clients.",
+    "fastapi": "La façon la plus répandue d'exposer des fonctions d'IA via une API Python propre, appelable par les systèmes de l'entreprise.",
+    "docker-start": "Empaqueter n'importe quel service d'IA pour qu'il tourne de la même façon sur votre portable, les serveurs du client et le cloud.",
+    "openai-agents-guide": "Quand un agent vaut la peine, comment concevoir outils et instructions, garde-fous et intervention humaine. Écrit pour les équipes qui déploient chez des clients.",
+    "openai-enterprise": "Leçons tirées de vrais déploiements en entreprise : commencer par les évals, intégrer l'IA aux produits, débloquer les développeurs, mesurer l'impact.",
+    "anth-api-course": "Cours officiel avec certificat : bases de l'API, évaluation de prompts, utilisation d'outils, RAG, MCP et workflows d'agents.",
+    "anth-bedrock": "Déployer Claude dans le compte AWS d'un client : la configuration d'entreprise typique que rencontrent les FDE sur le terrain.",
+    "anth-vertex": "Les mêmes compétences sur Google Cloud : accès, sécurité et création d'applications dans le projet GCP d'un client.",
+    "az-ai-102": "Parcours gratuits (examen payant) sur Azure AI Foundry, les agents, le RAG et l'IA responsable. Reconnu par les clients entreprise.",
+    "aws-ai-practitioner": "Certification d'entrée sur l'IA, l'IA générative et l'IA responsable sur AWS, avec du matériel de préparation gratuit.",
+    "gcp-genai-leader": "Certification orientée métier : stratégie IA générative, cas d'usage, agents et adoption dans les organisations.",
+    "llm-zoomcamp": "Cours gratuit par projet : construire, évaluer et superviser une application RAG de bout en bout.",
+    "de-zoomcamp": "Pipelines, entrepôts de données, orchestration et streaming : la plupart des missions FDE commencent par les données du client.",
+    "madewithml": "Concevoir, développer, déployer et améliorer des systèmes de ML en production avec les bonnes pratiques du génie logiciel.",
+    "applied-llms": "Leçons tactiques, opérationnelles et stratégiques de praticiens qui ont livré des produits LLM à de vrais utilisateurs.",
+    "12-factor-agents": "Principes pour des agents fiables en production : maîtriser ses prompts, son flux de contrôle et son contexte, et garder l'humain dans la boucle.",
+    "ai-evals-course": "Cours en direct de Hamel Husain et Shreya Shankar : analyse d'erreurs, conception d'évals et LLM-as-judge, le cœur de la preuve de valeur auprès des clients.",
+    "nist-rmf": "Le cadre de référence utilisé par les entreprises pour gouverner, cartographier, mesurer et gérer les risques de l'IA.",
+    "eu-ai-act": "Lire l'AI Act européen article par article, avec des résumés : niveaux de risque, obligations et calendrier pour les systèmes d'IA en Europe.",
+    "anth-cc-action": "Cours officiel : fonctionnement d'un agent de code, gestion du contexte, commandes personnalisées, serveurs MCP et intégration GitHub.",
+    "anth-mcp-intro": "Construire des serveurs et clients MCP de zéro : outils, ressources et prompts.",
+    "kaggle-agents": "Livres blancs et codelabs sur les architectures d'agents, les outils, la mémoire, l'évaluation et la mise en production.",
+    "ms-mcp-beginners": "Programme gratuit sur le Model Context Protocol avec des exemples dans plusieurs langages, des bases à la sécurité.",
+    "ms-edgeai-beginners": "Programme gratuit pour faire tourner de petits modèles de langage sur des appareils : optimisation, déploiement et cas réels.",
+    "dlai-open-models": "Trouver et utiliser des modèles ouverts pour le texte, l'audio et l'image, et les partager sous forme de petites démos.",
+    "dlai-quant": "Comprendre comment les modèles sont compressés en 8 et 4 bits, et ce que cela coûte en qualité.",
+    "dlai-serving": "Comment les serveurs de production gèrent de nombreux utilisateurs : cache KV, batching, quantification et serving LoRA.",
+    "dlai-eval-agents": "Tracer, évaluer et améliorer chaque étape d'un agent : routage, appels d'outils et réponses finales.",
+    "hf-cookbook": "Notebooks communautaires pour des tâches concrètes avec des modèles ouverts : RAG, agents, évaluation, fine-tuning.",
+    "dspy": "Déclarez ce que doit faire votre pipeline LLM et laissez des optimiseurs ajuster prompts et exemples selon votre métrique.",
+    "chip-llm-prod": "Pourquoi les démos sont faciles et la production difficile : ambiguïté, coût, latence, composabilité et choix des cas d'usage.",
+    "willison-injection": "L'explication continue la plus claire de l'injection de prompt et de pourquoi elle compte encore plus pour les agents dotés d'outils."
   },
   roadmap: {
     beginner: ["Étape 1 — Développeur initié à l'IA", "≈ 4–6 semaines", [
@@ -204,19 +245,46 @@ I18N.add("fr", { data: {
     "Mistral / Magistral / Devstral": ["~7B – 120B+", "Efficace, européen, variantes code & raisonnement", "Apache 2.0 (beaucoup) / recherche"],
     "DeepSeek": ["Distillés 1,5B – 70B, MoE complet 670B+", "Raisonnement ouvert de niveau frontière ; rapports transparents", "MIT (la plupart)"],
     "Phi": ["~3B – 15B", "Petits modèles qui dépassent leur catégorie", "MIT"],
-    "gpt-oss": ["~20B & ~120B (MoE)", "Raisonnement + outils, tient dans 16 Go / un seul GPU 80 Go", "Apache 2.0"]
+    "gpt-oss": ["~20B & ~120B (MoE)", "Raisonnement + outils, tient dans 16 Go / un seul GPU 80 Go", "Apache 2.0"],
+    "Kimi": ["Très grand MoE (~1T au total)","Modèles ouverts parmi les mieux classés pour les agents et le code","MIT modifiée"],
+    "GLM": ["~9B – 350B+ (MoE)","Excellent en code agentique et utilisation d'outils","MIT (la plupart)"],
+    "Nemotron": ["~4B – 250B+","Données & recettes ouvertes, raisonnement efficace, adapté aux entreprises","Licence de modèle ouvert NVIDIA"],
+    "OLMo": ["~1B – 32B","Entièrement ouvert : poids, données d'entraînement et code, idéal pour apprendre","Apache 2.0"]
   },
-  localTools: {
-    "Ollama": ["Lanceur de modèles en une commande, avec bibliothèque de modèles & API compatible OpenAI.", "Portable / dev"],
-    "LM Studio": ["Interface graphique pour découvrir, télécharger et discuter ; mode serveur local.", "Utilisateurs desktop"],
-    "Jan": ["Application de chat hors ligne open source.", "Desktop axé confidentialité"],
-    "Open WebUI": ["Interface auto-hébergée style ChatGPT avec RAG, utilisateurs & outils.", "Chat d'équipe"],
-    "llama.cpp": ["Moteur pour modèles GGUF sur CPU, CUDA, Metal, Vulkan. llama-server inclus.", "Tout matériel, edge"],
-    "MLX / mlx-lm": ["Le framework d'Apple ; inférence rapide & LoRA sur Mac.", "Apple silicon"],
-    "llamafile": ["Exécutables en un seul fichier regroupant modèle + moteur.", "Distribution portable"],
-    "vLLM": ["Serveur de production haut débit : PagedAttention, batching, multi-GPU.", "Serveurs GPU en production"],
-    "SGLang": ["Serving rapide avec cache de préfixes & sorties structurées.", "Agentique / fort trafic"],
-    "TensorRT-LLM": ["Inférence NVIDIA aux performances maximales.", "Datacenter NVIDIA"]
+  localConcepts: [
+    ["Poids ouverts vs open source","Poids ouverts : vous pouvez télécharger et exécuter le modèle entraîné. Entièrement open source : les données et le code d'entraînement sont aussi publiés (ex. OLMo). Les licences varient beaucoup."],
+    ["Paramètres = taille du modèle","Le nombre de poids appris (8B = 8 milliards). Plus de paramètres signifie en général plus de connaissances et de compétences, mais aussi plus de mémoire et des réponses plus lentes."],
+    ["Quantification","Stocker chaque poids sur moins de bits (16 → 8 → 4) réduit un modèle de 2 à 4×, pour une petite perte de qualité. C'est ce qui rend l'IA locale possible sur du matériel courant."],
+    ["La mémoire est la vraie limite","Le modèle entier doit tenir en mémoire GPU ou unifiée. Règle approximative : un modèle 4 bits demande un peu plus de la moitié de son nombre de paramètres en Go, plus de la place pour le contexte."],
+    ["Mixture of Experts (MoE)","De très grands modèles où seuls quelques « experts » travaillent sur chaque token. Ils répondent plus vite que leur taille ne le laisse penser, mais tous les experts doivent quand même être chargés en mémoire."],
+    ["Inférence vs entraînement","Faire tourner un modèle (inférence) coûte peu comparé à son entraînement. Le fine-tuning se situe entre les deux : il adapte un modèle existant avec vos propres exemples."],
+    ["Distillation & petits modèles","Un grand modèle « professeur » entraîne un petit « élève ». C'est pourquoi les petits modèles d'aujourd'hui égalent les géants d'il y a deux ans."],
+    ["Licences & responsabilité","Apache 2.0, MIT ou licences communautaires spécifiques : usage commercial, attribution et règles d'usage acceptable diffèrent. Exécuter un modèle vous-même vous rend aussi responsable de sa sécurité."]
+  ],
+  fde: {
+    roles: [
+      ["Forward Deployed Engineer","Intégré chez un client. Trouve le vrai problème, construit et déploie la solution dans son environnement, en assume le résultat en production et fait remonter les enseignements au produit."],
+      ["Ingénieur solutions","Surtout avant la vente : démos, preuves de concept et réponses techniques. Passe la main une fois le contrat signé."],
+      ["Ingénieur produit IA","Construit le produit principal pour tous les clients. Expert d'une base de code, moins de temps face aux clients."]
+    ],
+    pillars: [
+      ["Découverte & cadrage du problème","Interroger les utilisateurs, cartographier le vrai workflow, trouver où l'IA crée une valeur mesurable et s'accorder sur les critères de succès avant d'écrire du code."],
+      ["Architecture & intégration","Connecter les modèles aux systèmes de l'entreprise : API, bases de données, identité (SSO), pipelines de données, connecteurs MCP et cloud du client."],
+      ["Prototypage rapide","Livrer une démo fonctionnelle en quelques jours avec des API LLM, du RAG et des agents, puis itérer avec le client sur ses vraies données."],
+      ["Évals & fiabilité","Transformer les cas du client en jeux d'évaluation, mesurer qualité, latence et coût, et prouver que ça marche avant de passer à l'échelle."],
+      ["Sécurité & conformité","Moindre privilège, résidence des données, défenses contre l'injection de prompt, journaux d'audit, RGPD et AI Act européen."],
+      ["Communication & adoption","Expliquer les compromis aux dirigeants, rédiger une documentation claire, former les utilisateurs, mesurer le ROI et conduire le changement."]
+    ],
+    path: [
+      ["Comprendre le rôle","Ce que font les FDE au quotidien, d'où vient le rôle et en quoi il diffère du conseil ou de l'ingénierie solutions."],
+      ["Des bases solides en logiciel & cloud","API, SQL, conteneurs, une plateforme cloud et la conception de systèmes : vous intégrerez des systèmes que vous n'avez pas construits."],
+      ["Construire avec les LLM de bout en bout","Prompting, RAG, utilisation d'outils, agents et MCP, jusqu'à savoir prototyper un assistant utile en quelques jours."],
+      ["Intégration de données","La plupart des projets clients commencent par des données désordonnées : pipelines, entrepôts, droits d'accès et qualité des données."],
+      ["Production & évals","Évaluer sur les cas du client, superviser, maîtriser les coûts et garder l'humain dans la boucle pour les actions risquées."],
+      ["Plateformes cloud d'entreprise","Les clients achètent l'IA via leur cloud : Bedrock, Vertex AI, Azure AI Foundry. Les certifications aident à gagner leur confiance."],
+      ["Découverte, rédaction & communication","Interroger sans orienter les réponses, rédiger des propositions claires et expliquer l'IA à des non-ingénieurs."],
+      ["Confiance, sécurité & gouvernance","Menaces, cadres de gestion des risques et réglementation que tout déploiement en entreprise doit respecter."]
+    ]
   },
   hardwareTiers: [
     ["Portable (CPU / iGPU)", "8–16 Go de RAM", "1–4B en Q4", "Autocomplétion, résumés, classification, assistant hors ligne", "5–20 tok/s"],
@@ -248,6 +316,7 @@ I18N.add("fr", { data: {
     ["Skills & context engineering", "Empaqueter le savoir-faire en skills chargeables et gérer les fenêtres de contexte est désormais une discipline d'ingénierie à part entière."],
     ["Petits modèles embarqués", "Des modèles capables de 1 à 30B tournent sur téléphones et portables ; les architectures hybrides local/cloud deviennent la norme."],
     ["Sécurité & réglementation", "La défense contre l'injection de prompt, la sandbox et la conformité (AI Act européen) font désormais partie du métier."],
+    ["Forward Deployed Engineers","Les entreprises ont besoin d'ingénieurs qui travaillent aux côtés des clients et transforment les modèles en systèmes qui fonctionnent. FDE est devenu l'un des rôles de l'IA à la plus forte croissance."],
     ["Nativement multimodal", "Texte, image, audio, vidéo et utilisation d'ordinateur dans un seul modèle ; agents vocaux en temps réel."]
   ]
 }});

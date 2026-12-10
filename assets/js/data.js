@@ -16,7 +16,8 @@ window.AI_DATA = (() => {
     local:       { label: "Open & Local Models", icon: "💻", color: "#22c55e" },
     finetune:    { label: "Fine-tuning",         icon: "🎛️", color: "#0ea5e9" },
     llmops:      { label: "Evals & LLMOps",      icon: "📈", color: "#a855f7" },
-    safety:      { label: "Safety & Security",   icon: "🛡️", color: "#64748b" }
+    safety:      { label: "Safety & Security",   icon: "🛡️", color: "#64748b" },
+    fde:         { label: "Forward Deployed Engineering", icon: "🧭", color: "#06b6d4" }
   };
 
   const levels = {
@@ -50,6 +51,8 @@ window.AI_DATA = (() => {
     mistral:        { name: "Mistral AI",       mono: "Mi",  color: "#fa520f", site: "https://docs.mistral.ai", blurb: "European open-weight and commercial models with clear developer docs." },
     langchain:      { name: "LangChain",        mono: "LC",  color: "#1f9e89", site: "https://academy.langchain.com", blurb: "LangChain & LangGraph frameworks, LangChain Academy courses for agents." },
     academia:       { name: "Universities",     mono: "U",   color: "#b31b1b", site: "https://web.stanford.edu/class/cs224n/", blurb: "Stanford, MIT and others publish world-class lectures and material for free." },
+    palantir:       { name: "Palantir",         mono: "P",   color: "#3b4a5a", site: "https://learn.palantir.com", blurb: "The company that popularized the Forward Deployed Engineer role. Free training on its data and AI platforms (Foundry, AIP)." },
+    policy:         { name: "Standards & regulators", mono: "§", color: "#0f766e", site: "https://www.nist.gov/itl/ai-risk-management-framework", blurb: "Official frameworks and laws every enterprise AI project must respect: NIST AI RMF, the EU AI Act and more." },
     community:      { name: "Community & Indie", mono: "★",  color: "#8b5cf6", site: "https://github.com/mlabonne/llm-course", blurb: "Independent educators and open-source projects: Karpathy, fast.ai, 3Blue1Brown, Raschka, Ollama, llama.cpp, vLLM..." }
   };
 
@@ -199,7 +202,50 @@ window.AI_DATA = (() => {
     c("promptfoo", "Promptfoo — evals & red-teaming", "community", "intermediate", ["llmops", "safety"], "docs", "free", "2h", "https://www.promptfoo.dev", "Test prompts, models and agents in CI; automated red-teaming for injections and jailbreaks."),
     c("temporal", "Temporal — durable workflows", "community", "professional", ["automation", "agents"], "docs", "free", "3h", "https://docs.temporal.io", "Durable execution for long-running agents and automations: retries, state, resumption after crashes."),
     c("a2a", "Agent2Agent (A2A) Protocol", "community", "professional", ["agents"], "docs", "free", "1h", "https://a2a-protocol.org", "Open protocol for agents from different vendors to discover each other and collaborate (complements MCP)."),
-    c("nemo-guardrails", "NeMo Guardrails", "nvidia", "professional", ["safety", "llmops"], "repo", "free", "2h", "https://github.com/NVIDIA/NeMo-Guardrails", "Programmable input/output/dialog rails for LLM apps and agents.")
+    c("nemo-guardrails", "NeMo Guardrails", "nvidia", "professional", ["safety", "llmops"], "repo", "free", "2h", "https://github.com/NVIDIA/NeMo-Guardrails", "Programmable input/output/dialog rails for LLM apps and agents."),
+
+    /* ------------------ FORWARD DEPLOYED ENGINEERING (FDE) ------------------ */
+    c("fde-wiki", "Forward Deployed Engineer (Wikipedia)", "community", "beginner", ["fde"], "article", "free", "15 min", "https://en.wikipedia.org/wiki/Forward_Deployed_Engineer", "Neutral overview of the role: origin at Palantir, responsibilities and how it spread to AI companies."),
+    c("fde-datacamp", "What Is a Forward Deployed Engineer? (DataCamp)", "community", "beginner", ["fde"], "article", "free", "20 min", "https://www.datacamp.com/blog/what-is-forward-deployed-engineer", "Day-to-day work, required skills, career paths and how FDE differs from solutions and support engineering."),
+    c("palantir-learn", "Palantir Learning (Foundry & AIP)", "palantir", "intermediate", ["fde", "agents"], "course", "free", "self-paced", "https://learn.palantir.com", "Free official training on the platform where the FDE model was born: data integration, ontology and AI workflows."),
+    c("fde-bootcamp", "Forward Deployed Engineer Bootcamp (open syllabus)", "community", "intermediate", ["fde", "agents"], "repo", "free", "self-paced", "https://github.com/vivianaranha/forward-deployed-engineer-bootcamp-2026", "Community-made open syllabus: FDE operating principles, data integration, agents with MCP and a capstone."),
+    c("momtest", "The Mom Test (customer discovery)", "community", "beginner", ["fde"], "book", "paid", "book", "https://www.momtestbook.com", "How to talk to customers and learn what they really need, even when everyone is being polite. A classic for FDEs."),
+    c("google-tech-writing", "Technical Writing Courses (Google)", "google", "beginner", ["fde"], "course", "free", "~6h", "https://developers.google.com/tech-writing", "Write clear design docs, READMEs and customer-facing explanations. Short, free and practical."),
+    c("dlai-genai-everyone", "Generative AI for Everyone", "deeplearningai", "beginner", ["fde", "foundations"], "course", "freemium", "~3h", "https://www.deeplearning.ai/courses/generative-ai-for-everyone/", "Andrew Ng on what GenAI can do for a business, how projects are scoped and how to talk about it with non-engineers."),
+    c("system-design", "The System Design Primer", "community", "intermediate", ["fde"], "repo", "free", "self-paced", "https://github.com/donnemartin/system-design-primer", "Scalability, caching, queues, databases and trade-offs: the architecture vocabulary every FDE uses with customers."),
+    c("fastapi", "FastAPI Tutorial", "community", "intermediate", ["fde", "automation"], "docs", "free", "~6h", "https://fastapi.tiangolo.com", "The most popular way to wrap AI features in a clean Python API that enterprise systems can call."),
+    c("docker-start", "Docker — Get Started", "community", "intermediate", ["fde", "local"], "docs", "free", "~3h", "https://docs.docker.com/get-started/", "Package any AI service so it runs the same on your laptop, the customer's servers and the cloud."),
+    c("openai-agents-guide", "A Practical Guide to Building Agents (OpenAI)", "openai", "intermediate", ["fde", "agents"], "article", "free", "1h", "https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf", "When agents are worth it, how to design tools and instructions, guardrails and human intervention. Written for teams deploying at customers."),
+    c("openai-enterprise", "AI in the Enterprise (OpenAI)", "openai", "beginner", ["fde"], "article", "free", "45 min", "https://cdn.openai.com/business-guides-and-resources/ai-in-the-enterprise.pdf", "Lessons from real enterprise deployments: start with evals, embed AI in products, unblock developers, measure impact."),
+    c("anth-api-course", "Building with the Claude API (Anthropic Academy)", "anthropic", "intermediate", ["fde", "llm", "agents"], "course", "free", "~8h", "https://anthropic.skilljar.com/claude-with-the-anthropic-api", "Official course with certificate: API basics, prompt evaluation, tool use, RAG, MCP and agent workflows."),
+    c("anth-bedrock", "Claude with Amazon Bedrock (Anthropic Academy)", "anthropic", "intermediate", ["fde", "llm"], "course", "free", "~6h", "https://anthropic.skilljar.com/claude-in-amazon-bedrock", "Deploy Claude inside a customer's AWS account: the typical enterprise setup FDEs meet in the field."),
+    c("anth-vertex", "Claude with Google Vertex AI (Anthropic Academy)", "anthropic", "intermediate", ["fde", "llm"], "course", "free", "~6h", "https://anthropic.skilljar.com/claude-with-google-vertex", "The same skills on Google Cloud: access, security and building applications in a customer's GCP project."),
+    c("az-ai-102", "Azure AI Engineer Associate (AI-102)", "microsoft", "intermediate", ["fde", "agents", "rag"], "course", "freemium", "self-paced", "https://learn.microsoft.com/en-us/credentials/certifications/azure-ai-engineer/", "Free learning paths (paid exam) on Azure AI Foundry, agents, RAG and responsible AI. Recognized by enterprise customers."),
+    c("aws-ai-practitioner", "AWS Certified AI Practitioner", "aws", "beginner", ["fde", "foundations"], "course", "freemium", "self-paced", "https://aws.amazon.com/certification/certified-ai-practitioner/", "Entry certification on AI, GenAI and responsible AI on AWS, with free preparation material."),
+    c("gcp-genai-leader", "Google Cloud Generative AI Leader", "google", "beginner", ["fde"], "course", "freemium", "self-paced", "https://cloud.google.com/learn/certification/generative-ai-leader", "Business-level certification: GenAI strategy, use cases, agents and adoption in organizations."),
+    c("llm-zoomcamp", "LLM Zoomcamp (DataTalks.Club)", "community", "intermediate", ["fde", "rag", "llmops"], "repo", "free", "~10 weeks", "https://github.com/DataTalksClub/llm-zoomcamp", "Free project-based course: build, evaluate and monitor a RAG application end to end."),
+    c("de-zoomcamp", "Data Engineering Zoomcamp (DataTalks.Club)", "community", "intermediate", ["fde"], "repo", "free", "~9 weeks", "https://github.com/DataTalksClub/data-engineering-zoomcamp", "Pipelines, warehouses, orchestration and streaming: customer data is where most FDE work starts."),
+    c("madewithml", "Made With ML", "community", "intermediate", ["fde", "llmops"], "course", "free", "self-paced", "https://madewithml.com", "Design, develop, deploy and iterate on production ML systems with software engineering best practices."),
+    c("applied-llms", "What We Learned from a Year of Building with LLMs", "community", "professional", ["fde", "llmops"], "article", "free", "2h", "https://applied-llms.org", "Tactical, operational and strategic lessons from practitioners who shipped LLM products to real users."),
+    c("12-factor-agents", "12-Factor Agents", "community", "professional", ["fde", "agents"], "repo", "free", "1h", "https://github.com/humanlayer/12-factor-agents", "Principles for reliable agents in production: own your prompts, control flow and context, and keep humans in the loop."),
+    c("ai-evals-course", "AI Evals for Engineers & PMs (Maven)", "community", "professional", ["fde", "llmops"], "course", "paid", "4 weeks", "https://maven.com/parlance-labs/evals", "Live course by Hamel Husain and Shreya Shankar: error analysis, eval design and LLM-as-judge, the core of proving value to customers."),
+    c("nist-rmf", "NIST AI Risk Management Framework", "policy", "professional", ["fde", "safety"], "docs", "free", "2h", "https://www.nist.gov/itl/ai-risk-management-framework", "The reference framework enterprises use to govern, map, measure and manage AI risks."),
+    c("eu-ai-act", "EU AI Act Explorer", "policy", "intermediate", ["fde", "safety"], "docs", "free", "1h", "https://artificialintelligenceact.eu", "Read the EU AI Act by article, with summaries: risk levels, obligations and timelines for AI systems in Europe."),
+
+    /* ------------------ NEW & UPDATED (late 2026 refresh) ------------------ */
+    c("anth-cc-action", "Claude Code in Action (Anthropic Academy)", "anthropic", "intermediate", ["harness", "agents"], "course", "free", "~3h", "https://anthropic.skilljar.com/claude-code-in-action", "Official course: how a coding agent works, context management, custom commands, MCP servers and GitHub integration."),
+    c("anth-mcp-intro", "Introduction to Model Context Protocol (Anthropic Academy)", "anthropic", "intermediate", ["agents", "harness"], "course", "free", "~2h", "https://anthropic.skilljar.com/introduction-to-model-context-protocol", "Build MCP servers and clients from scratch: tools, resources and prompts."),
+    c("kaggle-agents", "5-Day AI Agents Intensive (Google × Kaggle)", "google", "intermediate", ["agents", "llmops"], "course", "free", "5 days", "https://www.kaggle.com/learn-guide/5-day-agents", "Whitepapers and codelabs on agent architectures, tools, memory, evaluation and taking agents to production."),
+    c("ms-mcp-beginners", "MCP for Beginners", "microsoft", "beginner", ["agents", "harness"], "repo", "free", "~10h", "https://github.com/microsoft/mcp-for-beginners", "Free curriculum on the Model Context Protocol with examples in several languages, from basics to security."),
+    c("ms-edgeai-beginners", "Edge AI for Beginners", "microsoft", "beginner", ["local"], "repo", "free", "~20h", "https://github.com/microsoft/edgeai-for-beginners", "Free curriculum on running small language models on devices: optimization, deployment and real-world cases."),
+    c("dlai-open-models", "Open Source Models with Hugging Face", "deeplearningai", "beginner", ["local", "llm"], "course", "free", "~1h", "https://www.deeplearning.ai/short-courses/open-source-models-hugging-face/", "Find and use open models for text, audio and images, and share them as small demos."),
+    c("dlai-quant", "Quantization Fundamentals with Hugging Face", "deeplearningai", "intermediate", ["local"], "course", "free", "~1h", "https://www.deeplearning.ai/short-courses/quantization-fundamentals-with-hugging-face/", "Understand how models are compressed to 8 and 4 bits, and what it costs in quality."),
+    c("dlai-serving", "Efficiently Serving LLMs", "deeplearningai", "professional", ["local", "llmops"], "course", "free", "~1h", "https://www.deeplearning.ai/short-courses/efficiently-serving-llms/", "How production servers handle many users: KV caching, batching, quantization and LoRA serving."),
+    c("dlai-eval-agents", "Evaluating AI Agents", "deeplearningai", "intermediate", ["agents", "llmops"], "course", "free", "~2h", "https://www.deeplearning.ai/short-courses/evaluating-ai-agents/", "Trace, evaluate and improve each step of an agent: routing, tool calls and final answers."),
+    c("hf-cookbook", "Open-Source AI Cookbook (Hugging Face)", "huggingface", "intermediate", ["rag", "agents", "local"], "repo", "free", "self-paced", "https://huggingface.co/learn/cookbook", "Community notebooks for practical tasks with open models: RAG, agents, evaluation, fine-tuning."),
+    c("dspy", "DSPy — programming, not prompting", "community", "professional", ["prompt", "llmops"], "docs", "free", "3h", "https://dspy.ai", "Declare what your LLM pipeline should do and let optimizers tune prompts and examples against your metric."),
+    c("chip-llm-prod", "Building LLM Applications for Production (Chip Huyen)", "community", "intermediate", ["llmops", "fde"], "article", "free", "1h", "https://huyenchip.com/2023/04/11/llm-engineering.html", "Why demos are easy and production is hard: ambiguity, cost, latency, composability and choosing use cases."),
+    c("willison-injection", "Prompt Injection series (Simon Willison)", "community", "intermediate", ["safety", "agents"], "article", "free", "2h", "https://simonwillison.net/series/prompt-injection/", "The clearest ongoing explanation of prompt injection and why it matters even more for agents with tools.")
   ];
 
   // Resources that also exist in French / German (official or maintained translations).
@@ -267,20 +313,23 @@ window.AI_DATA = (() => {
     { family: "Mistral / Magistral / Devstral", org: "Mistral AI", sizes: "~7B – 120B+", strengths: "Efficient, European, coding & reasoning variants", license: "Apache 2.0 (many) / research", url: "https://docs.mistral.ai" },
     { family: "DeepSeek", org: "DeepSeek", sizes: "Distills 1.5B – 70B, full MoE 670B+", strengths: "Frontier-level open reasoning; transparent reports", license: "MIT (most)", url: "https://github.com/deepseek-ai" },
     { family: "Phi", org: "Microsoft", sizes: "~3B – 15B", strengths: "Small language models punching above their size", license: "MIT", url: "https://github.com/microsoft/PhiCookbook" },
-    { family: "gpt-oss", org: "OpenAI", sizes: "~20B & ~120B (MoE)", strengths: "Reasoning + tool use, fits 16GB / single 80GB GPU", license: "Apache 2.0", url: "https://github.com/openai/gpt-oss" }
+    { family: "gpt-oss", org: "OpenAI", sizes: "~20B & ~120B (MoE)", strengths: "Reasoning + tool use, fits 16GB / single 80GB GPU", license: "Apache 2.0", url: "https://github.com/openai/gpt-oss" },
+    { family: "Kimi", org: "Moonshot AI", sizes: "Very large MoE (~1T total)", strengths: "Top-ranked open models for agents and coding", license: "Modified MIT", url: "https://github.com/MoonshotAI" },
+    { family: "GLM", org: "Z.ai (Zhipu)", sizes: "~9B – 350B+ (MoE)", strengths: "Strong agentic coding and tool use", license: "MIT (most)", url: "https://github.com/zai-org" },
+    { family: "Nemotron", org: "NVIDIA", sizes: "~4B – 250B+", strengths: "Open data & recipes, efficient reasoning, enterprise-friendly", license: "NVIDIA open model license", url: "https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/" },
+    { family: "OLMo", org: "Ai2", sizes: "~1B – 32B", strengths: "Fully open: weights, training data and code — ideal to study", license: "Apache 2.0", url: "https://allenai.org/olmo" }
   ];
 
-  const localTools = [
-    { name: "Ollama", level: "beginner", desc: "One-command model runner with model library & OpenAI-compatible API.", url: "https://ollama.com", best: "Laptop / dev" },
-    { name: "LM Studio", level: "beginner", desc: "GUI to discover, download and chat; local server mode.", url: "https://lmstudio.ai", best: "Desktop users" },
-    { name: "Jan", level: "beginner", desc: "Open-source offline chat app.", url: "https://jan.ai", best: "Privacy-first desktop" },
-    { name: "Open WebUI", level: "beginner", desc: "Self-hosted ChatGPT-style UI with RAG, users & tools.", url: "https://github.com/open-webui/open-webui", best: "Team chat UI" },
-    { name: "llama.cpp", level: "intermediate", desc: "Engine for GGUF models on CPU, CUDA, Metal, Vulkan. llama-server included.", url: "https://github.com/ggml-org/llama.cpp", best: "Any hardware, edge" },
-    { name: "MLX / mlx-lm", level: "intermediate", desc: "Apple's array framework; fast inference & LoRA on Macs.", url: "https://github.com/ml-explore/mlx-lm", best: "Apple silicon" },
-    { name: "llamafile", level: "intermediate", desc: "Single-file executables bundling model + runtime.", url: "https://github.com/Mozilla-Ocho/llamafile", best: "Portable distribution" },
-    { name: "vLLM", level: "professional", desc: "High-throughput production server: PagedAttention, batching, multi-GPU.", url: "https://docs.vllm.ai", best: "Production GPU servers" },
-    { name: "SGLang", level: "professional", desc: "Fast serving with prefix caching & structured outputs.", url: "https://github.com/sgl-project/sglang", best: "Agentic / high-QPS" },
-    { name: "TensorRT-LLM", level: "professional", desc: "Max-performance NVIDIA inference.", url: "https://github.com/NVIDIA/TensorRT-LLM", best: "NVIDIA datacenter" }
+  // Theory only: practical setup is taught in the linked courses.
+  const localConcepts = [
+    { icon: "🔓", t: "Open weights vs. open source", d: "Open-weight means you can download and run the trained model. Fully open source also publishes the training data and code (e.g. OLMo). Licenses vary a lot." },
+    { icon: "📏", t: "Parameters = model size", d: "The number of learned weights (8B = 8 billion). More parameters usually means more knowledge and skills, but also more memory and slower answers." },
+    { icon: "🗜️", t: "Quantization", d: "Storing each weight with fewer bits (16 → 8 → 4) shrinks a model 2–4×, for a small loss in quality. It's what makes local AI possible on normal hardware." },
+    { icon: "💾", t: "Memory is the real limit", d: "The whole model must fit in GPU or unified memory. Rule of thumb: a 4-bit model needs a bit more than half its parameter count in GB, plus room for the context." },
+    { icon: "🔀", t: "Mixture of Experts (MoE)", d: "Very large models where only a few 'experts' work on each token. They answer faster than their size suggests, but all experts must still be loaded in memory." },
+    { icon: "⚙️", t: "Inference vs. training", d: "Running a model (inference) is cheap compared with training it. Fine-tuning sits in between: it adapts an existing model with your own examples." },
+    { icon: "🧪", t: "Distillation & small models", d: "A large 'teacher' model trains a small 'student'. This is why today's small models match the giants of two years ago." },
+    { icon: "📜", t: "Licenses & responsibility", d: "Apache 2.0, MIT or custom community licenses: commercial use, attribution and acceptable-use rules differ. Running a model yourself also makes you responsible for its safety." }
   ];
 
   const hardwareTiers = [
@@ -338,8 +387,36 @@ window.AI_DATA = (() => {
     { icon: "📦", t: "Skills & context engineering", d: "Packaging know-how as loadable skills and managing context windows is now a core engineering discipline." },
     { icon: "📱", t: "Small & on-device models", d: "Capable 1–30B models run on phones and laptops; hybrid local/cloud architectures become the norm." },
     { icon: "🛡️", t: "Security & regulation", d: "Prompt injection defense, sandboxing and compliance (EU AI Act) are now part of the job." },
+    { icon: "🧭", t: "Forward deployed engineers", d: "Companies need engineers who sit with customers and turn models into working systems. FDE became one of the fastest-growing AI roles." },
     { icon: "🎥", t: "Multimodal native", d: "Text, image, audio, video and computer-use in one model; voice agents in real time." }
   ];
 
-  return { topics, levels, formats, providers, courses, roadmap, openModels, localTools, hardwareTiers, futureReasons, updates, trends };
+  /* ------------------ Forward Deployed Engineer track ------------------ */
+  const fde = {
+    roles: [
+      { icon: "🧭", t: "Forward deployed engineer", d: "Embedded with a customer. Finds the real problem, builds and deploys the solution in their environment, owns the result in production and feeds lessons back to the product." },
+      { icon: "🎯", t: "Solutions engineer", d: "Mostly before the sale: demos, proofs of concept and technical answers. Hands over once the deal is signed." },
+      { icon: "🛠️", t: "AI product engineer", d: "Builds the core product for all customers. Deep on one codebase, less time in front of customers." }
+    ],
+    pillars: [
+      { icon: "🔎", t: "Discovery & problem framing", d: "Interview users, map the real workflow, find where AI creates measurable value and agree on success metrics before writing code." },
+      { icon: "🏗️", t: "Architecture & integration", d: "Connect models to enterprise systems: APIs, databases, identity (SSO), data pipelines, MCP connectors and the customer's cloud." },
+      { icon: "⚡", t: "Rapid prototyping", d: "Ship a working demo in days with LLM APIs, RAG and agents, then iterate with the customer on their real data." },
+      { icon: "🧪", t: "Evals & reliability", d: "Turn customer cases into evaluation sets, measure quality, latency and cost, and prove it works before scaling." },
+      { icon: "🛡️", t: "Security & compliance", d: "Least privilege, data residency, prompt-injection defenses, audit logs, GDPR and the EU AI Act." },
+      { icon: "🤝", t: "Communication & adoption", d: "Explain trade-offs to executives, write clear docs, train users, measure ROI and lead the change." }
+    ],
+    path: [
+      { t: "Understand the role", d: "What FDEs do day to day, where the role comes from and how it differs from consulting or solutions engineering.", res: ["fde-wiki", "fde-datacamp", "openai-enterprise"] },
+      { t: "Solid software & cloud foundations", d: "APIs, SQL, containers, one cloud platform and system design: you will integrate with systems you didn't build.", res: ["fastapi", "docker-start", "system-design"] },
+      { t: "Build with LLMs end to end", d: "Prompting, RAG, tool use, agents and MCP until you can prototype a useful assistant in a few days.", res: ["anth-api-course", "llm-zoomcamp", "openai-agents-guide"] },
+      { t: "Data integration", d: "Most customer projects start with messy data: pipelines, warehouses, permissions and data quality.", res: ["de-zoomcamp", "palantir-learn", "anth-mcp-intro"] },
+      { t: "Production & evals", d: "Evaluate on customer cases, monitor, control cost and keep humans in the loop for risky actions.", res: ["madewithml", "applied-llms", "12-factor-agents"] },
+      { t: "Enterprise cloud platforms", d: "Customers buy AI through their cloud: Bedrock, Vertex AI, Azure AI Foundry. Certifications help build trust.", res: ["anth-bedrock", "anth-vertex", "az-ai-102"] },
+      { t: "Discovery, writing & communication", d: "Interview without leading, write clear proposals and explain AI to non-engineers.", res: ["momtest", "google-tech-writing", "dlai-genai-everyone"] },
+      { t: "Trust, security & governance", d: "Threats, risk frameworks and regulation that every enterprise deployment must pass.", res: ["owasp-llm", "nist-rmf", "eu-ai-act"] }
+    ]
+  };
+
+  return { topics, levels, formats, providers, courses, roadmap, openModels, localConcepts, fde, hardwareTiers, futureReasons, updates, trends };
 })();

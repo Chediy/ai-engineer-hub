@@ -46,15 +46,6 @@ I18N.add("fr", { content: {
       terms: [["Harness d'agent", "Boucle + outils + contexte + permissions autour d'un modèle."], ["Automatisation de workflows", "Pipelines déclenchés par des événements, avec des étapes IA."], ["MCP / A2A", "Protocoles agent↔outil et agent↔agent."], ["Passerelle LLM", "Une API, repli, budgets, routage."], ["Garde-fous", "Contrôles sur les entrées, sorties & actions."], ["Humain dans la boucle", "Validation avant toute action irréversible."]]
     }
   },
-  deploy: {
-    ollama: ["Ollama", "Le chemin le plus rapide sur macOS, Linux et Windows. Les modèles sont en GGUF quantifié par défaut."],
-    compose: ["Ollama + Open WebUI (Docker)", "Une pile privée de type ChatGPT pour vous ou votre équipe. Enregistrez-la sous docker-compose.yml, lancez `docker compose up -d`, puis ouvrez http://localhost:3000."],
-    llamacpp: ["Serveur llama.cpp", "Contrôle et portabilité maximum (CPU, CUDA, Metal, Vulkan). Téléchargez un fichier .gguf depuis Hugging Face."],
-    vllm: ["vLLM (GPU de production)", "Serving haut débit pour de nombreux utilisateurs : batching continu, PagedAttention, parallélisme tensoriel. Nécessite un GPU NVIDIA/AMD récent."],
-    mlx: ["MLX (Apple silicon)", "Exploite efficacement la mémoire unifiée du Mac. Les modèles convertis par la communauté se trouvent sous mlx-community sur Hugging Face."],
-    client: ["L'utiliser depuis le code", "Toutes ces solutions exposent des API compatibles OpenAI — passez du local au cloud en changeant simplement base_url."],
-    checklist: ["Checklist de production", "Avant d'exposer un modèle auto-hébergé à de vrais utilisateurs."]
-  },
   stack: {
     apps: ["Applications & interfaces", "Là où les gens rencontrent l'IA : assistants de chat, copilotes intégrés aux produits, agents de codage en terminal/IDE, agents vocaux et fonctions IA ajoutées aux applications existantes.",
       ["Interface de chat & streaming", "Copilotes dans les produits", "Agents de codage", "Voix & temps réel", "Pilotage d'ordinateur / navigateur", "UI générative"]],

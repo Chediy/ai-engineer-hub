@@ -46,15 +46,6 @@ I18N.add("de", { content: {
       terms: [["Agent-Harness", "Schleife + Tools + Kontext + Berechtigungen rund um ein Modell."], ["Workflow-Automatisierung", "Ereignisgesteuerte Pipelines mit KI-Schritten."], ["MCP / A2A", "Protokolle für Agent↔Tool und Agent↔Agent."], ["LLM-Gateway", "Eine API, Fallbacks, Budgets, Routing."], ["Guardrails", "Prüfungen von Eingaben, Ausgaben & Aktionen."], ["Human-in-the-Loop", "Freigabe vor irreversiblen Aktionen."]]
     }
   },
-  deploy: {
-    ollama: ["Ollama", "Der schnellste Weg unter macOS, Linux und Windows. Modelle sind standardmäßig quantisiertes GGUF."],
-    compose: ["Ollama + Open WebUI (Docker)", "Ein privater ChatGPT-ähnlicher Stack für dich oder dein Team. Als docker-compose.yml speichern, `docker compose up -d` ausführen und http://localhost:3000 öffnen."],
-    llamacpp: ["llama.cpp-Server", "Maximale Kontrolle und Portabilität (CPU, CUDA, Metal, Vulkan). Lade eine .gguf-Datei von Hugging Face herunter."],
-    vllm: ["vLLM (Produktions-GPU)", "Serving mit hohem Durchsatz für viele Nutzer: Continuous Batching, PagedAttention, Tensor-Parallelismus. Benötigt eine aktuelle NVIDIA-/AMD-GPU."],
-    mlx: ["MLX (Apple Silicon)", "Nutzt den Unified Memory des Mac effizient. Von der Community konvertierte Modelle findest du unter mlx-community auf Hugging Face."],
-    client: ["Aus dem Code nutzen", "Alle oben genannten bieten OpenAI-kompatible APIs — wechsle zwischen lokal und Cloud, indem du nur base_url änderst."],
-    checklist: ["Produktions-Checkliste", "Bevor du ein selbst gehostetes Modell echten Nutzern zugänglich machst."]
-  },
   stack: {
     apps: ["Apps & Oberflächen", "Wo Menschen auf KI treffen: Chat-Assistenten, Copilots in Produkten, Coding-Agenten im Terminal/IDE, Sprach-Agenten und KI-Funktionen in bestehenden Apps.",
       ["Chat-UI & Streaming", "Copilots in Produkten", "Coding-Agenten", "Sprache & Echtzeit", "Computer- / Browser-Steuerung", "Generative UI"]],

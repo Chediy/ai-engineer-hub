@@ -4,10 +4,10 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>AI Engineer Hub</title>
-  <meta name="description" content="A curated, free roadmap to become an AI engineer: LLMs, RAG, agentic AI, agent harnesses, open & local models — with courses by level and provider and an adaptive quiz. Available in English, French and German." />
+  <meta name="description" content="A curated, free roadmap to become an AI engineer: LLMs, RAG, agentic AI, agent harnesses, open & local models, the Forward Deployed Engineer track — with courses by level and provider and an adaptive quiz. Available in English, French and German." />
   <meta name="theme-color" content="#0b0d17" />
   <meta property="og:title" content="AI Engineer Hub — the software engineer's roadmap to AI" />
-  <meta property="og:description" content="Curated courses by level & provider, core concepts, local model deployment and an adaptive quiz. EN · FR · DE." />
+  <meta property="og:description" content="Curated courses by level & provider, core concepts, open & local models, an FDE track and an adaptive quiz. EN · FR · DE." />
   <meta property="og:type" content="website" />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="assets/css/styles.css" />
@@ -33,6 +33,7 @@
         <a href="#providers" data-i18n="nav.providers">Providers</a>
         <a href="#local" data-i18n="nav.local">Local AI</a>
         <a href="#harness" data-i18n="nav.harness">Harness</a>
+        <a href="#fde" data-i18n="nav.fde">FDE</a>
         <a href="#quiz" data-i18n="nav.quiz">Quiz</a>
         <a href="#updates" data-i18n="nav.updates">Stay updated</a>
       </nav>
@@ -106,6 +107,8 @@
         </div>
         <div class="chip-row" id="levelChips"></div>
         <div class="chip-row scroll" id="topicChips"></div>
+        <details class="more-filters" id="moreFilters" open>
+          <summary data-i18n="f.more">More filters</summary>
         <div class="filter-row">
           <label><span data-i18n="f.provider">Provider</span> <select id="providerSel"></select></label>
           <label><span data-i18n="f.format">Format</span> <select id="formatSel"></select></label>
@@ -117,6 +120,7 @@
           </select></label>
           <button class="btn small ghost" id="resetFilters" data-i18n="f.reset">Reset</button>
         </div>
+        </details>
       </div>
       <p class="result-count" id="resultCount" aria-live="polite"></p>
       <div class="course-grid" id="courseGrid"></div>
@@ -133,60 +137,34 @@
       <div class="provider-detail" id="providerDetail" hidden></div>
     </section>
 
-    <!-- ================= LOCAL ================= -->
+    <!-- ================= LOCAL (theory only — practice lives in the courses) ================= -->
     <section id="local" class="section container">
       <div class="section-head">
         <span class="eyebrow" data-i18n="s5.eyebrow">05 · Open &amp; local models</span>
         <h2 data-i18n="s5.title">Run AI on your own hardware</h2>
-        <p data-i18n="s5.lead">Open-weight models let you keep data private, control costs and customize everything. Here's why it matters, what you need, and how to deploy.</p>
+        <p data-i18n="s5.lead">Open-weight models let you keep data private, control costs and customize everything. Here are the ideas you need to understand them. Installing and serving models is taught in the dedicated courses below.</p>
       </div>
 
       <h3 class="sub" data-i18n="l.why">Why local &amp; open models matter for the future</h3>
       <div class="reason-grid" id="reasonGrid"></div>
 
-      <h3 class="sub" data-i18n="l.calc">🧮 VRAM / RAM calculator</h3>
-      <div class="calc card">
-        <div class="calc-inputs">
-          <label><span data-i18n="c.params">Model size (billions of parameters)</span>
-            <div class="range-row"><input type="range" id="cParams" min="0.5" max="700" step="0.5" value="8" data-i18n-attr="aria-label=c.params" aria-label="Model size (billions of parameters)" /><input type="number" id="cParamsN" min="0.5" max="2000" step="0.5" value="8" data-i18n-attr="aria-label=c.params" aria-label="Model size (billions of parameters)" /></div>
-          </label>
-          <label><span data-i18n="c.quant">Precision / quantization</span>
-            <select id="cQuant">
-              <option value="16">FP16 / BF16 (16-bit)</option>
-              <option value="8">FP8 / Q8_0 (8-bit)</option>
-              <option value="5.5">Q5_K_M (~5.5-bit)</option>
-              <option value="4.8" selected>Q4_K_M (~4.8-bit)</option>
-              <option value="3.5">Q3_K_M (~3.5-bit)</option>
-              <option value="2.6">Q2_K (~2.6-bit)</option>
-            </select>
-          </label>
-          <label><span data-i18n="c.ctx">Context length (tokens)</span>
-            <select id="cCtx">
-              <option value="4096">4K</option><option value="8192" selected>8K</option><option value="32768">32K</option><option value="131072">128K</option>
-            </select>
-          </label>
-          <label><span data-i18n="c.users">Concurrent users</span>
-            <select id="cUsers"><option value="1" selected>1</option><option value="4">4</option><option value="16">16</option><option value="64">64</option></select>
-          </label>
-          <div class="presets" id="cPresets"></div>
-        </div>
-        <div class="calc-out" id="calcOut" aria-live="polite"></div>
-      </div>
-      <p class="fine" data-i18n="c.note">Estimates only: weights = params × bits ÷ 8, plus an approximate KV cache (GQA models) and ~10% runtime overhead. Real numbers vary by architecture and runtime.</p>
+      <h3 class="sub" data-i18n="l.concepts">Key ideas in plain words</h3>
+      <div class="reason-grid" id="localConcepts"></div>
 
-      <h3 class="sub" data-i18n="l.hw">Hardware tiers</h3>
-      <div class="table-wrap"><table class="table" id="hwTable"></table></div>
+      <h3 class="sub" data-i18n="l.hw">What runs where (orders of magnitude)</h3>
+      <div class="hw-grid" id="hwGrid"></div>
 
       <h3 class="sub" data-i18n="l.models">Popular open-weight model families</h3>
-      <div class="table-wrap"><table class="table" id="modelTable"></table></div>
+      <div class="model-grid" id="modelGrid"></div>
       <p class="fine" data-i18n="l.license">Always read each model's license before commercial use. Check the <a href="https://huggingface.co/models" target="_blank" rel="noopener">Hugging Face Hub</a> for the latest versions — this field moves monthly.</p>
 
-      <h3 class="sub" data-i18n="l.tools">Tools to run &amp; serve models</h3>
-      <div class="tool-grid" id="toolGrid"></div>
-
-      <h3 class="sub" data-i18n="l.deploy">🚀 Deployment quick-starts</h3>
-      <div class="code-tabs" id="deployTabs" role="tablist"></div>
-      <div class="code-panel" id="deployPanel"></div>
+      <div class="cta card" id="localCta">
+        <div>
+          <h3 data-i18n="l.ctaTitle">🚀 From theory to practice</h3>
+          <p data-i18n="l.ctaText">Installing, running and serving models is hands-on work, so it's taught in dedicated courses: from one-click desktop apps for beginners to production GPU servers for professionals.</p>
+        </div>
+        <div class="cta-btns" id="localCtaBtns"></div>
+      </div>
     </section>
 
     <!-- ================= HARNESS ================= -->
@@ -214,10 +192,30 @@
       <ol class="rules" id="harnessRules"></ol>
     </section>
 
+    <!-- ================= FDE TRACK ================= -->
+    <section id="fde" class="section container">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="s9.eyebrow">07 · FDE track</span>
+        <h2 data-i18n="s9.title">Forward Deployed Engineer: where AI meets the customer</h2>
+        <p data-i18n="s9.lead">A Forward Deployed Engineer (FDE) works directly with a customer to turn AI into a working system inside their real environment: their data, their tools, their security rules. Half engineer, half consultant. Popularized by Palantir, the role exploded with generative AI, and AI labs, startups and consultancies now hire FDEs.</p>
+      </div>
+
+      <h3 class="sub" data-i18n="fd.roles">How it compares</h3>
+      <div class="reason-grid" id="fdeRoles"></div>
+
+      <h3 class="sub" data-i18n="fd.pillars">The 6 skill pillars</h3>
+      <div class="reason-grid" id="fdePillars"></div>
+
+      <h3 class="sub" data-i18n="fd.path">Your FDE learning path</h3>
+      <p class="sub-lead" data-i18n="fd.pathLead">Eight steps, each with hand-picked resources. Assumes you can already program. If not, start with Stage 1 of the roadmap.</p>
+      <div class="timeline" id="fdePath"></div>
+      <button class="btn small ghost" style="margin-top:16px" data-goto-topic="fde" data-i18n="fd.all">See all FDE resources →</button>
+    </section>
+
     <!-- ================= QUIZ ================= -->
     <section id="quiz" class="section container">
       <div class="section-head">
-        <span class="eyebrow" data-i18n="s7.eyebrow">07 · Smart quiz</span>
+        <span class="eyebrow" data-i18n="s7.eyebrow">08 · Smart quiz</span>
         <h2 data-i18n="s7.title">Adaptive quiz: find your level</h2>
         <p data-i18n="s7.lead">The quiz adapts difficulty to your answers, explains every question, then estimates your level and recommends what to learn next.</p>
       </div>
@@ -227,7 +225,7 @@
     <!-- ================= TRENDS & UPDATES ================= -->
     <section id="updates" class="section container">
       <div class="section-head">
-        <span class="eyebrow" data-i18n="s8.eyebrow">08 · Stay up to date</span>
+        <span class="eyebrow" data-i18n="s8.eyebrow">09 · Stay up to date</span>
         <h2 data-i18n="s8.title">What's moving in AI &amp; how to keep up</h2>
         <p data-i18n="s8.lead">The field changes weekly. These trends shape the job, and these sources keep you current in 15 minutes a day.</p>
       </div>

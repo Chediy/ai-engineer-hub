@@ -39,7 +39,10 @@
       (v[2] || []).forEach((sv, i) => { if (st.steps[i] && sv) { put(st.steps[i], "t", sv[0]); put(st.steps[i], "d", sv[1]); } });
     });
     D.openModels.forEach((m) => { const v = (d.openModels || {})[m.family]; if (v) { put(m, "sizes", v[0]); put(m, "strengths", v[1]); put(m, "license", v[2]); } });
-    D.localTools.forEach((x) => { const v = (d.localTools || {})[x.name]; if (v) { put(x, "desc", v[0]); put(x, "best", v[1]); } });
+    const pairs = (arr, vals) => (vals || []).forEach((v, i) => { if (arr[i] && v) { put(arr[i], "t", v[0]); put(arr[i], "d", v[1]); } });
+    pairs(D.localConcepts, d.localConcepts);
+    const fd = d.fde || {};
+    pairs(D.fde.roles, fd.roles); pairs(D.fde.pillars, fd.pillars); pairs(D.fde.path, fd.path);
     (d.hardwareTiers || []).forEach((v, i) => { const h = D.hardwareTiers[i]; if (h && v) ["tier", "mem", "models", "use", "speed"].forEach((f, j) => put(h, f, v[j])); });
     (d.futureReasons || []).forEach((v, i) => { const r = D.futureReasons[i]; if (r && v) { put(r, "t", v[0]); put(r, "d", v[1]); } });
     (d.updates || []).forEach((v, i) => { const g = D.updates[i]; if (g && v) { put(g, "cat", v[0]); (v[1] || []).forEach((dd, j) => g.items[j] && put(g.items[j], "d", dd)); } });
@@ -50,7 +53,6 @@
       putArr(co.body, v.body); putArr(co.flow, v.flow);
       (v.terms || []).forEach((tv, i) => co.terms[i] && putArr(co.terms[i], tv));
     });
-    C.deploy.forEach((x) => { const v = (c.deploy || {})[x.id]; if (v) { put(x, "label", v[0]); put(x, "note", v[1]); } });
     const stackL = (l, v) => { if (v) { put(l, "t", v[0]); put(l, "d", v[1]); putArr(l.concepts, v[2]); } };
     C.stack.forEach((l) => stackL(l, (c.stack || {})[l.id]));
     stackL(C.stackOps, c.stackOps);
@@ -78,23 +80,20 @@
   const inLang = (c) => I18N.lang !== "en" && c.langs && c.langs.includes(I18N.lang);
   const langBadge = (c) => inLang(c) ? `<span class="badge free" title="${esc(t("card.inLang"))}">${I18N.lang.toUpperCase()} ✓</span>` : "";
 
-  /* ---------------- code blocks ---------------- */
-  function highlight(code) {
-    return esc(code).split("\n").map((line) => {
-      const m = line.match(/^(\s*)(#|\/\/|\[ \])(.*)$/);
-      if (m && m[2] !== "[ ]") return `${m[1]}<span class="c">${m[2]}${m[3]}</span>`;
-      const i = line.indexOf("  # ");
-      if (i > -1) return line.slice(0, i) + `<span class="c">${line.slice(i)}</span>`;
-      return line;
-    }).join("\n");
-  }
-  const codeBlock = (code, lang) => `<div class="code"><div class="code-head"><span class="dots"><i></i><i></i><i></i> ${esc(lang)}</span><button class="copy-btn" type="button">Copy</button></div><pre><code>${highlight(code)}</code></pre></div>`;
-  document.addEventListener("click", async (e) => {
-    const b = e.target.closest(".copy-btn"); if (!b) return;
-    const txt = b.closest(".code").querySelector("code").innerText;
-    try { await navigator.clipboard.writeText(txt); b.textContent = "✓"; } catch (err) { b.textContent = "⚠"; }
-    setTimeout(() => (b.textContent = "Copy"), 1600);
-  });
+  // Best first resource for a topic at a level: prefer one available in the visitor's language, then free ones.
+  const pickFor = (topic, lv, n = 1) => D.courses.filter((c) => c.level === lv && c.topics.includes(topic))
+    .sort((a, b) => (inLang(b) - inLang(a)) || ((b.cost === "free") - (a.cost === "free")) || (a.topics.indexOf(topic) - b.topics.indexOf(topic))).slice(0, n);
+  // A step with linked resources (roadmap and FDE path share this look)
+  const stepHtml = (s, i, open) => {
+    const complete = s.res.every((id) => done.has(id));
+    return `<details class="step ${complete ? "complete" : ""}" data-n="${i + 1}" ${open ? "open" : ""}>
+      <summary><h4>${esc(s.t)}</h4><span class="chev">›</span></summary>
+      <div class="step-body"><p>${esc(s.d)}</p><div class="mini-list">${s.res.map((id) => {
+        const c = courseById[id]; if (!c) return "";
+        return miniCourse(c, `<span class="badge">${D.formats[c.format].icon} ${esc(D.formats[c.format].label)}</span>${done.has(id) ? '<span class="badge free">✓</span>' : ""}`);
+      }).join("")}</div></div></details>`;
+  };
+  const cardGrid = (list) => list.map((r) => `<div class="reason"><div class="ri" aria-hidden="true">${r.icon}</div><h4>${esc(r.t)}</h4><p>${esc(r.d)}</p></div>`).join("");
 
   /* ---------------- hero stats & progress ---------------- */
   function renderStats() {
@@ -122,16 +121,7 @@
     const st = D.roadmap.find((s) => s.level === roadLv);
     const openIdx = $$("#roadmapBody details[open]").map((d) => d.dataset.n);
     $("#roadmapBody").innerHTML = `<div class="stage-head"><h3>${esc(st.title)}</h3><span class="badge">⏱ ${esc(st.duration)}</span></div>
-      <div class="timeline">${st.steps.map((s, i) => {
-        const complete = s.res.every((id) => done.has(id));
-        const open = openIdx.length ? openIdx.includes(String(i + 1)) : i === 0;
-        return `<details class="step ${complete ? "complete" : ""}" data-n="${i + 1}" ${open ? "open" : ""}>
-          <summary><h4>${esc(s.t)}</h4><span class="chev">›</span></summary>
-          <div class="step-body"><p>${esc(s.d)}</p><div class="mini-list">${s.res.map((id) => {
-            const c = courseById[id]; if (!c) return "";
-            return miniCourse(c, `<span class="badge">${D.formats[c.format].icon} ${esc(D.formats[c.format].label)}</span>${done.has(id) ? '<span class="badge free">✓</span>' : ""}`);
-          }).join("")}</div></div></details>`;
-      }).join("")}</div>
+      <div class="timeline">${st.steps.map((s, i) => stepHtml(s, i, openIdx.length ? openIdx.includes(String(i + 1)) : i === 0)).join("")}</div>
       <p class="fine" style="margin-top:14px">${esc(t("road.tip"))}</p>`;
   }
   $("#roadmapTabs").addEventListener("click", (e) => { const b = e.target.closest("[data-lv]"); if (b) { roadLv = b.dataset.lv; $("#roadmapBody").innerHTML = ""; renderRoadmap(); } });
@@ -141,7 +131,6 @@
   function renderConcepts() {
     $("#conceptTabs").innerHTML = C.concepts.map((c) => `<button class="concept-tab ${c.id === conceptId ? "on" : ""}" role="tab" aria-selected="${c.id === conceptId}" data-id="${c.id}">${c.icon} ${esc(c.title)}</button>`).join("");
     const c = C.concepts.find((x) => x.id === conceptId);
-    const related = D.courses.filter((x) => x.topics.includes(c.id)).slice(0, 4);
     $("#conceptBody").innerHTML = `
       <div class="card"><h3>${c.icon} ${esc(c.title)}</h3><div class="tag">${esc(c.tagline)}</div>
         ${c.body.map((p) => `<p>${p}</p>`).join("")}
@@ -149,16 +138,16 @@
         <div class="flow-loop">↻ ${esc(c.loop)}</div>
         <div class="terms">${c.terms.map(([tt, dd]) => `<div class="term"><b>${esc(tt)}</b><span>${esc(dd)}</span></div>`).join("")}</div>
       </div>
-      <div class="card">${codeBlock(c.code, "python")}
-        <h4 style="margin-top:20px">${esc(t("concept.deeper"))}</h4>
-        <div class="mini-list">${related.map((r) => miniCourse(r, lvBadge(r.level))).join("")}</div>
+      <div class="card"><h4 style="margin-top:0">${esc(t("concept.start"))}</h4>
+        <p class="fine" style="margin:4px 0 0">${esc(t("concept.startSub"))}</p>
+        <div class="start-list">${LEVELS.map((lv) => pickFor(c.id, lv, 2).map((r) => miniCourse(r, lvBadge(r.level))).join("")).join("")}</div>
         <button class="btn small ghost" style="margin-top:12px" data-goto-topic="${c.id}">${esc(t("concept.seeAll", { topic: D.topics[c.id].label }))}</button>
       </div>`;
   }
   $("#conceptTabs").addEventListener("click", (e) => { const b = e.target.closest("[data-id]"); if (b) { conceptId = b.dataset.id; renderConcepts(); } });
   document.addEventListener("click", (e) => {
     const b = e.target.closest("[data-goto-topic]"); if (!b) return;
-    resetFilters(); F.topic = b.dataset.gotoTopic; renderFilters(); renderCourses();
+    resetFilters(); F.topic = b.dataset.gotoTopic; F.level = b.dataset.gotoLv || ""; renderFilters(); renderCourses();
     $("#courses").scrollIntoView();
   });
 
@@ -220,7 +209,7 @@
   function toggle(id, act) {
     const set = act === "done" ? done : saved;
     set.has(id) ? set.delete(id) : set.add(id);
-    persist(); renderCourses(); renderProgress(); renderRoadmap();
+    persist(); renderCourses(); renderProgress(); renderRoadmap(); renderFde();
     if (provSel) renderProviderDetail();
     toast(act === "done" ? t(done.has(id) ? "toast.done" : "toast.undone") : t(saved.has(id) ? "toast.saved" : "toast.unsaved"));
   }
@@ -267,55 +256,21 @@
 
   /* ---------------- local AI ---------------- */
   function renderLocal() {
-    $("#reasonGrid").innerHTML = D.futureReasons.map((r) => `<div class="reason"><div class="ri">${r.icon}</div><h4>${esc(r.t)}</h4><p>${esc(r.d)}</p></div>`).join("");
-    $("#hwTable").innerHTML = `<thead><tr>${["th.tier", "th.memory", "th.fit", "th.goodFor", "th.speed"].map((k) => `<th>${esc(t(k))}</th>`).join("")}</tr></thead><tbody>${D.hardwareTiers.map((h) => `<tr><td>${esc(h.tier)}</td><td>${esc(h.mem)}</td><td>${esc(h.models)}</td><td>${esc(h.use)}</td><td>${esc(h.speed)}</td></tr>`).join("")}</tbody>`;
-    $("#modelTable").innerHTML = `<thead><tr>${["th.family", "th.org", "th.sizes", "th.strengths", "th.license"].map((k) => `<th>${esc(t(k))}</th>`).join("")}</tr></thead><tbody>${D.openModels.map((m) => `<tr><td><a href="${m.url}" target="_blank" rel="noopener">${esc(m.family)} ↗</a></td><td>${esc(m.org)}</td><td>${esc(m.sizes)}</td><td>${esc(m.strengths)}</td><td>${esc(m.license)}</td></tr>`).join("")}</tbody>`;
-    $("#toolGrid").innerHTML = D.localTools.map((x) => `<a class="tool" href="${x.url}" target="_blank" rel="noopener"><b>${esc(x.name)} ↗</b><p>${esc(x.desc)}</p><div class="badges">${lvBadge(x.level)}<span class="badge">${esc(x.best)}</span></div></a>`).join("");
-    renderDeploy();
-  }
-  let deployId = "ollama";
-  const LEVEL_WORD = { Beginner: "beginner", Intermediate: "intermediate", Professional: "professional" };
-  function renderDeploy() {
-    $("#deployTabs").innerHTML = C.deploy.map((d) => `<button class="code-tab ${d.id === deployId ? "on" : ""}" role="tab" aria-selected="${d.id === deployId}" data-dep="${d.id}">${esc(d.label)}</button>`).join("");
-    const d = C.deploy.find((x) => x.id === deployId);
-    const lv = LEVEL_WORD[d.level] ? D.levels[LEVEL_WORD[d.level]].label : t("lvl.all");
-    $("#deployPanel").innerHTML = `<p class="note"><span class="badge">${esc(lv)}</span> ${esc(d.note)}</p>${codeBlock(d.code, d.lang)}`;
-  }
-  $("#deployTabs").addEventListener("click", (e) => { const b = e.target.closest("[data-dep]"); if (b) { deployId = b.dataset.dep; renderDeploy(); } });
-
-  /* VRAM calculator */
-  const DEVICE_CAP = [5, 11, 7.5, 11.5, 15.5, 23.5, 31.5, 48, 47, 96, 79, 630];
-  const PRESETS = [["3B", 3], ["8B", 8], ["14B", 14], ["~20B MoE", 21], ["32B", 32], ["70B", 70], ["~120B MoE", 117], ["~670B MoE", 671]];
-  function calc() {
-    const P = Math.max(0.1, parseFloat($("#cParamsN").value) || 1);
-    const bits = parseFloat($("#cQuant").value), ctx = +$("#cCtx").value, users = +$("#cUsers").value;
-    const w = (P * bits) / 8;
-    const kv = (ctx * users * 0.046 * Math.sqrt(P)) / 1024;
-    const ov = 0.1 * (w + kv) + 0.5;
-    const tot = w + kv + ov;
-    const pc = (x) => ((x / tot) * 100).toFixed(1) + "%";
-    const nf = new Intl.NumberFormat(I18N.lang, { maximumFractionDigits: 1 });
-    $("#calcOut").innerHTML = `<div class="fine">${esc(t("calc.need"))}</div>
-      <div class="big-num">${nf.format(tot < 10 ? tot : Math.round(tot))} <small>GB</small></div>
-      <div class="stackbar" aria-hidden="true"><i style="width:${pc(w)};background:var(--accent)"></i><i style="width:${pc(kv)};background:var(--accent-2)"></i><i style="width:${pc(ov)};background:var(--accent-3)"></i></div>
-      <div class="breakdown">
-        <div><span>${esc(t("calc.weights", { p: nf.format(P), bits: nf.format(bits) }))}</span><b>${nf.format(w)} GB</b></div>
-        <div><span>${esc(t("calc.kv", { ctx: ctx / 1024, users }))}</span><b>${nf.format(kv)} GB</b></div>
-        <div><span>${esc(t("calc.overhead"))}</span><b>${nf.format(ov)} GB</b></div>
-      </div>
-      <div class="fits">${DEVICE_CAP.map((cap, i) => {
-        const ok = tot <= cap, tight = !ok && w <= cap * 1.6 && cap < 100;
-        return `<div class="fit"><span class="dot" style="background:${ok ? "var(--good)" : tight ? "var(--warn)" : "var(--bad)"}"></span>${esc(t("dev." + i))} <span class="fine">— ${esc(t(ok ? "calc.fits" : tight ? "calc.offload" : "calc.small"))}</span></div>`;
-      }).join("")}</div>`;
-  }
-  function initCalc() {
-    $("#cPresets").innerHTML = PRESETS.map(([l, v]) => `<button class="chip" type="button" data-p="${v}">${l}</button>`).join("");
-    $("#cPresets").addEventListener("click", (e) => { const b = e.target.closest("[data-p]"); if (b) { $("#cParamsN").value = b.dataset.p; $("#cParams").value = Math.min(700, b.dataset.p); calc(); } });
-    $("#cParams").addEventListener("input", (e) => { $("#cParamsN").value = e.target.value; calc(); });
-    $("#cParamsN").addEventListener("input", (e) => { $("#cParams").value = Math.min(700, e.target.value || 1); calc(); });
-    ["#cQuant", "#cCtx", "#cUsers"].forEach((s) => $(s).addEventListener("change", calc));
+    $("#reasonGrid").innerHTML = cardGrid(D.futureReasons);
+    $("#localConcepts").innerHTML = cardGrid(D.localConcepts);
+    const dl = (rows) => `<dl>${rows.map(([k, v]) => `<div><dt>${esc(t(k))}</dt><dd>${esc(v)}</dd></div>`).join("")}</dl>`;
+    $("#hwGrid").innerHTML = D.hardwareTiers.map((h, i) => `<div class="hw-card"><div class="tier-bar" style="width:${20 + i * 20}%" aria-hidden="true"></div><h4>${esc(h.tier)}</h4>${dl([["th.memory", h.mem], ["th.fit", h.models], ["th.goodFor", h.use]])}</div>`).join("");
+    $("#modelGrid").innerHTML = D.openModels.map((m) => `<div class="model-card"><h4><a href="${m.url}" target="_blank" rel="noopener">${esc(m.family)} ↗</a></h4><span class="org">${esc(m.org)}</span>${dl([["th.sizes", m.sizes], ["th.strengths", m.strengths], ["th.license", m.license]])}</div>`).join("");
+    $("#localCtaBtns").innerHTML = LEVELS.map((lv) => `<button class="btn small ghost" data-goto-topic="local" data-goto-lv="${lv}"><span>${D.levels[lv].icon} ${esc(t("local.cta", { level: D.levels[lv].label }))}</span><span aria-hidden="true">→</span></button>`).join("");
   }
 
+  /* ---------------- FDE track ---------------- */
+  function renderFde() {
+    $("#fdeRoles").innerHTML = cardGrid(D.fde.roles);
+    $("#fdePillars").innerHTML = cardGrid(D.fde.pillars);
+    const openIdx = $$("#fdePath details[open]").map((d) => d.dataset.n);
+    $("#fdePath").innerHTML = D.fde.path.map((s, i) => stepHtml(s, i, openIdx.length ? openIdx.includes(String(i + 1)) : i === 0)).join("");
+  }
   /* ---------------- AI harness stack ---------------- */
   let stackId = "agents";
   function renderStack() {
@@ -541,7 +496,7 @@
     const io = new IntersectionObserver((ents) => ents.forEach((en) => { if (en.isIntersecting) links.forEach((a) => a.classList.toggle("active", a.getAttribute("href") === "#" + en.target.id)); }), { rootMargin: "-45% 0px -50% 0px" });
     $$("main section[id]").forEach((s) => io.observe(s));
     const rv = new IntersectionObserver((ents) => ents.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("in"); rv.unobserve(en.target); } }), { rootMargin: "0px 0px -8% 0px" });
-    $$(".section-head, .reason, .trend, .update-col, .rules li").forEach((el) => { el.classList.add("reveal"); rv.observe(el); });
+    $$(".section-head, .reason, .trend, .update-col, .rules li, .hw-card, .model-card").forEach((el) => { el.classList.add("reveal"); rv.observe(el); });
   }
   $("#exportBtn").addEventListener("click", () => {
     const data = { exported: new Date().toISOString(), done: [...done].map((id) => courseById[id]?.title || id), saved: [...saved].map((id) => courseById[id]?.title || id), quizHistory: store.get("quizHistory", []) };
@@ -552,7 +507,7 @@
   $("#clearBtn").addEventListener("click", () => {
     if (!confirm(t("confirm.reset"))) return;
     done.clear(); saved.clear(); persist(); store.set("quizHistory", []); store.set("seenQ", []); seen.clear();
-    renderCourses(); renderProgress(); renderRoadmap(); renderProviderDetail(); if (!S) quizIntro(); toast(t("toast.reset"));
+    renderCourses(); renderProgress(); renderRoadmap(); renderFde(); renderProviderDetail(); if (!S) quizIntro(); toast(t("toast.reset"));
   });
 
   /* ---------------- render everything (initial load + language switch) ---------------- */
@@ -561,9 +516,10 @@
     $("#langSel").value = I18N.lang;
     renderStats(); renderProgress(); renderRoadmap(); renderConcepts();
     initSelects(); renderFilters(); renderCourses();
-    renderProviders(); renderProviderDetail(); renderLocal(); calc(); renderStack(); renderHarness(); renderQuiz(); renderUpdates();
+    renderProviders(); renderProviderDetail(); renderLocal(); renderStack(); renderHarness(); renderFde(); renderQuiz(); renderUpdates();
   }
-  initCalc();
+  // Extra course filters start folded on phones to keep the list close to the search box
+  if (matchMedia("(max-width: 600px)").matches) $("#moreFilters").open = false;
   I18N.onChange(renderAll);
   I18N.start().then(setupObservers);
 })();

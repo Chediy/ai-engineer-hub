@@ -52,7 +52,12 @@ for (const lang of LANGS) {
   extra(d.courses, D.courses.map((c) => c.id), "data.courses");
   D.roadmap.forEach((st) => { const v = (d.roadmap || {})[st.level]; if (arr(v, 3, `data.roadmap.${st.level}`)) arr(v[2], st.steps.length, `data.roadmap.${st.level} steps`); });
   D.openModels.forEach((m) => arr((d.openModels || {})[m.family], 3, `data.openModels.${m.family}`));
-  D.localTools.forEach((x) => arr((d.localTools || {})[x.name], 2, `data.localTools.${x.name}`));
+  extra(d.openModels, D.openModels.map((m) => m.family), 'data.openModels');
+  const pairs = (v, src, where) => { if (arr(v, src.length, where)) v.forEach((x, i) => arr(x, 2, `${where}[${i}]`)); };
+  pairs(d.localConcepts, D.localConcepts, 'data.localConcepts');
+  const fd = d.fde || {};
+  pairs(fd.roles, D.fde.roles, 'data.fde.roles'); pairs(fd.pillars, D.fde.pillars, 'data.fde.pillars'); pairs(fd.path, D.fde.path, 'data.fde.path');
+  extra(d, ['topics', 'levels', 'formats', 'providerNames', 'providers', 'dur', 'courses', 'roadmap', 'openModels', 'localConcepts', 'fde', 'hardwareTiers', 'futureReasons', 'updates', 'trends'], 'data');
   if (arr(d.hardwareTiers, D.hardwareTiers.length, "data.hardwareTiers")) d.hardwareTiers.forEach((v, i) => arr(v, 5, `data.hardwareTiers[${i}]`));
   arr(d.futureReasons, D.futureReasons.length, "data.futureReasons");
   if (arr(d.updates, D.updates.length, "data.updates")) D.updates.forEach((g, i) => d.updates[i] && arr(d.updates[i][1], g.items.length, `data.updates[${i}] items`));
@@ -64,7 +69,7 @@ for (const lang of LANGS) {
   C.concepts.forEach((co) => { const v = (c.concepts || {})[co.id]; if (!v) return miss(`content.concepts.${co.id}`);
     ["title", "tagline", "loop"].forEach((f) => str(v[f]) || miss(`content.concepts.${co.id}.${f}`));
     arr(v.body, co.body.length, `content.concepts.${co.id}.body`); arr(v.flow, co.flow.length, `content.concepts.${co.id}.flow`); arr(v.terms, co.terms.length, `content.concepts.${co.id}.terms`); });
-  C.deploy.forEach((x) => arr((c.deploy || {})[x.id], 2, `content.deploy.${x.id}`));
+  extra(c, ['concepts', 'stack', 'stackOps', 'harnessParts', 'harnessExamples', 'harnessRules'], 'content');
   C.stack.forEach((l) => { const v = (c.stack || {})[l.id]; if (arr(v, 3, `content.stack.${l.id}`)) arr(v[2], l.concepts.length, `content.stack.${l.id} concepts`); });
   if (arr(c.stackOps, 3, "content.stackOps")) arr(c.stackOps[2], C.stackOps.concepts.length, "content.stackOps concepts");
   arr(c.harnessParts, C.harnessParts.length, "content.harnessParts");
