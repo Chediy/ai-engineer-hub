@@ -248,6 +248,74 @@ window.AI_DATA = (() => {
     c("willison-injection", "Prompt Injection series (Simon Willison)", "community", "intermediate", ["safety", "agents"], "article", "free", "2h", "https://simonwillison.net/series/prompt-injection/", "The clearest ongoing explanation of prompt injection and why it matters even more for agents with tools.")
   ];
 
+  /* Prerequisites: what a learner should know or have before starting. [] = none, open to anyone. */
+  const reqs = {
+    python:    { icon: "🐍", label: "Basic Python" },
+    pythonPro: { icon: "🐍", label: "Solid Python" },
+    math:      { icon: "📐", label: "Linear algebra & calculus basics" },
+    ml:        { icon: "📊", label: "Machine-learning basics" },
+    dl:        { icon: "🧠", label: "Deep-learning basics (PyTorch)" },
+    llm:       { icon: "💬", label: "LLM & prompting basics" },
+    agents:    { icon: "🤖", label: "Agent fundamentals" },
+    web:       { icon: "🌐", label: "Web & API basics (HTTP, JSON)" },
+    js:        { icon: "📜", label: "JavaScript / TypeScript" },
+    sql:       { icon: "🗄️", label: "SQL & data basics" },
+    cli:       { icon: "⌨️", label: "Command line & Git" },
+    docker:    { icon: "🐳", label: "Docker basics" },
+    prod:      { icon: "🏗️", label: "Experience shipping software" },
+    apiKey:    { icon: "🔑", label: "Model API key or paid plan" },
+    cloud:     { icon: "☁️", label: "Cloud account (AWS, Azure or GCP)" },
+    account:   { icon: "👤", label: "Free account sign-up" },
+    machine:   { icon: "💻", label: "Laptop with 16 GB RAM" },
+    mac:       { icon: "🍎", label: "Apple-silicon Mac" },
+    gpu:       { icon: "🎮", label: "GPU (local or cloud)" }
+  };
+  const REQ = {
+    "anth-academy": ["account"], "anth-prompt-tut": ["python", "apiKey"], "claude-prompt-docs": [], "google-ai-essentials": ["account"],
+    "google-intro-genai": ["account"], "google-mlcc": ["python", "math"], "gemini-quickstart": ["python", "apiKey"], "ms-genai-beginners": ["python", "apiKey"],
+    "ms-ai-beginners": ["python", "math"], "ms-ml-beginners": ["python"], "ms-learn-ai": [], "dlai-ai-everyone": [], "dlai-prompt-devs": ["python"],
+    "dlai-ml-spec": ["python", "math"], "openai-academy": [], "openai-prompt-guide": [], "elements-ai": [], "mit-6s191": ["python", "math"],
+    "3b1b-nn": ["math"], "karpathy-intro-llm": [], "karpathy-deep-dive": [], "promptingguide": [], "kaggle-intro-ml": ["python", "account"],
+    "llm-viz": [], "ollama": ["machine", "cli"], "lmstudio": ["machine"], "open-webui": ["docker", "machine"], "llama-docs": ["python", "machine"],
+    "aws-skillbuilder": ["account"], "bluedot": [],
+    "anth-courses": ["python", "apiKey"], "anth-cookbook": ["python", "llm", "apiKey"], "anth-effective-agents": ["llm"], "anth-cc-best": ["cli", "llm"],
+    "claude-code-docs": ["cli", "apiKey"], "mcp-docs": ["python", "web"], "dlai-mcp": ["python", "llm"], "dlai-claude-code": ["cli", "llm"],
+    "dlai-agentic": ["python", "llm"], "dlai-genai-llms": ["python", "ml"], "dlai-langchain": ["python", "llm"], "dlai-adv-rag": ["python", "llm"],
+    "dlai-langgraph": ["python", "llm"], "dlai-short": ["python"], "hf-llm-course": ["python", "dl"], "hf-agents": ["python", "llm"],
+    "hf-mcp": ["python", "llm"], "hf-transformers": ["python", "dl"], "kaggle-genai": ["python", "llm"], "gemini-cookbook": ["python", "apiKey"],
+    "google-adk": ["python", "llm"], "gemma-docs": ["python", "gpu"], "gemini-cli": ["cli", "account"], "openai-cookbook": ["python", "apiKey"],
+    "openai-agents-sdk": ["python", "llm", "apiKey"], "openai-codex": ["cli", "apiKey"], "gpt-oss": ["python", "gpu"], "ms-agents-beginners": ["python", "llm"],
+    "phi-cookbook": ["python", "machine"], "llama-cookbook": ["python", "gpu"], "mistral-docs": ["python", "apiKey"], "langchain-academy": ["python", "llm"],
+    "langgraph-docs": ["python", "llm"], "llamaindex": ["python", "llm"], "pinecone-learn": ["llm"], "weaviate-academy": ["python"],
+    "illustrated-transformer": ["ml"], "karpathy-zth": ["python", "math"], "karpathy-gpt": ["python", "dl"], "3b1b-gpt": [], "3b1b-attention": ["math"],
+    "fastai": ["python"], "dlai-dl-spec": ["python", "math", "ml"], "raschka-scratch": ["pythonPro", "dl"], "mlabonne": ["python", "dl"],
+    "unsloth": ["python", "gpu"], "llamacpp": ["cli", "machine"], "mlx": ["python", "mac"], "jan": ["machine"], "aider": ["cli", "apiKey"],
+    "agents-md": ["cli"], "weng-agents": ["llm"], "hamel-evals": ["llm"], "ragas": ["python", "llm"], "fsdl-llm": ["python", "llm"],
+    "owasp-llm": ["llm"], "cs229": ["python", "math"], "bedrock-docs": ["cloud"], "nvidia-dli": ["python", "account"], "qwen": ["python", "gpu"],
+    "anth-context-eng": ["agents"], "anth-tools-agents": ["agents"], "anth-skills": ["agents"], "anth-multiagent": ["agents"], "anth-long-running": ["agents"],
+    "agent-sdk": ["pythonPro", "agents", "apiKey"], "cs224n": ["pythonPro", "math", "dl"], "cs336": ["pythonPro", "math", "dl", "gpu"],
+    "attention-paper": ["math", "dl"], "rag-paper": ["dl"], "react-paper": ["llm"], "graphrag": ["python", "apiKey"], "vllm": ["python", "gpu"],
+    "sglang": ["python", "gpu"], "trtllm": ["pythonPro", "gpu"], "hf-peft": ["python", "dl", "gpu"], "hf-trl": ["python", "dl", "gpu"],
+    "hf-deep-rl": ["python", "dl"], "spinning-up": ["pythonPro", "math", "dl"], "chip-ai-eng": ["llm", "prod"], "eugene-patterns": ["llm", "prod"],
+    "langfuse": ["python", "prod"], "phoenix": ["python", "prod"], "swebench": ["python", "agents"], "openhands": ["docker", "agents"],
+    "deepseek": ["python", "gpu"], "anth-research": ["ml"], "lmarena": [],
+    "n8n-docs": [], "zapier-ai": ["account"], "make": ["account"], "power-automate": ["account"], "openrouter": ["web", "apiKey"], "chroma": ["python"],
+    "cc-actions": ["cli", "apiKey"], "litellm": ["python", "apiKey"], "pydantic-ai": ["python", "llm"], "crewai": ["python", "llm"], "ai-sdk": ["js", "llm"],
+    "qdrant": ["python"], "pgvector": ["sql"], "promptfoo": ["cli", "llm"], "temporal": ["pythonPro", "prod"], "a2a": ["web", "agents"],
+    "nemo-guardrails": ["python", "llm"],
+    "fde-wiki": [], "fde-datacamp": [], "palantir-learn": ["sql", "account"], "fde-bootcamp": ["python", "llm"], "momtest": [], "google-tech-writing": [],
+    "dlai-genai-everyone": [], "system-design": ["web"], "fastapi": ["python", "web"], "docker-start": ["cli"], "openai-agents-guide": ["llm"],
+    "openai-enterprise": [], "anth-api-course": ["python", "apiKey"], "anth-bedrock": ["python", "cloud"], "anth-vertex": ["python", "cloud"],
+    "az-ai-102": ["python", "cloud"], "aws-ai-practitioner": [], "gcp-genai-leader": [], "llm-zoomcamp": ["python", "docker"],
+    "de-zoomcamp": ["python", "sql", "docker"], "madewithml": ["python", "ml"], "applied-llms": ["llm", "prod"], "12-factor-agents": ["agents", "prod"],
+    "ai-evals-course": ["llm"], "nist-rmf": [], "eu-ai-act": [],
+    "anth-cc-action": ["cli", "llm"], "anth-mcp-intro": ["python", "llm"], "kaggle-agents": ["python", "llm"], "ms-mcp-beginners": ["python"],
+    "ms-edgeai-beginners": ["python", "machine"], "dlai-open-models": ["python"], "dlai-quant": ["python", "dl"], "dlai-serving": ["python", "dl"],
+    "dlai-eval-agents": ["python", "agents"], "hf-cookbook": ["python", "llm"], "dspy": ["python", "llm"], "chip-llm-prod": ["llm"], "willison-injection": ["llm"]
+  };
+  // tools/check-i18n.js fails if a course has no entry or uses an unknown key
+  courses.forEach((co) => { co.req = (REQ[co.id] || []).filter((r) => reqs[r]); });
+
   // Resources that also exist in French / German (official or maintained translations).
   const localized = {
     "elements-ai": ["fr", "de"], "ms-learn-ai": ["fr", "de"], "power-automate": ["fr", "de"],
@@ -418,5 +486,5 @@ window.AI_DATA = (() => {
     ]
   };
 
-  return { topics, levels, formats, providers, courses, roadmap, openModels, localConcepts, fde, hardwareTiers, futureReasons, updates, trends };
+  return { topics, levels, formats, providers, courses, reqs, reqMap: REQ, roadmap, openModels, localConcepts, fde, hardwareTiers, futureReasons, updates, trends };
 })();

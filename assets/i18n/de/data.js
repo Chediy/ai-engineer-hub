@@ -11,6 +11,7 @@ I18N.add("de", { data: {
     professional: ["Profi", "Produktionssysteme: Harness- & Context Engineering, Serving im großen Maßstab, Trainings-Interna, Sicherheit."]
   },
   formats: { course: "Kurs", docs: "Doku", video: "Video", repo: "Repo", article: "Artikel", book: "Buch", paper: "Paper", interactive: "Interaktiv" },
+  reqs: { python: "Python-Grundlagen", pythonPro: "Sichere Python-Kenntnisse", math: "Grundlagen lineare Algebra & Analysis", ml: "Grundlagen Machine Learning", dl: "Grundlagen Deep Learning (PyTorch)", llm: "Grundlagen LLMs & Prompting", agents: "Grundlagen von Agenten", web: "Web- & API-Grundlagen (HTTP, JSON)", js: "JavaScript / TypeScript", sql: "SQL- & Daten-Grundlagen", cli: "Kommandozeile & Git", docker: "Docker-Grundlagen", prod: "Erfahrung mit Software in Produktion", apiKey: "Modell-API-Key oder Bezahlabo", cloud: "Cloud-Konto (AWS, Azure oder GCP)", account: "Kostenlose Registrierung", machine: "Laptop mit 16 GB RAM", mac: "Mac mit Apple-Chip", gpu: "GPU (lokal oder Cloud)" },
   providerNames: { academia: "Universitäten", community: "Community & Indie", policy: "Normen & Regulierer" },
   providers: {
     anthropic: "Die Macher von Claude. Anthropic Academy, Prompt-Engineering-Tutorials, die Doku zu Claude & Claude Code, MCP und hervorragende Engineering-Artikel über Agenten und Context Engineering.",

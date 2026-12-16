@@ -46,6 +46,103 @@
   "paper": "Paper",
   "interactive": "Interactive"
  },
+ "prerequisites": {
+  "python": {
+   "en": "Basic Python",
+   "fr": "Bases de Python",
+   "de": "Python-Grundlagen"
+  },
+  "pythonPro": {
+   "en": "Solid Python",
+   "fr": "Bonne maîtrise de Python",
+   "de": "Sichere Python-Kenntnisse"
+  },
+  "math": {
+   "en": "Linear algebra & calculus basics",
+   "fr": "Bases d'algèbre linéaire et d'analyse",
+   "de": "Grundlagen lineare Algebra & Analysis"
+  },
+  "ml": {
+   "en": "Machine-learning basics",
+   "fr": "Bases du machine learning",
+   "de": "Grundlagen Machine Learning"
+  },
+  "dl": {
+   "en": "Deep-learning basics (PyTorch)",
+   "fr": "Bases du deep learning (PyTorch)",
+   "de": "Grundlagen Deep Learning (PyTorch)"
+  },
+  "llm": {
+   "en": "LLM & prompting basics",
+   "fr": "Bases des LLM et du prompting",
+   "de": "Grundlagen LLMs & Prompting"
+  },
+  "agents": {
+   "en": "Agent fundamentals",
+   "fr": "Fondamentaux des agents",
+   "de": "Grundlagen von Agenten"
+  },
+  "web": {
+   "en": "Web & API basics (HTTP, JSON)",
+   "fr": "Bases du web et des API (HTTP, JSON)",
+   "de": "Web- & API-Grundlagen (HTTP, JSON)"
+  },
+  "js": {
+   "en": "JavaScript / TypeScript",
+   "fr": "JavaScript / TypeScript",
+   "de": "JavaScript / TypeScript"
+  },
+  "sql": {
+   "en": "SQL & data basics",
+   "fr": "Bases de SQL et des données",
+   "de": "SQL- & Daten-Grundlagen"
+  },
+  "cli": {
+   "en": "Command line & Git",
+   "fr": "Ligne de commande et Git",
+   "de": "Kommandozeile & Git"
+  },
+  "docker": {
+   "en": "Docker basics",
+   "fr": "Bases de Docker",
+   "de": "Docker-Grundlagen"
+  },
+  "prod": {
+   "en": "Experience shipping software",
+   "fr": "Expérience de mise en production",
+   "de": "Erfahrung mit Software in Produktion"
+  },
+  "apiKey": {
+   "en": "Model API key or paid plan",
+   "fr": "Clé d'API de modèle ou abonnement payant",
+   "de": "Modell-API-Key oder Bezahlabo"
+  },
+  "cloud": {
+   "en": "Cloud account (AWS, Azure or GCP)",
+   "fr": "Compte cloud (AWS, Azure ou GCP)",
+   "de": "Cloud-Konto (AWS, Azure oder GCP)"
+  },
+  "account": {
+   "en": "Free account sign-up",
+   "fr": "Inscription gratuite",
+   "de": "Kostenlose Registrierung"
+  },
+  "machine": {
+   "en": "Laptop with 16 GB RAM",
+   "fr": "Ordinateur avec 16 Go de RAM",
+   "de": "Laptop mit 16 GB RAM"
+  },
+  "mac": {
+   "en": "Apple-silicon Mac",
+   "fr": "Mac avec puce Apple",
+   "de": "Mac mit Apple-Chip"
+  },
+  "gpu": {
+   "en": "GPU (local or cloud)",
+   "fr": "GPU (local ou cloud)",
+   "de": "GPU (lokal oder Cloud)"
+  }
+ },
  "providers": {
   "anthropic": {
    "name": "Anthropic",
@@ -137,6 +234,9 @@
    "format": "course",
    "cost": "free",
    "duration": "1–4h per course",
+   "prerequisites": [
+    "account"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Official Anthropic learning hub: AI Fluency framework, Claude for work, building with the API and Claude Code.",
@@ -157,6 +257,10 @@
    "format": "interactive",
    "cost": "free",
    "duration": "~4h",
+   "prerequisites": [
+    "python",
+    "apiKey"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "9 chapters with exercises: clear instructions, roles, XML tags, examples, chaining, avoiding hallucinations.",
@@ -177,6 +281,7 @@
    "format": "docs",
    "cost": "free",
    "duration": "1–2h",
+   "prerequisites": [],
    "alsoAvailableIn": [
     "fr",
     "de"
@@ -201,6 +306,9 @@
    "format": "course",
    "cost": "paid",
    "duration": "~10h",
+   "prerequisites": [
+    "account"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Practical, non-technical intro to using generative AI tools productively and responsibly.",
@@ -222,6 +330,9 @@
    "format": "course",
    "cost": "free",
    "duration": "~5h",
+   "prerequisites": [
+    "account"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Google Cloud Skills Boost path: intro to GenAI, LLMs, responsible AI, image generation, attention.",
@@ -242,6 +353,10 @@
    "format": "course",
    "cost": "free",
    "duration": "~15h",
+   "prerequisites": [
+    "python",
+    "math"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Regression, classification, embeddings, neural networks and LLM basics with interactive visualizations.",
@@ -262,6 +377,10 @@
    "format": "docs",
    "cost": "freemium",
    "duration": "30 min",
+   "prerequisites": [
+    "python",
+    "apiKey"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Get an API key and make your first Gemini call in Python, JS, Go or REST.",
@@ -284,6 +403,10 @@
    "format": "repo",
    "cost": "free",
    "duration": "~20h",
+   "prerequisites": [
+    "python",
+    "apiKey"
+   ],
    "alsoAvailableIn": [
     "fr",
     "de"
@@ -307,6 +430,10 @@
    "format": "repo",
    "cost": "free",
    "duration": "12 weeks",
+   "prerequisites": [
+    "python",
+    "math"
+   ],
    "alsoAvailableIn": [
     "fr",
     "de"
@@ -330,6 +457,9 @@
    "format": "repo",
    "cost": "free",
    "duration": "12 weeks",
+   "prerequisites": [
+    "python"
+   ],
    "alsoAvailableIn": [
     "fr",
     "de"
@@ -354,6 +484,7 @@
    "format": "course",
    "cost": "free",
    "duration": "self-paced",
+   "prerequisites": [],
    "alsoAvailableIn": [
     "fr",
     "de"
@@ -377,6 +508,7 @@
    "format": "course",
    "cost": "freemium",
    "duration": "~6h",
+   "prerequisites": [],
    "alsoAvailableIn": [],
    "description": {
     "en": "Andrew Ng's non-technical course on what AI can and cannot do and how to adopt it.",
@@ -397,6 +529,9 @@
    "format": "course",
    "cost": "free",
    "duration": "~1.5h",
+   "prerequisites": [
+    "python"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "The classic short course (with OpenAI): prompting principles, summarizing, inferring, transforming.",
@@ -417,6 +552,10 @@
    "format": "course",
    "cost": "freemium",
    "duration": "~2 months",
+   "prerequisites": [
+    "python",
+    "math"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Andrew Ng's modern ML foundations: supervised, unsupervised, recommenders, RL.",
@@ -438,6 +577,7 @@
    "format": "course",
    "cost": "free",
    "duration": "self-paced",
+   "prerequisites": [],
    "alsoAvailableIn": [],
    "description": {
     "en": "Free workshops, videos and guides from OpenAI for all levels.",
@@ -458,6 +598,7 @@
    "format": "docs",
    "cost": "free",
    "duration": "1h",
+   "prerequisites": [],
    "alsoAvailableIn": [],
    "description": {
     "en": "Official strategies for getting better results from GPT models.",
@@ -478,6 +619,7 @@
    "format": "course",
    "cost": "free",
    "duration": "~30h",
+   "prerequisites": [],
    "alsoAvailableIn": [
     "fr",
     "de"
@@ -502,6 +644,10 @@
    "format": "video",
    "cost": "free",
    "duration": "~10h",
+   "prerequisites": [
+    "python",
+    "math"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "MIT's yearly bootcamp: lectures + labs on deep learning, LLMs and generative models.",
@@ -523,6 +669,9 @@
    "format": "video",
    "cost": "free",
    "duration": "~3h",
+   "prerequisites": [
+    "math"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Beautiful visual explanations of neural nets, backprop, GPT and attention.",
@@ -543,6 +692,7 @@
    "format": "video",
    "cost": "free",
    "duration": "1h",
+   "prerequisites": [],
    "alsoAvailableIn": [],
    "description": {
     "en": "The best 1-hour overview of what LLMs are, how they're trained and where they're going.",
@@ -563,6 +713,7 @@
    "format": "video",
    "cost": "free",
    "duration": "3.5h",
+   "prerequisites": [],
    "alsoAvailableIn": [],
    "description": {
     "en": "General-audience deep dive: pretraining, tokenization, post-training, RLHF, hallucinations.",
@@ -585,6 +736,7 @@
    "format": "docs",
    "cost": "free",
    "duration": "self-paced",
+   "prerequisites": [],
    "alsoAvailableIn": [
     "fr",
     "de"
@@ -608,6 +760,10 @@
    "format": "interactive",
    "cost": "free",
    "duration": "~3h",
+   "prerequisites": [
+    "python",
+    "account"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Hands-on micro-course in browser notebooks.",
@@ -628,6 +784,7 @@
    "format": "interactive",
    "cost": "free",
    "duration": "1h",
+   "prerequisites": [],
    "alsoAvailableIn": [],
    "description": {
     "en": "Interactive 3D visualization of every step inside a GPT-style model.",
@@ -648,6 +805,10 @@
    "format": "docs",
    "cost": "free",
    "duration": "15 min",
+   "prerequisites": [
+    "machine",
+    "cli"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "The easiest way to download and run open models on your laptop with one command and an OpenAI-compatible API.",
@@ -668,6 +829,9 @@
    "format": "docs",
    "cost": "free",
    "duration": "15 min",
+   "prerequisites": [
+    "machine"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Desktop app to discover, download and chat with local models; includes a local server.",
@@ -688,6 +852,10 @@
    "format": "repo",
    "cost": "free",
    "duration": "30 min",
+   "prerequisites": [
+    "docker",
+    "machine"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Self-hosted ChatGPT-like interface for Ollama & OpenAI-compatible backends, with RAG built in.",
@@ -709,6 +877,10 @@
    "format": "docs",
    "cost": "free",
    "duration": "1h",
+   "prerequisites": [
+    "python",
+    "machine"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Official guides to download, run, prompt and fine-tune Llama models.",
@@ -730,6 +902,9 @@
    "format": "course",
    "cost": "freemium",
    "duration": "self-paced",
+   "prerequisites": [
+    "account"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Free and subscription courses on GenAI fundamentals and Amazon Bedrock.",
@@ -750,6 +925,7 @@
    "format": "course",
    "cost": "free",
    "duration": "~8 weeks",
+   "prerequisites": [],
    "alsoAvailableIn": [],
    "description": {
     "en": "Cohort-based courses on AI alignment and governance.",
@@ -772,6 +948,10 @@
    "format": "repo",
    "cost": "free",
    "duration": "~10h",
+   "prerequisites": [
+    "python",
+    "apiKey"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Five notebook courses: API fundamentals, prompt engineering, real-world prompting, prompt evaluations and tool use.",
@@ -794,6 +974,11 @@
    "format": "repo",
    "cost": "free",
    "duration": "self-paced",
+   "prerequisites": [
+    "python",
+    "llm",
+    "apiKey"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Recipes for RAG, tool use, sub-agents, structured output, vision, prompt caching and more.",
@@ -814,6 +999,9 @@
    "format": "article",
    "cost": "free",
    "duration": "30 min",
+   "prerequisites": [
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Must-read: workflows vs. agents, prompt chaining, routing, orchestrator-workers, evaluator-optimizer.",
@@ -834,6 +1022,10 @@
    "format": "article",
    "cost": "free",
    "duration": "30 min",
+   "prerequisites": [
+    "cli",
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "CLAUDE.md files, explore-plan-code-commit, TDD with agents, headless mode and multi-agent workflows.",
@@ -855,6 +1047,10 @@
    "format": "docs",
    "cost": "freemium",
    "duration": "self-paced",
+   "prerequisites": [
+    "cli",
+    "apiKey"
+   ],
    "alsoAvailableIn": [
     "fr",
     "de"
@@ -879,6 +1075,10 @@
    "format": "docs",
    "cost": "free",
    "duration": "2h",
+   "prerequisites": [
+    "python",
+    "web"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Open standard to connect AI apps to tools and data. Spec, SDKs and server/client tutorials.",
@@ -900,6 +1100,10 @@
    "format": "course",
    "cost": "free",
    "duration": "~1.5h",
+   "prerequisites": [
+    "python",
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Build MCP servers and clients and connect them to a chatbot.",
@@ -920,6 +1124,10 @@
    "format": "course",
    "cost": "free",
    "duration": "~2h",
+   "prerequisites": [
+    "cli",
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Hands-on workflows with Claude Code: context, subagents, hooks, MCP, GitHub integration.",
@@ -940,6 +1148,10 @@
    "format": "course",
    "cost": "freemium",
    "duration": "~6h",
+   "prerequisites": [
+    "python",
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Design patterns: reflection, tool use, planning, multi-agent; plus evals and error analysis.",
@@ -961,6 +1173,10 @@
    "format": "course",
    "cost": "freemium",
    "duration": "~16h",
+   "prerequisites": [
+    "python",
+    "ml"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "With AWS: LLM lifecycle, pretraining, scaling laws, fine-tuning, PEFT, RLHF.",
@@ -982,6 +1198,10 @@
    "format": "course",
    "cost": "free",
    "duration": "~1h",
+   "prerequisites": [
+    "python",
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Models, prompts, memory, chains, Q&A over documents and agents.",
@@ -1003,6 +1223,10 @@
    "format": "course",
    "cost": "free",
    "duration": "~1h",
+   "prerequisites": [
+    "python",
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Sentence-window and auto-merging retrieval plus the RAG triad of evaluation metrics.",
@@ -1023,6 +1247,10 @@
    "format": "course",
    "cost": "free",
    "duration": "~1.5h",
+   "prerequisites": [
+    "python",
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Build an agent from scratch, then with LangGraph: persistence, human-in-the-loop, search tools.",
@@ -1046,6 +1274,9 @@
    "format": "course",
    "cost": "free",
    "duration": "1–2h each",
+   "prerequisites": [
+    "python"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Fresh 1–2h courses every month from top AI companies. Bookmark this one.",
@@ -1067,6 +1298,10 @@
    "format": "course",
    "cost": "free",
    "duration": "~20h",
+   "prerequisites": [
+    "python",
+    "dl"
+   ],
    "alsoAvailableIn": [
     "fr"
    ],
@@ -1089,6 +1324,10 @@
    "format": "course",
    "cost": "free",
    "duration": "~15h",
+   "prerequisites": [
+    "python",
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Certified course: agent fundamentals, smolagents, LlamaIndex, LangGraph, final project.",
@@ -1110,6 +1349,10 @@
    "format": "course",
    "cost": "free",
    "duration": "~6h",
+   "prerequisites": [
+    "python",
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Learn MCP from basics to building and deploying MCP-powered apps.",
@@ -1131,6 +1374,10 @@
    "format": "docs",
    "cost": "free",
    "duration": "self-paced",
+   "prerequisites": [
+    "python",
+    "dl"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Load, run and fine-tune thousands of open models in PyTorch.",
@@ -1154,6 +1401,10 @@
    "format": "course",
    "cost": "free",
    "duration": "5 days",
+   "prerequisites": [
+    "python",
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Whitepapers, podcasts and codelabs: foundations, prompting, embeddings, agents, MLOps for GenAI.",
@@ -1176,6 +1427,10 @@
    "format": "repo",
    "cost": "free",
    "duration": "self-paced",
+   "prerequisites": [
+    "python",
+    "apiKey"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Notebooks for function calling, long context, multimodal, grounding and live API.",
@@ -1196,6 +1451,10 @@
    "format": "docs",
    "cost": "free",
    "duration": "self-paced",
+   "prerequisites": [
+    "python",
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Google's open-source framework to build, evaluate and deploy multi-agent systems.",
@@ -1217,6 +1476,10 @@
    "format": "docs",
    "cost": "free",
    "duration": "self-paced",
+   "prerequisites": [
+    "python",
+    "gpu"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Run and fine-tune Google's open Gemma family on laptops, phones and servers.",
@@ -1237,6 +1500,10 @@
    "format": "repo",
    "cost": "free",
    "duration": "1h",
+   "prerequisites": [
+    "cli",
+    "account"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Open-source terminal coding agent — a great harness to read the source of.",
@@ -1259,6 +1526,10 @@
    "format": "docs",
    "cost": "free",
    "duration": "self-paced",
+   "prerequisites": [
+    "python",
+    "apiKey"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Example code and guides: embeddings, RAG, function calling, evals, structured outputs.",
@@ -1279,6 +1550,11 @@
    "format": "docs",
    "cost": "free",
    "duration": "2h",
+   "prerequisites": [
+    "python",
+    "llm",
+    "apiKey"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Lightweight framework: agents, handoffs, guardrails, tracing.",
@@ -1299,6 +1575,10 @@
    "format": "docs",
    "cost": "freemium",
    "duration": "1h",
+   "prerequisites": [
+    "cli",
+    "apiKey"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "OpenAI's coding agent for CLI, IDE and cloud; learn AGENTS.md and agent workflows.",
@@ -1319,6 +1599,10 @@
    "format": "repo",
    "cost": "free",
    "duration": "1h",
+   "prerequisites": [
+    "python",
+    "gpu"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "OpenAI's open-weight reasoning models with reference implementations and tool-use harmony format.",
@@ -1339,6 +1623,10 @@
    "format": "repo",
    "cost": "free",
    "duration": "~12h",
+   "prerequisites": [
+    "python",
+    "llm"
+   ],
    "alsoAvailableIn": [
     "fr",
     "de"
@@ -1363,6 +1651,10 @@
    "format": "repo",
    "cost": "free",
    "duration": "self-paced",
+   "prerequisites": [
+    "python",
+    "machine"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Run, fine-tune and deploy Microsoft's Phi SLMs on edge devices and cloud.",
@@ -1385,6 +1677,10 @@
    "format": "repo",
    "cost": "free",
    "duration": "self-paced",
+   "prerequisites": [
+    "python",
+    "gpu"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Official recipes for inference, fine-tuning, RAG and end-to-end apps with Llama.",
@@ -1406,6 +1702,10 @@
    "format": "docs",
    "cost": "freemium",
    "duration": "self-paced",
+   "prerequisites": [
+    "python",
+    "apiKey"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "API and open-weight model guides: function calling, fine-tuning, self-deployment.",
@@ -1426,6 +1726,10 @@
    "format": "course",
    "cost": "free",
    "duration": "~6h",
+   "prerequisites": [
+    "python",
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Free official courses on building stateful agents with LangGraph.",
@@ -1446,6 +1750,10 @@
    "format": "docs",
    "cost": "free",
    "duration": "self-paced",
+   "prerequisites": [
+    "python",
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Low-level orchestration framework for controllable, durable agents.",
@@ -1467,6 +1775,10 @@
    "format": "docs",
    "cost": "free",
    "duration": "self-paced",
+   "prerequisites": [
+    "python",
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Data framework for RAG: ingestion, indexing, query engines and agent workflows.",
@@ -1487,6 +1799,9 @@
    "format": "article",
    "cost": "free",
    "duration": "self-paced",
+   "prerequisites": [
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Great free articles on embeddings, vector search, chunking, hybrid search and reranking.",
@@ -1507,6 +1822,9 @@
    "format": "course",
    "cost": "free",
    "duration": "self-paced",
+   "prerequisites": [
+    "python"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Short free courses on vector databases and semantic search.",
@@ -1527,6 +1845,9 @@
    "format": "article",
    "cost": "free",
    "duration": "45 min",
+   "prerequisites": [
+    "ml"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "The legendary visual explanation of self-attention and the transformer.",
@@ -1548,6 +1869,10 @@
    "format": "video",
    "cost": "free",
    "duration": "~20h",
+   "prerequisites": [
+    "python",
+    "math"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Build backprop, makemore and GPT from scratch in code. The best hands-on LLM internals course.",
@@ -1568,6 +1893,10 @@
    "format": "video",
    "cost": "free",
    "duration": "2h",
+   "prerequisites": [
+    "python",
+    "dl"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Code a transformer language model step by step.",
@@ -1588,6 +1917,7 @@
    "format": "video",
    "cost": "free",
    "duration": "27 min",
+   "prerequisites": [],
    "alsoAvailableIn": [],
    "description": {
     "en": "Visual intro to transformers, embeddings and next-token prediction.",
@@ -1608,6 +1938,9 @@
    "format": "video",
    "cost": "free",
    "duration": "26 min",
+   "prerequisites": [
+    "math"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Queries, keys, values and multi-head attention — visually.",
@@ -1628,6 +1961,9 @@
    "format": "course",
    "cost": "free",
    "duration": "~30h",
+   "prerequisites": [
+    "python"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Top-down, code-first deep learning course used by thousands of practitioners.",
@@ -1648,6 +1984,11 @@
    "format": "course",
    "cost": "freemium",
    "duration": "~3 months",
+   "prerequisites": [
+    "python",
+    "math",
+    "ml"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "CNNs, RNNs, transformers and how to structure ML projects.",
@@ -1669,6 +2010,10 @@
    "format": "repo",
    "cost": "free",
    "duration": "~30h",
+   "prerequisites": [
+    "pythonPro",
+    "dl"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Code for Sebastian Raschka's book: tokenizer, attention, GPT, pretraining, fine-tuning (book is paid, code is free).",
@@ -1691,6 +2036,10 @@
    "format": "repo",
    "cost": "free",
    "duration": "self-paced",
+   "prerequisites": [
+    "python",
+    "dl"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Roadmaps + notebooks: LLM fundamentals, the LLM scientist and the LLM engineer tracks.",
@@ -1712,6 +2061,10 @@
    "format": "docs",
    "cost": "free",
    "duration": "2h",
+   "prerequisites": [
+    "python",
+    "gpu"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Fine-tune open models 2× faster with less VRAM; free Colab notebooks for LoRA/QLoRA.",
@@ -1732,6 +2085,10 @@
    "format": "repo",
    "cost": "free",
    "duration": "1h",
+   "prerequisites": [
+    "cli",
+    "machine"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "The C/C++ engine behind most local AI: GGUF format, quantization, CPU/GPU/Metal inference, server.",
@@ -1753,6 +2110,10 @@
    "format": "repo",
    "cost": "free",
    "duration": "1h",
+   "prerequisites": [
+    "python",
+    "mac"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Run and fine-tune LLMs efficiently on Macs with unified memory.",
@@ -1773,6 +2134,9 @@
    "format": "docs",
    "cost": "free",
    "duration": "15 min",
+   "prerequisites": [
+    "machine"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Open-source desktop app that runs models 100% offline.",
@@ -1793,6 +2157,10 @@
    "format": "docs",
    "cost": "free",
    "duration": "1h",
+   "prerequisites": [
+    "cli",
+    "apiKey"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Open-source coding agent that works with many models, including local ones.",
@@ -1813,6 +2181,9 @@
    "format": "docs",
    "cost": "free",
    "duration": "15 min",
+   "prerequisites": [
+    "cli"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Open format to give coding agents project context, adopted by many tools.",
@@ -1833,6 +2204,9 @@
    "format": "article",
    "cost": "free",
    "duration": "1h",
+   "prerequisites": [
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Foundational overview: planning, memory, tool use, with references.",
@@ -1853,6 +2227,9 @@
    "format": "article",
    "cost": "free",
    "duration": "45 min",
+   "prerequisites": [
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Practical guide to building eval systems: unit tests, LLM-as-judge, error analysis.",
@@ -1874,6 +2251,10 @@
    "format": "docs",
    "cost": "free",
    "duration": "1h",
+   "prerequisites": [
+    "python",
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Metrics for faithfulness, answer relevancy, context precision/recall.",
@@ -1896,6 +2277,10 @@
    "format": "video",
    "cost": "free",
    "duration": "~10h",
+   "prerequisites": [
+    "python",
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Prompting, augmenting, UX, LLMOps, and shipping LLM products.",
@@ -1916,6 +2301,9 @@
    "format": "docs",
    "cost": "free",
    "duration": "1h",
+   "prerequisites": [
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Prompt injection, data leakage, excessive agency... the security checklist every AI engineer needs.",
@@ -1936,6 +2324,10 @@
    "format": "course",
    "cost": "free",
    "duration": "~40h",
+   "prerequisites": [
+    "python",
+    "math"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Rigorous ML theory: supervised learning, kernels, learning theory, unsupervised, RL.",
@@ -1958,6 +2350,9 @@
    "format": "docs",
    "cost": "freemium",
    "duration": "self-paced",
+   "prerequisites": [
+    "cloud"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Use foundation models, knowledge bases (RAG), agents and guardrails on AWS.",
@@ -1980,6 +2375,10 @@
    "format": "course",
    "cost": "freemium",
    "duration": "self-paced",
+   "prerequisites": [
+    "python",
+    "account"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Self-paced and instructor-led courses on GenAI, RAG, accelerated computing; some free.",
@@ -2000,6 +2399,10 @@
    "format": "repo",
    "cost": "free",
    "duration": "1h",
+   "prerequisites": [
+    "python",
+    "gpu"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Alibaba's popular open-weight family: chat, coder, vision, reasoning in many sizes.",
@@ -2021,6 +2424,9 @@
    "format": "article",
    "cost": "free",
    "duration": "40 min",
+   "prerequisites": [
+    "agents"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Treat context as a finite resource: compaction, note-taking, just-in-time retrieval, sub-agents.",
@@ -2042,6 +2448,9 @@
    "format": "article",
    "cost": "free",
    "duration": "30 min",
+   "prerequisites": [
+    "agents"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Design, evaluate and optimize tools (and MCP servers) with agents in the loop.",
@@ -2062,6 +2471,9 @@
    "format": "article",
    "cost": "free",
    "duration": "20 min",
+   "prerequisites": [
+    "agents"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Progressive disclosure: package instructions, scripts and resources that agents load on demand.",
@@ -2083,6 +2495,9 @@
    "format": "article",
    "cost": "free",
    "duration": "30 min",
+   "prerequisites": [
+    "agents"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Orchestrator + parallel subagents, prompting lessons, evals and production reliability.",
@@ -2103,6 +2518,9 @@
    "format": "article",
    "cost": "free",
    "duration": "20 min",
+   "prerequisites": [
+    "agents"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "How to keep agents productive across many context windows: progress files, initializer agents, testing.",
@@ -2124,6 +2542,11 @@
    "format": "docs",
    "cost": "freemium",
    "duration": "self-paced",
+   "prerequisites": [
+    "pythonPro",
+    "agents",
+    "apiKey"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Build your own agents on the same harness that powers Claude Code: tools, permissions, sessions, subagents.",
@@ -2145,6 +2568,11 @@
    "format": "course",
    "cost": "free",
    "duration": "~40h",
+   "prerequisites": [
+    "pythonPro",
+    "math",
+    "dl"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "The reference NLP course: word vectors, transformers, pretraining, post-training, LLM topics.",
@@ -2166,6 +2594,12 @@
    "format": "course",
    "cost": "free",
    "duration": "~60h",
+   "prerequisites": [
+    "pythonPro",
+    "math",
+    "dl",
+    "gpu"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Build every piece of an LLM: tokenizer, architecture, GPU kernels, scaling, data, alignment.",
@@ -2186,6 +2620,10 @@
    "format": "paper",
    "cost": "free",
    "duration": "2h",
+   "prerequisites": [
+    "math",
+    "dl"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "The paper that introduced the transformer.",
@@ -2206,6 +2644,9 @@
    "format": "paper",
    "cost": "free",
    "duration": "1.5h",
+   "prerequisites": [
+    "dl"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "The original RAG paper combining parametric and non-parametric memory.",
@@ -2226,6 +2667,9 @@
    "format": "paper",
    "cost": "free",
    "duration": "1h",
+   "prerequisites": [
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "The thought → action → observation loop at the heart of most agents.",
@@ -2246,6 +2690,10 @@
    "format": "docs",
    "cost": "free",
    "duration": "2h",
+   "prerequisites": [
+    "python",
+    "apiKey"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Knowledge-graph-based RAG for global questions over large corpora.",
@@ -2267,6 +2715,10 @@
    "format": "docs",
    "cost": "free",
    "duration": "2h",
+   "prerequisites": [
+    "python",
+    "gpu"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "PagedAttention, continuous batching, tensor parallelism, OpenAI-compatible server for production.",
@@ -2288,6 +2740,10 @@
    "format": "repo",
    "cost": "free",
    "duration": "2h",
+   "prerequisites": [
+    "python",
+    "gpu"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Fast serving framework with RadixAttention prefix caching and structured generation.",
@@ -2309,6 +2765,10 @@
    "format": "repo",
    "cost": "free",
    "duration": "self-paced",
+   "prerequisites": [
+    "pythonPro",
+    "gpu"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "NVIDIA's optimized inference library for maximum GPU performance.",
@@ -2329,6 +2789,11 @@
    "format": "docs",
    "cost": "free",
    "duration": "2h",
+   "prerequisites": [
+    "python",
+    "dl",
+    "gpu"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "LoRA, QLoRA, adapters: fine-tune billions of parameters on a single GPU.",
@@ -2349,6 +2814,11 @@
    "format": "docs",
    "cost": "free",
    "duration": "3h",
+   "prerequisites": [
+    "python",
+    "dl",
+    "gpu"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Post-training library for SFT, reward modeling, DPO and RL with verifiable rewards.",
@@ -2370,6 +2840,10 @@
    "format": "course",
    "cost": "free",
    "duration": "~30h",
+   "prerequisites": [
+    "python",
+    "dl"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Reinforcement learning from Q-learning to PPO — foundation for RLHF and reasoning models.",
@@ -2390,6 +2864,11 @@
    "format": "docs",
    "cost": "free",
    "duration": "~20h",
+   "prerequisites": [
+    "pythonPro",
+    "math",
+    "dl"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "OpenAI's educational resource on deep reinforcement learning.",
@@ -2413,6 +2892,10 @@
    "format": "book",
    "cost": "paid",
    "duration": "book",
+   "prerequisites": [
+    "llm",
+    "prod"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "The reference book on building applications with foundation models: evals, RAG, agents, fine-tuning, inference.",
@@ -2434,6 +2917,10 @@
    "format": "article",
    "cost": "free",
    "duration": "1h",
+   "prerequisites": [
+    "llm",
+    "prod"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Evals, RAG, fine-tuning, caching, guardrails, defensive UX, user feedback.",
@@ -2454,6 +2941,10 @@
    "format": "docs",
    "cost": "free",
    "duration": "2h",
+   "prerequisites": [
+    "python",
+    "prod"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Tracing, prompt management, evals and datasets; self-hostable.",
@@ -2474,6 +2965,10 @@
    "format": "docs",
    "cost": "free",
    "duration": "2h",
+   "prerequisites": [
+    "python",
+    "prod"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Open-source observability with OpenTelemetry tracing and LLM evals.",
@@ -2495,6 +2990,10 @@
    "format": "docs",
    "cost": "free",
    "duration": "1h",
+   "prerequisites": [
+    "python",
+    "agents"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "The benchmark for coding agents on real GitHub issues — study how harnesses are compared.",
@@ -2516,6 +3015,10 @@
    "format": "repo",
    "cost": "free",
    "duration": "2h",
+   "prerequisites": [
+    "docker",
+    "agents"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Read the source of a full agent harness: sandboxed runtime, tools, event stream, micro-agents.",
@@ -2537,6 +3040,10 @@
    "format": "repo",
    "cost": "free",
    "duration": "2h",
+   "prerequisites": [
+    "python",
+    "gpu"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Open MoE and reasoning models with detailed technical reports — great to study.",
@@ -2557,6 +3064,9 @@
    "format": "article",
    "cost": "free",
    "duration": "self-paced",
+   "prerequisites": [
+    "ml"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Interpretability, alignment and societal-impact research papers.",
@@ -2577,6 +3087,7 @@
    "format": "interactive",
    "cost": "free",
    "duration": "—",
+   "prerequisites": [],
    "alsoAvailableIn": [],
    "description": {
     "en": "Crowd-sourced head-to-head model rankings. Use with other evals, never alone.",
@@ -2598,6 +3109,7 @@
    "format": "docs",
    "cost": "freemium",
    "duration": "2h",
+   "prerequisites": [],
    "alsoAvailableIn": [],
    "description": {
     "en": "Open-source, self-hostable workflow automation with AI agent nodes, 400+ integrations, webhooks and schedules.",
@@ -2618,6 +3130,9 @@
    "format": "docs",
    "cost": "freemium",
    "duration": "1h",
+   "prerequisites": [
+    "account"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "No-code automations connecting thousands of apps, with AI steps, agents and MCP.",
@@ -2638,6 +3153,9 @@
    "format": "docs",
    "cost": "freemium",
    "duration": "1h",
+   "prerequisites": [
+    "account"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Drag-and-drop scenarios mixing app integrations and AI modules.",
@@ -2658,6 +3176,9 @@
    "format": "docs",
    "cost": "freemium",
    "duration": "self-paced",
+   "prerequisites": [
+    "account"
+   ],
    "alsoAvailableIn": [
     "fr",
     "de"
@@ -2681,6 +3202,10 @@
    "format": "docs",
    "cost": "freemium",
    "duration": "30 min",
+   "prerequisites": [
+    "web",
+    "apiKey"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Access hundreds of closed and open models through a single OpenAI-compatible API.",
@@ -2701,6 +3226,9 @@
    "format": "docs",
    "cost": "free",
    "duration": "1h",
+   "prerequisites": [
+    "python"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "The simplest embedded vector database for prototyping RAG.",
@@ -2722,6 +3250,10 @@
    "format": "docs",
    "cost": "freemium",
    "duration": "1h",
+   "prerequisites": [
+    "cli",
+    "apiKey"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Run a coding agent in CI: answer @mentions, review PRs, implement issues automatically.",
@@ -2743,6 +3275,10 @@
    "format": "docs",
    "cost": "free",
    "duration": "1h",
+   "prerequisites": [
+    "python",
+    "apiKey"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Open-source proxy for 100+ providers: unified API, fallbacks, budgets, rate limits, logging.",
@@ -2763,6 +3299,10 @@
    "format": "docs",
    "cost": "free",
    "duration": "2h",
+   "prerequisites": [
+    "python",
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Type-safe Python agent framework with structured outputs, tools, dependency injection and evals.",
@@ -2784,6 +3324,10 @@
    "format": "docs",
    "cost": "freemium",
    "duration": "2h",
+   "prerequisites": [
+    "python",
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Role-based multi-agent crews and event-driven flows for automating business processes.",
@@ -2805,6 +3349,10 @@
    "format": "docs",
    "cost": "free",
    "duration": "2h",
+   "prerequisites": [
+    "js",
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Build AI apps & agents in TypeScript: streaming UI, tool calling, structured outputs, any provider.",
@@ -2825,6 +3373,9 @@
    "format": "docs",
    "cost": "free",
    "duration": "2h",
+   "prerequisites": [
+    "python"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "High-performance open-source vector search engine with filtering and hybrid search.",
@@ -2845,6 +3396,9 @@
    "format": "repo",
    "cost": "free",
    "duration": "1h",
+   "prerequisites": [
+    "sql"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Keep embeddings next to your relational data — often all you need for RAG.",
@@ -2866,6 +3420,10 @@
    "format": "docs",
    "cost": "free",
    "duration": "2h",
+   "prerequisites": [
+    "cli",
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Test prompts, models and agents in CI; automated red-teaming for injections and jailbreaks.",
@@ -2887,6 +3445,10 @@
    "format": "docs",
    "cost": "free",
    "duration": "3h",
+   "prerequisites": [
+    "pythonPro",
+    "prod"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Durable execution for long-running agents and automations: retries, state, resumption after crashes.",
@@ -2907,6 +3469,10 @@
    "format": "docs",
    "cost": "free",
    "duration": "1h",
+   "prerequisites": [
+    "web",
+    "agents"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Open protocol for agents from different vendors to discover each other and collaborate (complements MCP).",
@@ -2928,6 +3494,10 @@
    "format": "repo",
    "cost": "free",
    "duration": "2h",
+   "prerequisites": [
+    "python",
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Programmable input/output/dialog rails for LLM apps and agents.",
@@ -2948,6 +3518,7 @@
    "format": "article",
    "cost": "free",
    "duration": "15 min",
+   "prerequisites": [],
    "alsoAvailableIn": [],
    "description": {
     "en": "Neutral overview of the role: origin at Palantir, responsibilities and how it spread to AI companies.",
@@ -2968,6 +3539,7 @@
    "format": "article",
    "cost": "free",
    "duration": "20 min",
+   "prerequisites": [],
    "alsoAvailableIn": [],
    "description": {
     "en": "Day-to-day work, required skills, career paths and how FDE differs from solutions and support engineering.",
@@ -2989,6 +3561,10 @@
    "format": "course",
    "cost": "free",
    "duration": "self-paced",
+   "prerequisites": [
+    "sql",
+    "account"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Free official training on the platform where the FDE model was born: data integration, ontology and AI workflows.",
@@ -3010,6 +3586,10 @@
    "format": "repo",
    "cost": "free",
    "duration": "self-paced",
+   "prerequisites": [
+    "python",
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Community-made open syllabus: FDE operating principles, data integration, agents with MCP and a capstone.",
@@ -3030,6 +3610,7 @@
    "format": "book",
    "cost": "paid",
    "duration": "book",
+   "prerequisites": [],
    "alsoAvailableIn": [],
    "description": {
     "en": "How to talk to customers and learn what they really need, even when everyone is being polite. A classic for FDEs.",
@@ -3050,6 +3631,7 @@
    "format": "course",
    "cost": "free",
    "duration": "~6h",
+   "prerequisites": [],
    "alsoAvailableIn": [],
    "description": {
     "en": "Write clear design docs, READMEs and customer-facing explanations. Short, free and practical.",
@@ -3071,6 +3653,7 @@
    "format": "course",
    "cost": "freemium",
    "duration": "~3h",
+   "prerequisites": [],
    "alsoAvailableIn": [],
    "description": {
     "en": "Andrew Ng on what GenAI can do for a business, how projects are scoped and how to talk about it with non-engineers.",
@@ -3091,6 +3674,9 @@
    "format": "repo",
    "cost": "free",
    "duration": "self-paced",
+   "prerequisites": [
+    "web"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Scalability, caching, queues, databases and trade-offs: the architecture vocabulary every FDE uses with customers.",
@@ -3112,6 +3698,10 @@
    "format": "docs",
    "cost": "free",
    "duration": "~6h",
+   "prerequisites": [
+    "python",
+    "web"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "The most popular way to wrap AI features in a clean Python API that enterprise systems can call.",
@@ -3133,6 +3723,9 @@
    "format": "docs",
    "cost": "free",
    "duration": "~3h",
+   "prerequisites": [
+    "cli"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Package any AI service so it runs the same on your laptop, the customer's servers and the cloud.",
@@ -3154,6 +3747,9 @@
    "format": "article",
    "cost": "free",
    "duration": "1h",
+   "prerequisites": [
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "When agents are worth it, how to design tools and instructions, guardrails and human intervention. Written for teams deploying at customers.",
@@ -3174,6 +3770,7 @@
    "format": "article",
    "cost": "free",
    "duration": "45 min",
+   "prerequisites": [],
    "alsoAvailableIn": [],
    "description": {
     "en": "Lessons from real enterprise deployments: start with evals, embed AI in products, unblock developers, measure impact.",
@@ -3196,6 +3793,10 @@
    "format": "course",
    "cost": "free",
    "duration": "~8h",
+   "prerequisites": [
+    "python",
+    "apiKey"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Official course with certificate: API basics, prompt evaluation, tool use, RAG, MCP and agent workflows.",
@@ -3217,6 +3818,10 @@
    "format": "course",
    "cost": "free",
    "duration": "~6h",
+   "prerequisites": [
+    "python",
+    "cloud"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Deploy Claude inside a customer's AWS account: the typical enterprise setup FDEs meet in the field.",
@@ -3238,6 +3843,10 @@
    "format": "course",
    "cost": "free",
    "duration": "~6h",
+   "prerequisites": [
+    "python",
+    "cloud"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "The same skills on Google Cloud: access, security and building applications in a customer's GCP project.",
@@ -3260,6 +3869,10 @@
    "format": "course",
    "cost": "freemium",
    "duration": "self-paced",
+   "prerequisites": [
+    "python",
+    "cloud"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Free learning paths (paid exam) on Azure AI Foundry, agents, RAG and responsible AI. Recognized by enterprise customers.",
@@ -3281,6 +3894,7 @@
    "format": "course",
    "cost": "freemium",
    "duration": "self-paced",
+   "prerequisites": [],
    "alsoAvailableIn": [],
    "description": {
     "en": "Entry certification on AI, GenAI and responsible AI on AWS, with free preparation material.",
@@ -3301,6 +3915,7 @@
    "format": "course",
    "cost": "freemium",
    "duration": "self-paced",
+   "prerequisites": [],
    "alsoAvailableIn": [],
    "description": {
     "en": "Business-level certification: GenAI strategy, use cases, agents and adoption in organizations.",
@@ -3323,6 +3938,10 @@
    "format": "repo",
    "cost": "free",
    "duration": "~10 weeks",
+   "prerequisites": [
+    "python",
+    "docker"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Free project-based course: build, evaluate and monitor a RAG application end to end.",
@@ -3343,6 +3962,11 @@
    "format": "repo",
    "cost": "free",
    "duration": "~9 weeks",
+   "prerequisites": [
+    "python",
+    "sql",
+    "docker"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Pipelines, warehouses, orchestration and streaming: customer data is where most FDE work starts.",
@@ -3364,6 +3988,10 @@
    "format": "course",
    "cost": "free",
    "duration": "self-paced",
+   "prerequisites": [
+    "python",
+    "ml"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Design, develop, deploy and iterate on production ML systems with software engineering best practices.",
@@ -3385,6 +4013,10 @@
    "format": "article",
    "cost": "free",
    "duration": "2h",
+   "prerequisites": [
+    "llm",
+    "prod"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Tactical, operational and strategic lessons from practitioners who shipped LLM products to real users.",
@@ -3406,6 +4038,10 @@
    "format": "repo",
    "cost": "free",
    "duration": "1h",
+   "prerequisites": [
+    "agents",
+    "prod"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Principles for reliable agents in production: own your prompts, control flow and context, and keep humans in the loop.",
@@ -3427,6 +4063,9 @@
    "format": "course",
    "cost": "paid",
    "duration": "4 weeks",
+   "prerequisites": [
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Live course by Hamel Husain and Shreya Shankar: error analysis, eval design and LLM-as-judge, the core of proving value to customers.",
@@ -3448,6 +4087,7 @@
    "format": "docs",
    "cost": "free",
    "duration": "2h",
+   "prerequisites": [],
    "alsoAvailableIn": [],
    "description": {
     "en": "The reference framework enterprises use to govern, map, measure and manage AI risks.",
@@ -3469,6 +4109,7 @@
    "format": "docs",
    "cost": "free",
    "duration": "1h",
+   "prerequisites": [],
    "alsoAvailableIn": [],
    "description": {
     "en": "Read the EU AI Act by article, with summaries: risk levels, obligations and timelines for AI systems in Europe.",
@@ -3490,6 +4131,10 @@
    "format": "course",
    "cost": "free",
    "duration": "~3h",
+   "prerequisites": [
+    "cli",
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Official course: how a coding agent works, context management, custom commands, MCP servers and GitHub integration.",
@@ -3511,6 +4156,10 @@
    "format": "course",
    "cost": "free",
    "duration": "~2h",
+   "prerequisites": [
+    "python",
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Build MCP servers and clients from scratch: tools, resources and prompts.",
@@ -3532,6 +4181,10 @@
    "format": "course",
    "cost": "free",
    "duration": "5 days",
+   "prerequisites": [
+    "python",
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Whitepapers and codelabs on agent architectures, tools, memory, evaluation and taking agents to production.",
@@ -3553,6 +4206,9 @@
    "format": "repo",
    "cost": "free",
    "duration": "~10h",
+   "prerequisites": [
+    "python"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Free curriculum on the Model Context Protocol with examples in several languages, from basics to security.",
@@ -3573,6 +4229,10 @@
    "format": "repo",
    "cost": "free",
    "duration": "~20h",
+   "prerequisites": [
+    "python",
+    "machine"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Free curriculum on running small language models on devices: optimization, deployment and real-world cases.",
@@ -3594,6 +4254,9 @@
    "format": "course",
    "cost": "free",
    "duration": "~1h",
+   "prerequisites": [
+    "python"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Find and use open models for text, audio and images, and share them as small demos.",
@@ -3614,6 +4277,10 @@
    "format": "course",
    "cost": "free",
    "duration": "~1h",
+   "prerequisites": [
+    "python",
+    "dl"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Understand how models are compressed to 8 and 4 bits, and what it costs in quality.",
@@ -3635,6 +4302,10 @@
    "format": "course",
    "cost": "free",
    "duration": "~1h",
+   "prerequisites": [
+    "python",
+    "dl"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "How production servers handle many users: KV caching, batching, quantization and LoRA serving.",
@@ -3656,6 +4327,10 @@
    "format": "course",
    "cost": "free",
    "duration": "~2h",
+   "prerequisites": [
+    "python",
+    "agents"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Trace, evaluate and improve each step of an agent: routing, tool calls and final answers.",
@@ -3678,6 +4353,10 @@
    "format": "repo",
    "cost": "free",
    "duration": "self-paced",
+   "prerequisites": [
+    "python",
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Community notebooks for practical tasks with open models: RAG, agents, evaluation, fine-tuning.",
@@ -3699,6 +4378,10 @@
    "format": "docs",
    "cost": "free",
    "duration": "3h",
+   "prerequisites": [
+    "python",
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Declare what your LLM pipeline should do and let optimizers tune prompts and examples against your metric.",
@@ -3720,6 +4403,9 @@
    "format": "article",
    "cost": "free",
    "duration": "1h",
+   "prerequisites": [
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "Why demos are easy and production is hard: ambiguity, cost, latency, composability and choosing use cases.",
@@ -3741,6 +4427,9 @@
    "format": "article",
    "cost": "free",
    "duration": "2h",
+   "prerequisites": [
+    "llm"
+   ],
    "alsoAvailableIn": [],
    "description": {
     "en": "The clearest ongoing explanation of prompt injection and why it matters even more for agents with tools.",

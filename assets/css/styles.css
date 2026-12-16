@@ -203,7 +203,7 @@ select option { background: var(--bg-2); color: var(--text); }
 .course { display: flex; flex-direction: column; border-radius: var(--radius); background: var(--surface); border: 1px solid var(--border); overflow: hidden; transition: transform .2s, border-color .2s, box-shadow .2s; }
 .course:hover { transform: translateY(-3px); border-color: var(--border-strong); box-shadow: var(--shadow); }
 .course.is-done { opacity: .72; }
-.thumb { position: relative; height: 110px; display: flex; align-items: center; justify-content: space-between; padding: 14px 16px; color: #fff; overflow: hidden; }
+.thumb { background: linear-gradient(135deg, var(--accent), color-mix(in srgb, var(--accent) 55%, #0b1026)); position: relative; height: 110px; display: flex; align-items: center; justify-content: space-between; padding: 14px 16px; color: #fff; overflow: hidden; }
 .thumb::after { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 85% 20%, rgba(255,255,255,.28), transparent 45%), repeating-linear-gradient(135deg, rgba(255,255,255,.05) 0 2px, transparent 2px 12px); pointer-events: none; }
 .thumb .t-icon { font-size: 2.6rem; filter: drop-shadow(0 4px 10px rgba(0,0,0,.3)); z-index: 1; }
 .thumb .t-meta { z-index: 1; text-align: right; font-size: .76rem; font-weight: 600; text-shadow: 0 1px 3px rgba(0,0,0,.4); }
@@ -212,8 +212,11 @@ select option { background: var(--bg-2); color: var(--text); }
 .course-body h3 { font-size: 1.02rem; margin: 0; }
 .course-body h3 a { color: var(--text); }
 .course-body p { color: var(--muted); font-size: .88rem; margin: 0; flex: 1; }
+.req { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; font-size: .78rem; color: var(--muted); }
+.req b { color: var(--text); font-weight: 600; margin-right: 2px; }
+.req span { padding: 2px 8px; border-radius: 6px; background: color-mix(in srgb, var(--accent) 10%, var(--surface-2)); border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent); }
 .prov { display: flex; align-items: center; gap: 8px; font-size: .82rem; color: var(--muted); }
-.mono-badge { display: inline-grid; place-items: center; min-width: 24px; height: 24px; padding: 0 5px; border-radius: 7px; color: #fff; font-size: .68rem; font-weight: 800; letter-spacing: -.02em; }
+.mono-badge { display: inline-grid; place-items: center; min-width: 24px; height: 24px; padding: 0 5px; border-radius: 7px; color: #fff; background: var(--accent); font-size: .68rem; font-weight: 800; letter-spacing: -.02em; }
 .badges { display: flex; flex-wrap: wrap; gap: 6px; }
 .course-foot { display: flex; align-items: center; gap: 6px; padding: 10px 16px 14px; border-top: 1px dashed var(--border); }
 .course-foot .open { margin-right: auto; font-weight: 600; font-size: .9rem; }
@@ -226,7 +229,7 @@ select option { background: var(--bg-2); color: var(--text); }
 .provider-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; }
 .prov-card { text-align: left; padding: 16px; border-radius: var(--radius-sm); border: 1px solid var(--border); background: var(--surface); cursor: pointer; display: flex; gap: 12px; align-items: center; transition: all .15s; }
 .prov-card:hover { border-color: var(--border-strong); transform: translateY(-2px); }
-.prov-card.on { border-color: var(--pc); box-shadow: 0 0 0 1px var(--pc) inset; }
+.prov-card.on { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; }
 .prov-card .mono-badge { width: 42px; height: 42px; font-size: .9rem; border-radius: 12px; }
 .prov-card b { display: block; }
 .prov-card small { color: var(--muted); }
@@ -269,6 +272,7 @@ select option { background: var(--bg-2); color: var(--text); }
 .sub-lead { color: var(--muted); max-width: 760px; margin-top: -6px; }
 .stack-layout { display: grid; grid-template-columns: 1fr 72px; gap: 10px; }
 .stack { display: grid; gap: 8px; }
+.layer, .stack-ops button, .stack-detail { --lc: var(--accent); }
 .layer { display: flex; align-items: center; gap: 12px; width: 100%; text-align: left; padding: 13px 16px; border-radius: 12px; border: 1px solid var(--border); background: linear-gradient(90deg, color-mix(in srgb, var(--lc) 22%, var(--surface)), var(--surface) 70%); cursor: pointer; transition: transform .15s, border-color .15s; }
 .layer:hover { transform: translateX(4px); border-color: var(--lc); }
 .layer.on { border-color: var(--lc); box-shadow: 0 0 0 1px var(--lc) inset, 0 8px 24px -12px var(--lc); }

@@ -28,6 +28,7 @@
     Object.entries(d.topics || {}).forEach(([k, v]) => D.topics[k] && put(D.topics[k], "label", v));
     Object.entries(d.levels || {}).forEach(([k, v]) => { if (D.levels[k] && v) { put(D.levels[k], "label", v[0]); put(D.levels[k], "desc", v[1]); } });
     Object.entries(d.formats || {}).forEach(([k, v]) => D.formats[k] && put(D.formats[k], "label", v));
+    Object.entries(d.reqs || {}).forEach(([k, v]) => D.reqs[k] && put(D.reqs[k], "label", v));
     Object.entries(d.providers || {}).forEach(([k, v]) => D.providers[k] && put(D.providers[k], "blurb", v));
     Object.entries(d.providerNames || {}).forEach(([k, v]) => D.providers[k] && put(D.providers[k], "name", v));
     const dur = d.dur || {}, durKeys = Object.keys(dur).sort((a, b) => b.length - a.length);
@@ -74,7 +75,7 @@
   let toastT;
   const toast = (msg) => { const el = $("#toast"); el.textContent = msg; el.classList.add("show"); clearTimeout(toastT); toastT = setTimeout(() => el.classList.remove("show"), 2200); };
 
-  const monoBadge = (pk) => { const p = D.providers[pk]; return `<span class="mono-badge" style="background:${p.color}" aria-hidden="true">${esc(p.mono)}</span>`; };
+  const monoBadge = (pk) => { const p = D.providers[pk]; return `<span class="mono-badge" aria-hidden="true">${esc(p.mono)}</span>`; };
   const lvBadge = (lv) => `<span class="badge lv-${lv}">${D.levels[lv].icon} ${esc(D.levels[lv].label)}</span>`;
   const costLabel = (c) => t("cost." + c);
   const inLang = (c) => I18N.lang !== "en" && c.langs && c.langs.includes(I18N.lang);
@@ -176,16 +177,15 @@
     if (F.status === "done" && !done.has(c.id)) return false;
     if (F.status === "todo" && done.has(c.id)) return false;
     if (F.q) {
-      const hay = [c.title, c.desc, D.providers[c.provider].name, ...c.topics.map((tp) => D.topics[tp].label), D.levels[c.level].label, c.level, D.formats[c.format].label].join(" ").toLowerCase();
+      const hay = [c.title, c.desc, D.providers[c.provider].name, ...c.topics.map((tp) => D.topics[tp].label), D.levels[c.level].label, c.level, D.formats[c.format].label, ...c.req.map((r) => D.reqs[r].label)].join(" ").toLowerCase();
       if (!F.q.split(/\s+/).every((w) => hay.includes(w))) return false;
     }
     return true;
   }
   function courseCard(c) {
     const tp = D.topics[c.topics[0]], f = D.formats[c.format];
-    const t2 = D.topics[c.topics[1]] || tp;
     return `<article class="course ${done.has(c.id) ? "is-done" : ""}" id="course-${c.id}" data-id="${c.id}" data-level="${c.level}" data-topics="${c.topics.join(" ")}" data-provider="${c.provider}">
-      <div class="thumb" style="background:linear-gradient(135deg, ${tp.color}, ${t2.color === tp.color ? D.providers[c.provider].color : t2.color})">
+      <div class="thumb">
         <span class="t-icon" aria-hidden="true">${tp.icon}</span>
         <span class="t-meta"><span class="fmt">${f.icon} ${esc(f.label)}</span><br>⏱ ${esc(c.duration)}</span>
       </div>
@@ -193,6 +193,7 @@
         <div class="prov">${monoBadge(c.provider)} ${esc(D.providers[c.provider].name)}</div>
         <h3><a href="${c.url}" target="_blank" rel="noopener">${esc(c.title)}</a></h3>
         <p>${esc(c.desc)}</p>
+        <div class="req"><b>${esc(t("card.req"))}</b> ${c.req.length ? c.req.map((r) => `<span>${D.reqs[r].icon} ${esc(D.reqs[r].label)}</span>`).join("") : `<span>✅ ${esc(t("card.reqNone"))}</span>`}</div>
         <div class="badges">${lvBadge(c.level)}${langBadge(c)}<span class="badge ${c.cost === "free" ? "free" : c.cost === "paid" ? "paid" : ""}">${esc(costLabel(c.cost))}</span>${c.topics.map((x) => `<span class="badge">${D.topics[x].icon} ${esc(D.topics[x].label)}</span>`).join("")}</div>
       </div>
       <div class="course-foot">
@@ -264,7 +265,7 @@
   function renderProviders() {
     $("#providerGrid").innerHTML = Object.entries(D.providers).map(([k, p]) => {
       const n = D.courses.filter((c) => c.provider === k).length;
-      return `<button class="prov-card ${provSel === k ? "on" : ""}" data-prov="${k}" style="--pc:${p.color}" aria-expanded="${provSel === k}">${monoBadge(k)}<span><b>${esc(p.name)}</b><small>${esc(t(n > 1 ? "prov.many" : "prov.one", { n }))}</small></span></button>`;
+      return `<button class="prov-card ${provSel === k ? "on" : ""}" data-prov="${k}" aria-expanded="${provSel === k}">${monoBadge(k)}<span><b>${esc(p.name)}</b><small>${esc(t(n > 1 ? "prov.many" : "prov.one", { n }))}</small></span></button>`;
     }).join("");
   }
   function renderProviderDetail() {
@@ -307,13 +308,12 @@
   let stackId = "agents";
   function renderStack() {
     const n = C.stack.length;
-    $("#stackLayers").innerHTML = C.stack.map((l, i) => `<button class="layer ${l.id === stackId ? "on" : ""}" role="tab" aria-selected="${l.id === stackId}" data-layer="${l.id}" style="--lc:${l.color}">
+    $("#stackLayers").innerHTML = C.stack.map((l, i) => `<button class="layer ${l.id === stackId ? "on" : ""}" role="tab" aria-selected="${l.id === stackId}" data-layer="${l.id}">
       <span class="lnum">L${n - i}</span><span class="li" aria-hidden="true">${l.icon}</span><b>${esc(l.t)}</b><small>${l.concepts.slice(0, 3).map(esc).join(" · ")}</small></button>`).join("");
     const o = C.stackOps;
-    $("#stackOps").innerHTML = `<button class="${stackId === o.id ? "on" : ""}" data-layer="${o.id}" style="--lc:${o.color}" aria-pressed="${stackId === o.id}">${o.icon} ${esc(o.t)}</button>`;
+    $("#stackOps").innerHTML = `<button class="${stackId === o.id ? "on" : ""}" data-layer="${o.id}" aria-pressed="${stackId === o.id}">${o.icon} ${esc(o.t)}</button>`;
     const l = stackId === o.id ? o : C.stack.find((x) => x.id === stackId);
     const box = $("#stackDetail");
-    box.style.setProperty("--lc", l.color);
     box.innerHTML = `<h3><span aria-hidden="true">${l.icon}</span> ${esc(l.t)}</h3><p style="color:var(--muted);margin:0">${esc(l.d)}</p>
       <div class="sd-cols">
         <div><h4>${esc(t("stack.concepts"))}</h4><div class="chip-row">${l.concepts.map((c) => `<span class="badge">${esc(c)}</span>`).join("")}</div></div>

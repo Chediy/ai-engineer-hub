@@ -18,6 +18,8 @@ function run(files) {
 
 const src = run(["assets/js/data.js", "assets/js/quiz-data.js", "assets/js/content.js", "assets/i18n/en/ui.js"]);
 const D = src.win.AI_DATA, C = src.win.AI_CONTENT, BANK = src.win.QUIZ_BANK, EN = src.packs.en.ui;
+const badReq = D.courses.filter((c) => !Array.isArray(D.reqMap[c.id]) || D.reqMap[c.id].some((r) => !D.reqs[r])).map((c) => c.id);
+if (badReq.length) { console.log("✗ prerequisites missing or unknown in data.js REQ for: " + badReq.join(", ")); process.exitCode = 1; }
 const html = read("index.html");
 const staticKeys = new Set([...html.matchAll(/data-i18n="([^"]+)"/g)].map((m) => m[1]));
 [...html.matchAll(/data-i18n-attr="([^"]+)"/g)].forEach((m) => m[1].split(";").forEach((p) => { const k = (p.split("=")[1] || "").trim(); if (k) staticKeys.add(k); }));
@@ -47,6 +49,8 @@ for (const lang of LANGS) {
   keysOf(D.topics).forEach((k) => str((d.topics || {})[k]) || miss(`data.topics.${k}`));
   keysOf(D.levels).forEach((k) => { const v = (d.levels || {})[k]; arr(v, 2, `data.levels.${k}`); });
   keysOf(D.formats).forEach((k) => str((d.formats || {})[k]) || miss(`data.formats.${k}`));
+  keysOf(D.reqs).forEach((k) => str((d.reqs || {})[k]) || miss(`data.reqs.${k}`));
+  extra(d.reqs, keysOf(D.reqs), "data.reqs");
   keysOf(D.providers).forEach((k) => str((d.providers || {})[k]) || miss(`data.providers.${k}`));
   D.courses.forEach((c) => str((d.courses || {})[c.id]) || miss(`data.courses.${c.id}`));
   extra(d.courses, D.courses.map((c) => c.id), "data.courses");
@@ -57,7 +61,7 @@ for (const lang of LANGS) {
   pairs(d.localConcepts, D.localConcepts, 'data.localConcepts');
   const fd = d.fde || {};
   pairs(fd.roles, D.fde.roles, 'data.fde.roles'); pairs(fd.pillars, D.fde.pillars, 'data.fde.pillars'); pairs(fd.path, D.fde.path, 'data.fde.path');
-  extra(d, ['topics', 'levels', 'formats', 'providerNames', 'providers', 'dur', 'courses', 'roadmap', 'openModels', 'localConcepts', 'fde', 'hardwareTiers', 'futureReasons', 'updates', 'trends'], 'data');
+  extra(d, ['topics', 'levels', 'formats', 'reqs', 'providerNames', 'providers', 'dur', 'courses', 'roadmap', 'openModels', 'localConcepts', 'fde', 'hardwareTiers', 'futureReasons', 'updates', 'trends'], 'data');
   if (arr(d.hardwareTiers, D.hardwareTiers.length, "data.hardwareTiers")) d.hardwareTiers.forEach((v, i) => arr(v, 5, `data.hardwareTiers[${i}]`));
   arr(d.futureReasons, D.futureReasons.length, "data.futureReasons");
   if (arr(d.updates, D.updates.length, "data.updates")) D.updates.forEach((g, i) => d.updates[i] && arr(d.updates[i][1], g.items.length, `data.updates[${i}] items`));

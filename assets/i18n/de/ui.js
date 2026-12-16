@@ -45,7 +45,7 @@ I18N.add("de", { ui: {
   "concept.diagram": "Prozessdiagramm", "concept.seeAll": "Alle Ressourcen zu „{topic}“ ansehen →",
   "f.allLevels": "Alle Niveaus", "f.allTopics": "Alle Themen", "f.allOpt": "Alle", "f.count": "{n} von {total} Ressourcen",
   "f.empty": "Keine Ressourcen entsprechen diesen Filtern.", "f.resetBtn": "Filter zurücksetzen",
-  "card.open": "Öffnen ↗", "card.save": "Für später merken", "card.done": "✓ Erledigt", "card.doneTitle": "Als erledigt markieren", "card.inLang": "Auch auf Deutsch verfügbar",
+  "card.open": "Öffnen ↗", "card.save": "Für später merken", "card.done": "✓ Erledigt", "card.doneTitle": "Als erledigt markieren", "card.inLang": "Auch auf Deutsch verfügbar", "card.req": "Voraussetzungen:", "card.reqNone": "Keine, für alle zugänglich",
   "cost.free": "Kostenlos", "cost.freemium": "Gratis-Stufe / Audit", "cost.paid": "Kostenpflichtig",
   "toast.done": "Als erledigt markiert ✓", "toast.undone": "Markierung entfernt", "toast.saved": "Gemerkt ★", "toast.unsaved": "Aus „Gemerkt“ entfernt", "toast.reset": "Fortschritt zurückgesetzt",
   "prov.one": "{n} Ressource", "prov.many": "{n} Ressourcen", "prov.official": "Offizielle Lernseite ↗", "prov.none": "— noch keine aufgeführt",

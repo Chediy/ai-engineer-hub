@@ -11,6 +11,7 @@ I18N.add("fr", { data: {
     professional: ["Professionnel", "Systèmes en production : harness & context engineering, serving à grande échelle, entraînement, sécurité."]
   },
   formats: { course: "Cours", docs: "Docs", video: "Vidéo", repo: "Dépôt", article: "Article", book: "Livre", paper: "Publication", interactive: "Interactif" },
+  reqs: { python: "Bases de Python", pythonPro: "Bonne maîtrise de Python", math: "Bases d'algèbre linéaire et d'analyse", ml: "Bases du machine learning", dl: "Bases du deep learning (PyTorch)", llm: "Bases des LLM et du prompting", agents: "Fondamentaux des agents", web: "Bases du web et des API (HTTP, JSON)", js: "JavaScript / TypeScript", sql: "Bases de SQL et des données", cli: "Ligne de commande et Git", docker: "Bases de Docker", prod: "Expérience de mise en production", apiKey: "Clé d'API de modèle ou abonnement payant", cloud: "Compte cloud (AWS, Azure ou GCP)", account: "Inscription gratuite", machine: "Ordinateur avec 16 Go de RAM", mac: "Mac avec puce Apple", gpu: "GPU (local ou cloud)" },
   providerNames: { academia: "Universités", community: "Communauté & indépendants", policy: "Normes & régulateurs" },
   providers: {
     anthropic: "Créateurs de Claude. Anthropic Academy, tutoriels de prompt engineering, docs de Claude & Claude Code, MCP et d'excellents articles d'ingénierie sur les agents et le context engineering.",

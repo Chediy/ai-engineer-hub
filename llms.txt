@@ -19,7 +19,7 @@ The site only links to external resources; it hosts no course content. Original 
 ## Machine-readable data
 
 - [Full catalog in Markdown](https://chediy.github.io/ai-engineer-hub/llms-full.txt): every resource with description, plus the roadmap, the FDE path and the key concepts
-- [All courses as JSON](https://chediy.github.io/ai-engineer-hub/api/courses.json): id, title, url, provider, level, topics, format, cost, duration, descriptions in EN/FR/DE
+- [All courses as JSON](https://chediy.github.io/ai-engineer-hub/api/courses.json): id, title, url, provider, level, topics, format, cost, duration, prerequisites, descriptions in EN/FR/DE
 - [Learning paths as JSON](https://chediy.github.io/ai-engineer-hub/api/paths.json): the 3-stage roadmap and the 8-step FDE path, with linked resources
 
 ## Site sections

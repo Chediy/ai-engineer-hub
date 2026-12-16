@@ -33,7 +33,8 @@ const LEVELS = ["beginner", "intermediate", "professional"];
 const link = (q) => SITE + q;
 const courseLink = (id) => link(`?course=${encodeURIComponent(id)}#courses`);
 const prov = (c) => D.providers[c.provider].name;
-const meta = (c) => [prov(c), D.levels[c.level].label, c.topics.map((t) => D.topics[t].label).join(", "), D.formats[c.format].label, c.cost, c.duration].join(" · ");
+const reqText = (c) => c.req.length ? c.req.map((r) => D.reqs[r].label).join(", ") : "none";
+const meta = (c) => [prov(c), D.levels[c.level].label, c.topics.map((t) => D.topics[t].label).join(", "), D.formats[c.format].label, c.cost, c.duration, "prerequisites: " + reqText(c)].join(" · ");
 const resLine = (id) => { const c = byId[id]; return c ? `[${c.title}](${c.url})` : id; };
 
 /* ---------------- JSON ---------------- */
@@ -46,10 +47,11 @@ const coursesJson = {
   levels: Object.fromEntries(LEVELS.map((l) => [l, { label: D.levels[l].label, description: D.levels[l].desc }])),
   topics: Object.fromEntries(Object.entries(D.topics).map(([k, t]) => [k, t.label])),
   formats: Object.fromEntries(Object.entries(D.formats).map(([k, f]) => [k, f.label])),
+  prerequisites: Object.fromEntries(Object.entries(D.reqs).map(([k, r]) => [k, { en: r.label, fr: ((TR.fr.data || {}).reqs || {})[k] || null, de: ((TR.de.data || {}).reqs || {})[k] || null }])),
   providers: Object.fromEntries(Object.entries(D.providers).map(([k, p]) => [k, { name: p.name, site: p.site, description: p.blurb }])),
   courses: D.courses.map((c) => ({
     id: c.id, title: c.title, url: c.url, provider: c.provider, level: c.level, topics: c.topics, format: c.format,
-    cost: c.cost, duration: c.duration, alsoAvailableIn: c.langs,
+    cost: c.cost, duration: c.duration, prerequisites: c.req, alsoAvailableIn: c.langs,
     description: { en: c.desc, fr: ((TR.fr.data || {}).courses || {})[c.id] || null, de: ((TR.de.data || {}).courses || {})[c.id] || null },
     page: courseLink(c.id)
   }))
@@ -90,7 +92,7 @@ const usage = `## How to use this site (for agents)
 const files = `## Machine-readable data
 
 - [Full catalog in Markdown](${SITE}llms-full.txt): every resource with description, plus the roadmap, the FDE path and the key concepts
-- [All courses as JSON](${SITE}api/courses.json): id, title, url, provider, level, topics, format, cost, duration, descriptions in EN/FR/DE
+- [All courses as JSON](${SITE}api/courses.json): id, title, url, provider, level, topics, format, cost, duration, prerequisites, descriptions in EN/FR/DE
 - [Learning paths as JSON](${SITE}api/paths.json): the 3-stage roadmap and the 8-step FDE path, with linked resources`;
 
 const sections = `## Site sections
@@ -145,7 +147,7 @@ const ld = {
     { "@type": "WebSite", "@id": SITE + "#site", name: "AI Engineer Hub", url: SITE, inLanguage: ["en", "fr", "de"], description: "A curated gateway to learn AI engineering: courses by level and provider, concepts, open & local models, FDE track and an adaptive quiz." },
     { "@type": "ItemList", name: "AI engineering courses", numberOfItems: D.courses.length, itemListElement: D.courses.map((c, i) => ({
       "@type": "ListItem", position: i + 1,
-      item: { "@type": "Course", name: c.title, url: c.url, description: c.desc, provider: { "@type": "Organization", name: prov(c) }, educationalLevel: D.levels[c.level].label, isAccessibleForFree: c.cost !== "paid", about: c.topics.map((t) => D.topics[t].label) }
+      item: { "@type": "Course", name: c.title, url: c.url, description: c.desc, provider: { "@type": "Organization", name: prov(c) }, educationalLevel: D.levels[c.level].label, isAccessibleForFree: c.cost !== "paid", about: c.topics.map((t) => D.topics[t].label), coursePrerequisites: c.req.length ? c.req.map((r) => D.reqs[r].label) : "None" }
     })) }
   ]
 };
