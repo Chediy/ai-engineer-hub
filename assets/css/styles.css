@@ -215,6 +215,10 @@ select option { background: var(--bg-2); color: var(--text); }
 .req { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; font-size: .78rem; color: var(--muted); }
 .req b { color: var(--text); font-weight: 600; margin-right: 2px; }
 .req span { padding: 2px 8px; border-radius: 6px; background: color-mix(in srgb, var(--accent) 10%, var(--surface-2)); border: 1px solid color-mix(in srgb, var(--accent) 25%, transparent); }
+.more-courses { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 10px 12px; margin-top: 22px; }
+.more-courses:empty { display: none; }
+.more-courses .fine { flex-basis: 100%; text-align: center; margin: 0; }
+@media (max-width: 600px) { .more-courses .btn { flex: 1 1 100%; } }
 .prov { display: flex; align-items: center; gap: 8px; font-size: .82rem; color: var(--muted); }
 .mono-badge { display: inline-grid; place-items: center; min-width: 24px; height: 24px; padding: 0 5px; border-radius: 7px; color: #fff; background: var(--accent); font-size: .68rem; font-weight: 800; letter-spacing: -.02em; }
 .badges { display: flex; flex-wrap: wrap; gap: 6px; }

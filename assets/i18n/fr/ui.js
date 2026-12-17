@@ -45,6 +45,7 @@ I18N.add("fr", { ui: {
   "concept.diagram": "Schéma du processus", "concept.seeAll": "Voir toutes les ressources « {topic} » →",
   "f.allLevels": "Tous les niveaux", "f.allTopics": "Tous les thèmes", "f.allOpt": "Tous", "f.count": "{n} ressources sur {total}",
   "f.empty": "Aucune ressource ne correspond à ces filtres.", "f.resetBtn": "Réinitialiser les filtres",
+  "list.more": "Afficher {n} de plus", "list.all": "Tout afficher ({n})", "list.shown": "{n} sur {total} affichés",
   "card.open": "Ouvrir ↗", "card.save": "Enregistrer pour plus tard", "card.done": "✓ Terminé", "card.doneTitle": "Marquer comme terminé", "card.inLang": "Disponible en français", "card.req": "Prérequis :", "card.reqNone": "Aucun, accessible à tous",
   "cost.free": "Gratuit", "cost.freemium": "Offre gratuite / audit", "cost.paid": "Payant",
   "toast.done": "Marqué comme terminé ✓", "toast.undone": "Marque retirée", "toast.saved": "Enregistré ★", "toast.unsaved": "Retiré des enregistrements", "toast.reset": "Progression réinitialisée",

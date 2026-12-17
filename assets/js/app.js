@@ -227,18 +227,36 @@
   function focusCourse(id) { // ?course=<id>: make sure the card is listed, then scroll to it and highlight it
     if (!courseById[id]) return;
     if (!D.courses.filter(matches).some((c) => c.id === id)) { resetFilters(); renderFilters(); renderCourses(); }
+    const idx = lastList.findIndex((c) => c.id === id);
+    if (idx >= shown) { shown = Math.ceil((idx + 1) / PAGE) * PAGE; renderCourses(); }
     const el = $("#course-" + CSS.escape(id)); if (!el) return;
     el.scrollIntoView({ block: "center", behavior: "instant" }); el.classList.add("flash"); el.setAttribute("tabindex", "-1"); el.focus({ preventScroll: true });
     setTimeout(() => el.classList.remove("flash"), 2500);
   }
 
+  /* The list shows one page of cards at a time; "Show more" adds the next page. Any filter change starts again from the first page. */
+  const PAGE = 12;
+  let shown = PAGE, lastSig = "", lastList = [];
   function renderCourses() {
     syncUrl();
+    const sig = JSON.stringify(F);
+    if (sig !== lastSig) { lastSig = sig; shown = PAGE; }
     const lvOrder = { beginner: 0, intermediate: 1, professional: 2 };
-    const list = D.courses.filter(matches).sort((a, b) => lvOrder[a.level] - lvOrder[b.level] || (inLang(b) - inLang(a)));
+    const list = lastList = D.courses.filter(matches).sort((a, b) => lvOrder[a.level] - lvOrder[b.level] || (inLang(b) - inLang(a)));
     $("#resultCount").textContent = t("f.count", { n: list.length, total: D.courses.length });
-    $("#courseGrid").innerHTML = list.length ? list.map(courseCard).join("") : `<div class="empty">${esc(t("f.empty"))} <button class="btn small ghost" data-reset>${esc(t("f.resetBtn"))}</button></div>`;
+    $("#courseGrid").innerHTML = list.length ? list.slice(0, shown).map(courseCard).join("") : `<div class="empty">${esc(t("f.empty"))} <button class="btn small ghost" data-reset>${esc(t("f.resetBtn"))}</button></div>`;
+    const left = list.length - shown;
+    $("#moreCourses").innerHTML = left > 0 ? `<button class="btn" data-more>${esc(t("list.more", { n: Math.min(PAGE, left) }))}</button><button class="btn ghost" data-more-all>${esc(t("list.all", { n: list.length }))}</button><span class="fine">${esc(t("list.shown", { n: shown, total: list.length }))}</span>` : "";
   }
+  $("#moreCourses").addEventListener("click", (e) => {
+    const all = e.target.closest("[data-more-all]"), more = e.target.closest("[data-more]");
+    if (!all && !more) return;
+    const first = shown;
+    shown = all ? lastList.length : shown + PAGE;
+    renderCourses();
+    const next = $("#courseGrid .course")[first]; // keep keyboard users at the first new card
+    if (next) { next.setAttribute("tabindex", "-1"); next.focus({ preventScroll: true }); }
+  });
   function toggle(id, act) {
     const set = act === "done" ? done : saved;
     set.has(id) ? set.delete(id) : set.add(id);

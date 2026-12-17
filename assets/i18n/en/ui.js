@@ -7,6 +7,7 @@ I18N.add("en", { ui: {
   "concept.diagram": "Process diagram", "concept.start": "Where to start", "concept.startSub": "Hand-picked courses for each level. Practice lives in the courses.", "concept.seeAll": "See all {topic} resources →",
   "f.allLevels": "All levels", "f.allTopics": "All topics", "f.allOpt": "All", "f.count": "{n} of {total} resources",
   "f.empty": "No resources match these filters.", "f.resetBtn": "Reset filters",
+  "list.more": "Show {n} more", "list.all": "Show all {n}", "list.shown": "{n} of {total} shown",
   "card.open": "Open ↗", "card.save": "Save for later", "card.done": "✓ Done", "card.doneTitle": "Mark as done", "card.inLang": "Available in your language", "card.req": "Prerequisites:", "card.reqNone": "None, open to anyone",
   "cost.free": "Free", "cost.freemium": "Free tier / audit", "cost.paid": "Paid",
   "toast.done": "Marked as done ✓", "toast.undone": "Unmarked", "toast.saved": "Saved ★", "toast.unsaved": "Removed from saved", "toast.reset": "Progress reset",
