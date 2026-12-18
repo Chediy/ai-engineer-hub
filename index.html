@@ -50,6 +50,7 @@
         <a href="#fde" data-i18n="nav.fde">FDE</a>
         <a href="#quiz" data-i18n="nav.quiz">Quiz</a>
         <a href="#updates" data-i18n="nav.updates">Stay updated</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
       </nav>
       <div class="nav-actions">
         <label class="lang-wrap"><span class="sr-only" data-i18n="a.lang">Language</span>
@@ -435,6 +436,41 @@
       <div class="trend-grid" id="trendGrid"></div>
       <div class="update-grid" id="updateGrid"></div>
     </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact" class="section container">
+      <div class="section-head">
+        <span class="eyebrow" data-i18n="s10.eyebrow">10 · Contact</span>
+        <h2 data-i18n="s10.title">Help keep the hub accurate</h2>
+        <p data-i18n="s10.lead">Found a broken link or a mistake, or know a course worth adding? Send a message: it goes straight to the maintainer's inbox.</p>
+      </div>
+      <form class="card contact-form" id="contactForm" novalidate>
+        <div class="cf-grid">
+          <label class="cf-field"><span data-i18n="cf.type">What is it about?</span>
+            <select id="cfType" name="type">
+              <option value="broken" data-i18n="cf.tBroken">A link doesn't work</option>
+              <option value="fix" data-i18n="cf.tFix">Correct some information</option>
+              <option value="suggest" data-i18n="cf.tSuggest">Suggest a course or resource</option>
+              <option value="other" data-i18n="cf.tOther">Something else</option>
+            </select></label>
+          <label class="cf-field"><span data-i18n="cf.course">Related course (optional)</span>
+            <input id="cfCourse" name="course" list="cfCourses" autocomplete="off" maxlength="200"></label>
+          <label class="cf-field cf-wide"><span data-i18n="cf.url">Link (optional)</span>
+            <input id="cfUrl" name="url" type="url" inputmode="url" placeholder="https://…" maxlength="500"></label>
+          <label class="cf-field cf-wide"><span data-i18n="cf.msg">Your message</span>
+            <textarea id="cfMsg" name="message" rows="5" required minlength="10" maxlength="3000" data-i18n-attr="placeholder=cf.msgPh" placeholder="What is wrong, or what should we add?"></textarea></label>
+          <label class="cf-field"><span data-i18n="cf.name">Name (optional)</span>
+            <input id="cfName" name="name" autocomplete="name" maxlength="100"></label>
+          <label class="cf-field"><span data-i18n="cf.email">Email (optional, for a reply)</span>
+            <input id="cfEmail" name="email" type="email" autocomplete="email" maxlength="200"></label>
+        </div>
+        <input type="checkbox" name="botcheck" class="hp" id="cfBot" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <datalist id="cfCourses"></datalist>
+        <p class="fine" data-i18n="cf.privacy">Messages are delivered by email through the Web3Forms service. Only what you type is sent; leave name and email empty to stay anonymous.</p>
+        <div class="cf-actions"><button class="btn primary" type="submit" id="cfSend" data-i18n="cf.send">Send message</button><span class="cf-status" id="cfStatus" role="status" aria-live="polite"></span></div>
+      </form>
+      <p class="fine nojs-only" data-i18n="cf.nojs">The contact form needs JavaScript.</p>
+    </section>
   </main>
 
   <footer class="footer">
@@ -450,11 +486,12 @@
         <button class="btn small ghost" id="clearBtn" data-i18n="ft.reset">Reset my progress</button>
       </div>
     </div>
-    <div class="container fine center" data-i18n="ft.bottom">Spotted a broken link or a great resource? Open an issue or PR on the project repository. · Original site content licensed CC BY 4.0.</div>
+    <div class="container fine center" data-i18n="ft.bottom">Spotted a broken link or a great resource? <a href="#contact">Tell us</a>. · Original site content licensed CC BY 4.0.</div>
   </footer>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+  <script src="assets/js/config.js"></script>
   <script src="assets/js/i18n.js"></script>
   <script src="assets/i18n/en/ui.js"></script>
   <script src="assets/js/data.js"></script>

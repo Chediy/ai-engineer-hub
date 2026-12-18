@@ -199,6 +199,7 @@
       <div class="course-foot">
         <a class="open" href="${c.url}" target="_blank" rel="noopener">${esc(t("card.open"))}</a>
         <button class="tgl save ${saved.has(c.id) ? "on" : ""}" data-act="save" aria-pressed="${saved.has(c.id)}" title="${esc(t("card.save"))}" aria-label="${esc(t("card.save"))}">★</button>
+        <button class="tgl report" data-act="report" title="${esc(t("card.report"))}" aria-label="${esc(t("card.report"))}">⚑</button>
         <button class="tgl done ${done.has(c.id) ? "on" : ""}" data-act="done" aria-pressed="${done.has(c.id)}" title="${esc(t("card.doneTitle"))}">${esc(t("card.done"))}</button>
       </div></article>`;
   }
@@ -266,7 +267,7 @@
   }
   document.addEventListener("click", (e) => {
     const b = e.target.closest("[data-act]");
-    if (b) { toggle(b.closest("[data-id]").dataset.id, b.dataset.act); return; }
+    if (b) { const id = b.closest("[data-id]").dataset.id; b.dataset.act === "report" ? reportCourse(id) : toggle(id, b.dataset.act); return; }
     if (e.target.closest("[data-reset]")) { resetFilters(); renderFilters(); renderCourses(); }
   });
   $("#levelChips").addEventListener("click", (e) => { const b = e.target.closest("[data-level]"); if (b) { F.level = b.dataset.level; renderFilters(); renderCourses(); } });
@@ -322,6 +323,47 @@
     const openIdx = $$("#fdePath details[open]").map((d) => d.dataset.n);
     $("#fdePath").innerHTML = D.fde.path.map((s, i) => stepHtml(s, i, openIdx.length ? openIdx.includes(String(i + 1)) : i === 0)).join("");
   }
+  /* ---------------- Contact form (delivered by email through Web3Forms, see assets/js/config.js) ---------------- */
+  const CF = (window.SITE_CONFIG || {}).web3formsKey || "";
+  const cfForm = $("#contactForm"), cfStatus = $("#cfStatus");
+  let cfLast = 0;
+  $("#cfCourses").innerHTML = D.courses.map((c) => `<option value="${esc(c.title)}"></option>`).join("");
+  const cfSay = (key, kind) => { cfStatus.textContent = key ? t(key) : ""; cfStatus.className = "cf-status" + (kind ? " " + kind : ""); };
+  function reportCourse(id) {
+    const c = courseById[id]; if (!c) return;
+    $("#cfType").value = "broken"; $("#cfCourse").value = c.title; $("#cfUrl").value = c.url; cfSay("");
+    $("#contact").scrollIntoView({ behavior: "smooth", block: "start" });
+    setTimeout(() => $("#cfMsg").focus({ preventScroll: true }), 400);
+  }
+  cfForm.addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const msg = $("#cfMsg");
+    msg.setCustomValidity(msg.value.trim().length < 10 ? t("cf.tooShort") : "");
+    if (!cfForm.reportValidity()) return;
+    if ($("#cfBot").checked) { cfForm.reset(); return cfSay("cf.ok", "ok"); } // bots fill the hidden box
+    if (!CF) return cfSay("cf.notReady", "err");
+    if (Date.now() - cfLast < 30000) return cfSay("cf.wait", "err");
+    const type = $("#cfType"), typeLabel = type.options[type.selectedIndex].text, val = (s) => $(s).value.trim();
+    const course = val("#cfCourse"), email = val("#cfEmail");
+    const body = {
+      access_key: CF, from_name: "AI Engineer Hub",
+      subject: `[AI Engineer Hub] ${typeLabel}${course ? " · " + course : ""}`.slice(0, 180),
+      "Type": typeLabel, "Course": course || "-", "Link": val("#cfUrl") || "-", "Message": msg.value.trim(),
+      "Name": val("#cfName") || "-", "Email": email || "-", "Site language": I18N.lang, "Page": location.href.split("#")[0]
+    };
+    if (email) body.replyto = email;
+    const btn = $("#cfSend"); btn.disabled = true; cfSay("cf.sending");
+    const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), 15000);
+    try {
+      const r = await fetch("https://api.web3forms.com/submit", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(body), signal: ctl.signal });
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok || !j.success) throw new Error(j.message || r.status);
+      cfLast = Date.now(); cfForm.reset(); cfSay("cf.ok", "ok");
+    } catch (err) { cfSay("cf.err", "err"); }
+    finally { clearTimeout(timer); btn.disabled = false; }
+  });
+  $("#cfMsg").addEventListener("input", (e) => e.target.setCustomValidity(""));
+
   /* ---------------- AI harness stack ---------------- */
   let stackId = "agents";
   function renderStack() {

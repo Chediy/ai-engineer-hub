@@ -10,6 +10,7 @@ The site is a **gateway**: it explains ideas in plain words and points to the ri
 - **Course library**: 174 curated resources, filterable by level, topic, provider, format, cost and status; search (`/` shortcut). Extra filters fold away on phones
 - **By provider**: Anthropic, Google, OpenAI, Microsoft, Meta, Hugging Face, DeepLearning.AI, AWS, NVIDIA, Mistral, LangChain, Palantir, standards & regulators, universities, community
 - **Prerequisites on every course**: what to know or have before starting (Python, math, API key, GPU…), translated and searchable
+- **Contact form**: visitors report broken links, corrections or course ideas; messages arrive by email
 - **Core concepts**: original explainers + flow diagrams for LLMs, RAG, Agents and Harness, with hand-picked courses per level
 - **Open & local models (theory)**: why they matter, key ideas (open weights, quantization, memory, MoE, licenses…), what runs on which hardware, open model families, and links to deployment courses by level
 - **Harness AI engineering**: everything around the model, as an interactive 7-layer stack (models → gateways → data → tools & protocols → agents → automation & workflows → apps) plus a cross-cutting ops layer (evals, observability, guardrails, security, cost); then a zoom into the agent harness, frameworks to study and design rules
@@ -60,6 +61,14 @@ Add a course with one line in `data.js` (then run `node tools/build-agent-files.
 c("my-id", "Title", "providerKey", "beginner|intermediate|professional", ["rag", "agents"], "course", "free", "2h", "https://…", "Short description"),
 ```
 Then list its prerequisites in the `REQ` map just below the course list, using keys from `reqs` (for example `"my-id": ["python", "apiKey"]`, or `[]` when anyone can start). `node tools/check-i18n.js` fails if a course has no entry.
+
+## Contact form
+Visitors can report a broken link, correct information or suggest a course from the **Contact** section, or with the ⚑ button on any course card, which pre-fills the form. GitHub Pages cannot send email, so messages are delivered by [Web3Forms](https://web3forms.com) (free, 250 messages a month):
+
+1. Open https://web3forms.com, enter the email address that should receive the messages, and confirm it.
+2. Paste the access key into `web3formsKey` in `assets/js/config.js`, then commit and push.
+
+The key is safe to publish: it can only send to your inbox, and your address never appears on the site. Until a key is set, the form says it is not configured yet and sends nothing. Spam protection: a hidden honeypot field and one message per 30 seconds per visitor.
 
 ## Languages (English · Français · Deutsch)
 - The language is chosen from `?lang=fr|de|en` in the URL, otherwise the visitor's saved choice, otherwise the browser language. Visitors can switch live with the **EN / FR / DE** selector in the header.
